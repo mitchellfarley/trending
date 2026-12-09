@@ -320,8 +320,20 @@ def page_home(meta, lists, series, repos, cols, discussed=()):
     counts = ""
     if meta.get("project"):
         stars, forks = meta["project"]["stars"], meta["project"]["forks"]
-        counts = (f'<a class="count" href="{REPO_URL}/stargazers"><b>{num(stars)}</b> {"star" if stars == 1 else "stars"}</a>'
-                  f'<a class="count" href="{REPO_URL}/forks"><b>{num(forks)}</b> {"fork" if forks == 1 else "forks"}</a>')
+        name = "/".join(urlsplit(REPO_URL).path.strip("/").split("/")[:2])
+        counts = (f'<a class="count" href="{REPO_URL}/stargazers"><b id="own-stars">{num(stars)}</b> '
+                  f'<span id="own-stars-word">{"star" if stars == 1 else "stars"}</span></a>'
+                  f'<a class="count" href="{REPO_URL}/forks"><b id="own-forks">{num(forks)}</b> '
+                  f'<span id="own-forks-word">{"fork" if forks == 1 else "forks"}</span></a>')
+        if "github.com" in REPO_URL:
+            # The built numbers can be an hour old, so the page asks GitHub for the current ones.
+            counts += ("<script>fetch(" + json.dumps(f"https://api.github.com/repos/{name}") + ")"
+                       ".then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;"
+                       "[['stars',d.stargazers_count,'star'],['forks',d.forks_count,'fork']].forEach(function(x){"
+                       "if(typeof x[1]!=='number')return;"
+                       "document.getElementById('own-'+x[0]).textContent=x[1].toLocaleString('en-US');"
+                       "document.getElementById('own-'+x[0]+'-word').textContent=x[2]+(x[1]===1?'':'s');});})"
+                       ".catch(function(){});</script>")
     # A round figure reads better than an exact count that changes daily; the exact one is in meta.json.
     tracked = (f"more than {num(meta['tracked'] // 1000 * 1000)}" if meta["tracked"] >= 2000
                else num(meta["tracked"]))

@@ -75,3 +75,10 @@ the specification; update it in the same pull request.
 - Do not add your own project to many collections at once, and do not ask for stars in issues.
 - Pull requests are checked automatically. A red check usually means a typo in a collection file; the log says
   which line.
+
+## Keep the README current
+
+The README is the front door. If a pull request adds or changes something people use, such as an API address, an
+image option or a command, it updates `README.md` and the page in `docs/` in the same pull request.
+`tests/test_docs.py` fails when the build writes an API address that `docs/api.md` does not mention, or when the
+README links to a file that does not exist.
