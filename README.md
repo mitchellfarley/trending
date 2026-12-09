@@ -1,17 +1,108 @@
-# trending ☄️
+<div align="center">
+
+# ☄️ trending
 
 **An open daily record of what is rising in open source.**
 
-trending records the star count of tens of thousands of GitHub repositories every day and publishes the result
-as free data: rankings, a JSON API, charts for your README, and the raw CSV files. No account, no key, no cost.
+Star growth for more than 77,000 GitHub repositories, recorded every day and published as free rankings,<br>
+an API, README charts and public-domain data. No account, no key, no cost.
 
-**Live site: [trending.co](https://trending.co)**
+[**trending.co**](https://trending.co) · [API](docs/api.md) · [Collections](https://trending.co/collections/) · [Contribute](CONTRIBUTING.md) · [Discussions](../../discussions)
 
+[![Tests](https://github.com/mitchellfarley/trending/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![Daily snapshot](https://github.com/mitchellfarley/trending/actions/workflows/daily.yml/badge.svg)](../../actions/workflows/daily.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC0](https://img.shields.io/badge/data-CC0-blue.svg)](NOTICE)
+[![Pull requests welcome](https://img.shields.io/badge/pull%20requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+<a href="https://trending.co"><img src="https://trending.co/card/weekly.svg" alt="Trending this week" width="480"></a>
+
+<sub>This list is live. It is rebuilt from the data every day.</sub>
+
+</div>
+
+## Contents
+
+- [What you get](#what-you-get)
+- [Put it in your README](#put-it-in-your-readme)
+- [Use the API](#use-the-api)
+- [Why this exists](#why-this-exists)
+- [Contribute](#contribute)
+- [Fork it to track your own corner of open source](#fork-it-to-track-your-own-corner-of-open-source)
+- [Run it locally](#run-it-locally)
+- [How it works](#how-it-works)
+- [Honest limits](#honest-limits)
+
+## What you get
+
+| | |
+|---|---|
+| **Trending** | The repositories that gained the most stars today, this week and this month, overall and for 25 languages. |
+| **Breakout** | The repositories growing fastest relative to their size, so small projects taking off are not buried. |
+| **Collections** | 138 curated lists (vector databases, coding agents, web frameworks and more), each ranked by recent growth. |
+| **Context** | Hacker News discussions shown beside the repositories they link to. |
+| **Charts and badges** | Live images for any tracked repository, ready to paste into a README. |
+| **Open data** | Every daily snapshot as a CSV file, public domain. |
+
+The ranking rule is a few lines of Python that anyone can read and change: [docs/ranking.md](docs/ranking.md).
+
+## Put it in your README
+
+Every image follows the reader's light or dark theme and updates by itself.
+
+**Star history**
+
+[![Star history of rustdesk/rustdesk](https://trending.co/chart/rustdesk/rustdesk.svg)](https://trending.co)
+
+```markdown
+[![Star history](https://trending.co/chart/OWNER/REPO.svg)](https://trending.co)
+```
+
+Add `?days=90` for a shorter window or `?days=all` for everything recorded. The default is the last year.
+
+**Stars gained this week**
+
+[![Stars gained this week](https://trending.co/badge/rustdesk/rustdesk.svg)](https://trending.co)
+
+```markdown
+[![Stars gained this week](https://trending.co/badge/OWNER/REPO.svg)](https://trending.co)
+```
+
+**A live top 10**
+
+[![Trending this week in Rust](https://trending.co/card/weekly/rust.svg)](https://trending.co)
+
+```markdown
 [![Trending this week](https://trending.co/card/weekly.svg)](https://trending.co)
+[![Trending this week in Rust](https://trending.co/card/weekly/rust.svg)](https://trending.co)
+```
 
-That list is live: it is rebuilt from the data every day. If this is useful to you, a star helps other people find it.
+Use `daily`, `weekly` or `monthly`, and any language from [`/api/v1/languages.json`](https://trending.co/api/v1/languages.json).
 
-## Why
+All of them accept `?theme=light` or `?theme=dark` to force a theme.
+
+> **Moving from an OSSInsight star history widget?** Replace the old image address with the chart address above
+> and add `?days=all`. If the chart starts later than your repository did, open an issue and we will load its
+> complete history.
+
+Is your repository not tracked? Add one line to [`tracked.txt`](tracked.txt).
+
+## Use the API
+
+Static JSON from a CDN, open to any origin, no key.
+
+```sh
+curl https://trending.co/api/v1/trending/weekly.json
+curl https://trending.co/api/v1/trending/weekly/rust.json
+curl https://trending.co/api/v1/breakout/weekly.json
+curl https://trending.co/api/v1/collections/vector-database.json
+curl https://trending.co/api/v1/repos/rustdesk/rustdesk.json
+```
+
+Every address and field is listed in [docs/api.md](docs/api.md). The raw daily snapshots are CSV files on the
+[`data` branch](../../tree/data), described in [docs/data.md](docs/data.md).
+
+## Why this exists
 
 For years anyone could work out which projects were taking off, because GitHub's public data showed every star
 as it happened. In 2026 that changed:
@@ -24,74 +115,6 @@ as it happened. In 2026 that changed:
 GitHub's own trending page has no history, no API and an unpublished formula. So this project keeps the record
 itself, in the open, in a way that costs nothing to run and that anyone can fork.
 
-## What you get
-
-### Rankings
-
-- **Trending:** repositories that gained the most stars today, this week and this month, overall and by language.
-- **Breakout:** repositories growing fastest relative to their size.
-- **Collections:** 130+ curated lists (vector databases, coding agents, web frameworks and more), each ranked by
-  recent growth.
-
-The formula is a few lines of Python, documented in [docs/ranking.md](docs/ranking.md).
-
-### Charts
-
-A star history chart for any tracked repository. It follows the reader's light or dark theme.
-
-```markdown
-[![Star history](https://trending.co/chart/OWNER/REPO.svg)](https://trending.co)
-```
-
-Options: `?days=90` for a shorter window, `?days=all` for everything recorded, `?theme=light` or `?theme=dark`
-to force a theme. The default is the last year.
-
-For a compact badge showing the last seven days of star growth:
-
-```markdown
-[![Stars gained this week](https://trending.co/badge/OWNER/REPO.svg)](https://trending.co)
-```
-
-The badge also supports `?theme=light` and `?theme=dark`.
-
-For a live top 10 you can put in a README or a blog post:
-
-```markdown
-[![Trending this week](https://trending.co/card/weekly.svg)](https://trending.co)
-[![Trending this week in Rust](https://trending.co/card/weekly/rust.svg)](https://trending.co)
-```
-
-Use `daily`, `weekly` or `monthly`, and any language slug from `/api/v1/languages.json`.
-
-Moving from an OSSInsight chart? Replace the old image address with the one above.
-
-### API
-
-Static JSON, served from a CDN, with open CORS. No key.
-
-| Address | What it returns |
-|---|---|
-| `/api/v1/trending/{daily,weekly,monthly}.json` | Top 100 by stars gained (includes `stars`, `gained`, `growth_pct`, `forks`, `forks_gained`) |
-| `/api/v1/trending/{period}/{language}.json` | Top 50 for one language, for example `weekly/rust.json` (same fields as trending) |
-| `/api/v1/breakout/{daily,weekly,monthly}.json` | Top 50 by growth relative to size (includes `stars`, `gained`, `growth_pct`, `forks`, `forks_gained`) |
-| `/api/v1/collections.json` | All collections |
-| `/api/v1/collections/{slug}.json` | One collection, ranked (includes `stars`, `gained_7d`, `gained_30d`, `forks`, `forks_gained_7d`, `forks_gained_30d`) |
-| `/api/v1/repos/{owner}/{repo}.json` | Daily star totals for one repository |
-| `/api/v1/languages.json` | Languages that have their own lists |
-| `/api/v1/hn.json` | Tracked repositories with a recent Hacker News story, most points first |
-| `/api/v1/meta.json` | Latest day covered and how many repositories are tracked |
-
-Every ranking and collection entry also has an `hn` field: the most-discussed Hacker News story of the last 30 days that links to the repository (`id`, `url`, `title`, `points`, `comments`, `date`), or `null`. It is context only and never changes the order.
-
-```sh
-curl https://trending.co/api/v1/trending/weekly.json
-```
-
-### Data
-
-Every daily snapshot is a CSV file on the [`data` branch](../../tree/data), public domain (CC0).
-[docs/data.md](docs/data.md) describes the files and exactly which repositories are tracked.
-
 ## Contribute
 
 Most contributions are one small text change and need nothing installed.
@@ -102,12 +125,30 @@ Most contributions are one small text change and need nothing installed.
 | Fix or extend a collection | Edit its file in [`collections/`](collections) |
 | Start a new collection | Add a file to [`collections/`](collections) |
 | Improve the ranking | Read [docs/ranking.md](docs/ranking.md), then open an issue or pull request |
-| Build something on the data | Use the API, then tell us in Discussions |
+| Build something on the data | Use the API, then show it in [Discussions](../../discussions) |
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the details. New here? Try a
+[CONTRIBUTING.md](CONTRIBUTING.md) has the details. New here? Pick up a
 [good first issue](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
-## Run it yourself
+Thank you to everyone who has contributed:
+
+<a href="https://github.com/mitchellfarley/trending/graphs/contributors"><img src="https://contrib.rocks/image?repo=mitchellfarley/trending" alt="Contributors"></a>
+
+## Fork it to track your own corner of open source
+
+A fork is a complete, free tracker of its own: daily snapshots, rankings, an API and a site on GitHub Pages. Use it
+for your organization's repositories, your ecosystem, or the competitors you watch.
+
+1. Fork this repository.
+2. Put the repositories you care about in `tracked.txt` and `collections/` (delete the collections you do not want).
+3. In the fork's settings: set Pages to deploy from GitHub Actions, and add a repository variable
+   `TRENDING_TIERS` with the value `named` so it tracks only your list.
+4. Enable Actions in the fork and run the "Daily snapshot" workflow once.
+
+Your site appears at `https://YOUR-NAME.github.io/trending/` and updates itself every day. Details are in
+[docs/hosting.md](docs/hosting.md). If you build something with it, open a discussion and show it.
+
+## Run it locally
 
 Python 3.11 or newer. No dependencies.
 
@@ -125,21 +166,8 @@ To collect data yourself you need a GitHub token in `GITHUB_TOKEN` (or the GitHu
 python -m trending discover     # find repositories to track
 python -m trending snapshot     # record today's totals
 python -m trending backfill     # fetch earlier history
+python -m trending hn           # record Hacker News stories
 ```
-
-## Fork it to track your own corner of open source
-
-A fork is a complete, free tracker of its own: daily snapshots, rankings, an API and a site on GitHub Pages. Use it
-for your organization's repositories, your ecosystem, or the competitors you watch.
-
-1. Fork this repository.
-2. Put the repositories you care about in `tracked.txt` and `collections/` (delete the collections you do not want).
-3. In the fork's settings: set Pages to deploy from GitHub Actions, and add a repository variable
-   `TRENDING_TIERS` with the value `named` so it tracks only your list.
-4. Enable Actions in the fork and run the "Daily snapshot" workflow once.
-
-Your site appears at `https://YOUR-NAME.github.io/trending/` and updates itself every day. Details are in
-[docs/hosting.md](docs/hosting.md). If you build something with it, open a discussion and show it.
 
 ## How it works
 
@@ -155,8 +183,10 @@ No database, no server. [docs/hosting.md](docs/hosting.md) explains each piece.
 
 - History is daily, not live.
 - Only tracked repositories are ranked. The rule is in [docs/data.md](docs/data.md); anyone can add more.
-- Suspicious stars are not discounted yet. That is the most valuable open problem here.
-- Charts go back about seven months before a repository was first tracked, and grow from there.
+- Suspicious stars are not discounted yet. That is the most valuable open problem here
+  ([#1](../../issues/1)).
+- Most charts start about seven months before the repository was first tracked. Complete history is loaded on
+  request.
 
 ## Credits and license
 
