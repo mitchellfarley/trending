@@ -126,7 +126,7 @@ def build(data, out, log=print):
     for shard in range(store.SERIES_SHARDS):
         write_json(out, f"api/v1/series/{shard:04d}.json", dict(day=latest, repos=shards.get(shard, {})))
 
-    meta = dict(envelope, tracked=len(repos), with_history=len(series), collections=len(cols),
+    meta = dict(envelope, tracked=len(repos), with_history=sum(1 for s in series.values() if len(s.totals) > 7), collections=len(cols),
                 languages=len(languages), repo=REPO_URL)
     write_json(out, "api/v1/meta.json", meta)
 
