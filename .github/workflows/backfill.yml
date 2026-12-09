@@ -4,7 +4,7 @@ name: Backfill history
 # hundred an hour, then rebuilds the site. Does nothing once the queue is empty.
 on:
   schedule:
-    - cron: "25 3-23 * * *"
+    - cron: "25 0-6,11-23 * * *"
   workflow_dispatch:
     inputs:
       budget:

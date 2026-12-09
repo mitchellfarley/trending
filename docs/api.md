@@ -18,7 +18,7 @@ The base address is `https://trending.co`.
 | `/api/v1/meta.json` | Latest day covered, how many repositories are tracked, and this project's own stars and forks |
 | `/api/v1/series/NNNN.json` | Internal: the per-repository series, in 1,024 shards. Use `/api/v1/repos/` instead. |
 
-Every response carries `day` (the latest UTC day covered), `generated`, `source` and `license`.
+Every response carries `day` (the latest day covered; days end at 08:00 UTC, as GitHub's star history does), `generated`, `source` and `license`.
 
 ## Fields
 

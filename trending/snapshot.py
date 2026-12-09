@@ -1,7 +1,7 @@
 """Take the daily snapshot: star and fork totals for every tracked repository.
 
-A snapshot is labelled with the UTC day that has just ended, so the job should
-run shortly after midnight UTC. It is resumable: a second run only fetches the
+A snapshot is labelled with the day that has just ended. Days end at 08:00 UTC
+(store.DAY_ENDS_UTC_HOUR), so the job should run shortly after that. It is resumable: a second run only fetches the
 repositories the first run did not reach.
 """
 from . import store
@@ -37,8 +37,8 @@ def apply(repo, node):
 
 
 def snapshot(client, data, day=None, log=print):
-    """Snapshot every tracked repo for `day` (default: the UTC day that just ended)."""
-    day = day or store.day_add(store.utc_today(), -1)
+    """Snapshot every tracked repo for `day` (default: the day that just ended)."""
+    day = day or store.day_add(store.current_day(), -1)
     repos = store.load_repos(data)
     snap = store.load_snapshot(data, day)
     todo = [r for r in repos.values() if r.id not in snap]

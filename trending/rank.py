@@ -14,7 +14,7 @@ BREAKOUT_MIN_BASE = 50
 
 
 class Series:
-    """Star (and optional snapshot fork) totals at the end of each UTC day from `start` to the latest day."""
+    """Star (and optional snapshot fork) totals at the end of each day from `start` to the latest day."""
     __slots__ = ("start", "totals", "forks")
 
     def __init__(self, start, totals, forks=None):

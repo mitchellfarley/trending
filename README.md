@@ -181,7 +181,7 @@ No database, no server. [docs/hosting.md](docs/hosting.md) explains each piece.
 
 ## Honest limits
 
-- History is daily, not live.
+- History is daily, not live. A day ends at 08:00 UTC, when GitHub closes its own daily star counts.
 - Only tracked repositories are ranked. The rule is in [docs/data.md](docs/data.md); anyone can add more.
 - Suspicious stars are not discounted yet. That is the most valuable open problem here
   ([#1](../../issues/1)).
