@@ -77,7 +77,10 @@ def build(data, out, log=print):
             item = {"repo": repo.name if repo else name, "url": "https://github.com/" + (repo.name if repo else name),
                     "description": repo.description if repo else "", "language": (repo.language or None) if repo else None,
                     "stars": s.totals[-1] if s else (repo.stars if repo else None),
-                    "gained_7d": s.gained(7) if s else None, "gained_30d": s.gained(30) if s else None}
+                    "gained_7d": s.gained(7) if s else None, "gained_30d": s.gained(30) if s else None,
+                    "forks": s.latest_forks() if s else None,
+                    "forks_gained_7d": s.forks_gained(7) if s else None,
+                    "forks_gained_30d": s.forks_gained(30) if s else None}
             items.append(item)
         items.sort(key=lambda i: (-(i["gained_30d"] if i["gained_30d"] is not None else -10**9), -(i["stars"] or 0)))
         doc = dict(envelope, slug=col["slug"], name=col["name"], description=col["description"], items=items)

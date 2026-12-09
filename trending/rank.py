@@ -14,18 +14,29 @@ BREAKOUT_MIN_BASE = 50
 
 
 class Series:
-    """Star totals at the end of each UTC day from `start` to the latest day."""
-    __slots__ = ("start", "totals")
+    """Star (and optional snapshot fork) totals at the end of each UTC day from `start` to the latest day."""
+    __slots__ = ("start", "totals", "forks")
 
-    def __init__(self, start, totals):
+    def __init__(self, start, totals, forks=None):
         self.start = start
         self.totals = totals
+        self.forks = forks
 
     def gained(self, days):
         """Stars gained over the last `days` days, or None without enough history."""
         if len(self.totals) <= days:
             return None
         return self.totals[-1] - self.totals[-1 - days]
+
+    def latest_forks(self):
+        """Latest recorded fork total, or None when no snapshot fork history reaches the latest day."""
+        return self.forks[-1] if self.forks else None
+
+    def forks_gained(self, days):
+        """Forks gained over the last `days` days, or None without enough snapshot history."""
+        if not self.forks or len(self.forks) <= days:
+            return None
+        return self.forks[-1] - self.forks[-1 - days]
 
     def daily_gains(self, days):
         t = self.totals[-(days + 1):]
@@ -40,9 +51,11 @@ def build_series(data, log=print):
     if latest is None:
         return None, {}
     points = {}  # repo_id -> {day: total}, from snapshots
+    fork_points = {}  # repo_id -> {day: forks}, from snapshots
     for day in days:
-        for rid, (stars, _forks) in store.load_snapshot(data, day).items():
+        for rid, (stars, forks) in store.load_snapshot(data, day).items():
             points.setdefault(rid, {})[day] = stars
+            fork_points.setdefault(rid, {})[day] = forks
     series = {}
     for rid in set(backfill) | set(points):
         totals = array("i")
@@ -71,7 +84,20 @@ def build_series(data, log=print):
             totals.append(snaps[day])
             last = day
         if last == latest and len(totals):
-            series[rid] = Series(start, totals)
+            fork_totals = None
+            fsnaps = fork_points.get(rid, {})
+            if fsnaps:
+                ft = array("i")
+                flast = None
+                for day in sorted(fsnaps):
+                    if flast is not None:
+                        gap = (_ord(day) - _ord(flast)) - 1
+                        ft.extend([ft[-1]] * gap)
+                    ft.append(fsnaps[day])
+                    flast = day
+                if flast == latest and len(ft):
+                    fork_totals = ft
+            series[rid] = Series(start, totals, fork_totals)
     log(f"series: {len(series)} repositories reach {latest}")
     return latest, series
 
@@ -92,6 +118,8 @@ def entry(repo, s, period_days):
         "stars": s.totals[-1],
         "gained": gained,
         "growth_pct": round(100 * gained / before, 1) if before > 0 else None,
+        "forks": s.latest_forks(),
+        "forks_gained": s.forks_gained(period_days),
         "created": repo.created or None,
     }
 

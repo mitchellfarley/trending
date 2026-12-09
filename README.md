@@ -51,11 +51,11 @@ Static JSON, served from a CDN, with open CORS. No key.
 
 | Address | What it returns |
 |---|---|
-| `/api/v1/trending/{daily,weekly,monthly}.json` | Top 100 by stars gained |
-| `/api/v1/trending/{period}/{language}.json` | Top 50 for one language, for example `weekly/rust.json` |
-| `/api/v1/breakout/{daily,weekly,monthly}.json` | Top 50 by growth relative to size |
+| `/api/v1/trending/{daily,weekly,monthly}.json` | Top 100 by stars gained (includes `stars`, `gained`, `growth_pct`, `forks`, `forks_gained`) |
+| `/api/v1/trending/{period}/{language}.json` | Top 50 for one language, for example `weekly/rust.json` (same fields as trending) |
+| `/api/v1/breakout/{daily,weekly,monthly}.json` | Top 50 by growth relative to size (includes `stars`, `gained`, `growth_pct`, `forks`, `forks_gained`) |
 | `/api/v1/collections.json` | All collections |
-| `/api/v1/collections/{slug}.json` | One collection, ranked |
+| `/api/v1/collections/{slug}.json` | One collection, ranked (includes `stars`, `gained_7d`, `gained_30d`, `forks`, `forks_gained_7d`, `forks_gained_30d`) |
 | `/api/v1/repos/{owner}/{repo}.json` | Daily star totals for one repository |
 | `/api/v1/languages.json` | Languages that have their own lists |
 | `/api/v1/meta.json` | Latest day covered and how many repositories are tracked |

@@ -1,8 +1,10 @@
+import json
 import os
 import tempfile
 import unittest
+from unittest import mock
 
-from trending import rank, store
+from trending import build, rank, store
 from trending.backfill import parse_history
 
 
@@ -61,6 +63,54 @@ class SeriesTest(unittest.TestCase):
         self.assertEqual([e["repo"] for e in rank.trending(repos, series, "daily", language="Rust")], ["b/small"])
         self.assertEqual(rank.trending(repos, series, "weekly"), [])  # not enough history yet
         self.assertEqual([e["repo"] for e in rank.breakout(repos, series, "daily")], ["b/small", "a/big"])
+        self.assertIsNone(top[0]["forks"])
+        self.assertIsNone(top[0]["forks_gained"])
+
+    def test_fork_growth_in_series_rankings_and_build(self):
+        repos = {
+            1: repo(1, "a/alpha", language="Python", stars=120),
+            2: repo(2, "b/backfill-only", language="Go", stars=200),
+        }
+        store.save_repos(self.data, repos)
+        store.save_backfill(self.data, {2: ("2026-12-08", 200, [10, 20, 30])})
+        # Snapshot on 12-01, missed 12-02..12-06 (carried forward), then 12-07 and 12-08.
+        store.save_snapshot(self.data, "2026-12-01", {1: (100, 10)})
+        store.save_snapshot(self.data, "2026-12-07", {1: (110, 14)})
+        store.save_snapshot(self.data, "2026-12-08", {1: (140, 22)})
+
+        latest, series = rank.build_series(self.data, log=lambda m: None)
+        self.assertEqual(latest, "2026-12-08")
+        self.assertEqual(series[1].latest_forks(), 22)
+        self.assertEqual(series[1].forks_gained(1), 8)
+        self.assertEqual(series[1].forks_gained(7), 12)
+        self.assertIsNone(series[1].forks_gained(30))
+        self.assertIsNone(series[2].latest_forks())
+        self.assertIsNone(series[2].forks_gained(1))
+
+        daily = rank.trending(repos, series, "daily")
+        by_repo = {e["repo"]: e for e in daily}
+        self.assertEqual(by_repo["a/alpha"]["forks"], 22)
+        self.assertEqual(by_repo["a/alpha"]["forks_gained"], 8)
+        self.assertIsNone(by_repo["b/backfill-only"]["forks"])
+        self.assertIsNone(by_repo["b/backfill-only"]["forks_gained"])
+
+        out = os.path.join(self.data, "dist")
+        fake_cols = [{"slug": "demo", "name": "Demo", "description": "Demo", "repos": ["a/alpha", "b/backfill-only"]}]
+        with mock.patch("trending.collections.load", return_value=fake_cols):
+            build.build(self.data, out, log=lambda m: None)
+
+        with open(os.path.join(out, "api/v1/trending/daily.json"), encoding="utf-8") as fh:
+            daily_api = {i["repo"]: i for i in json.load(fh)["items"]}
+        self.assertEqual(daily_api["a/alpha"]["forks"], 22)
+        self.assertEqual(daily_api["a/alpha"]["forks_gained"], 8)
+
+        with open(os.path.join(out, "api/v1/collections/demo.json"), encoding="utf-8") as fh:
+            col_api = {i["repo"]: i for i in json.load(fh)["items"]}
+        self.assertEqual(col_api["a/alpha"]["forks"], 22)
+        self.assertEqual(col_api["a/alpha"]["forks_gained_7d"], 12)
+        self.assertIsNone(col_api["a/alpha"]["forks_gained_30d"])
+        self.assertIsNone(col_api["b/backfill-only"]["forks"])
+        self.assertIsNone(col_api["b/backfill-only"]["forks_gained_7d"])
 
 
 class HistoryTest(unittest.TestCase):
