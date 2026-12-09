@@ -17,6 +17,8 @@ def main(argv=None):
     p.add_argument("--day", help="label for the snapshot (default: the UTC day that just ended)")
     p = sub.add_parser("backfill", help="fetch star history for repositories that have none")
     p.add_argument("--budget", type=int, default=500, help="most repositories to backfill in this run")
+    p.add_argument("--repo", action="append", metavar="OWNER/NAME",
+                   help="fetch the complete history of this repository (repeatable)")
     p = sub.add_parser("hn", help="record Hacker News stories that link to tracked repositories")
     p.add_argument("--days", type=int, default=7, help="how many days back to sweep")
     p = sub.add_parser("build", help="build the API files and the website")
@@ -57,7 +59,10 @@ def main(argv=None):
         snapshot.snapshot(client, args.data, args.day)
     elif args.cmd == "backfill":
         from . import backfill
-        backfill.backfill(client, args.data, args.budget, collections.all_names())
+        if args.repo:
+            backfill.backfill_named(client, args.data, args.repo)
+        else:
+            backfill.backfill(client, args.data, args.budget, collections.all_names())
     return 0
 
 

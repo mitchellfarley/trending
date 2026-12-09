@@ -11,6 +11,8 @@ from . import snapshot as snap_mod
 from . import store
 from .github import RateLimited
 
+PAGE_WEEKS = 30  # rows per page of the star history endpoint
+
 
 def parse_history(weeks, today):
     """Turn the endpoint's weekly rows into (last_day, gains, partial_today).
@@ -80,4 +82,52 @@ def backfill(client, data, budget, in_collections=(), log=print):
         store.save_backfill(data, done, only_ids=written)
         store.save_repos(data, repos)
     log(f"backfill: {len(written)} repositories added, {len(repos) - len(done)} still waiting")
+    return len(written)
+
+
+def full_history(client, repo_id):
+    """Every weekly row GitHub has for a repository, following the pages back to its first star."""
+    weeks, page = [], 1
+    while True:
+        client.check("core")
+        status, rows, _ = client.get(f"/repositories/{repo_id}/stargazers/history", page=page)
+        if status != 200 or not isinstance(rows, list):
+            return weeks if page > 1 else None
+        weeks += rows
+        if len(rows) < PAGE_WEEKS:
+            return weeks
+        page += 1
+
+
+def backfill_named(client, data, names, log=print):
+    """Fetch the complete star history of the named repositories, replacing any shorter history.
+
+    The regular backfill takes one page (about seven months) per repository so
+    that it can cover everything. This is for repositories whose full curve
+    matters, such as one that embeds a chart in its README.
+    """
+    repos = store.load_repos(data)
+    by_name = {r.name.lower(): r for r in repos.values()}
+    done = store.load_backfill(data)
+    today = store.utc_today()
+    written = []
+    for name in names:
+        repo = by_name.get(name.lower())
+        if repo is None:
+            log(f"backfill: {name} is not tracked; add it to tracked.txt first")
+            continue
+        node = snap_mod.fetch(client, [repo.node_id])[0]
+        weeks = full_history(client, repo.id) if node and "stargazerCount" in node else None
+        parsed = parse_history(weeks, today) if weeks else None
+        if not parsed:
+            log(f"backfill: no history available for {name}")
+            continue
+        last_day, gains, partial = parsed
+        snap_mod.apply(repo, node)
+        done[repo.id] = (last_day, node["stargazerCount"] - partial, gains)
+        written.append(repo.id)
+        log(f"backfill: {repo.name} {len(gains)} days")
+    if written:
+        store.save_backfill(data, done, only_ids=written)
+        store.save_repos(data, repos)
     return len(written)

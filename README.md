@@ -43,7 +43,8 @@ A star history chart for any tracked repository. It follows the reader's light o
 [![Star history](https://trending.co/chart/OWNER/REPO.svg)](https://trending.co)
 ```
 
-Options: `?days=90` for a shorter window, `?theme=light` or `?theme=dark` to force a theme.
+Options: `?days=90` for a shorter window, `?days=all` for everything recorded, `?theme=light` or `?theme=dark`
+to force a theme. The default is the last year.
 
 For a compact badge showing the last seven days of star growth:
 
