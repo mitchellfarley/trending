@@ -248,7 +248,7 @@ def layout(title, description, body, root, meta, path=""):
 {body}
 <footer>
   <p>Open source, built in public. Code is MIT, data is CC0. Not affiliated with GitHub.<br>
-  Star counts come from the GitHub API. Data through {esc(meta['day'] or 'n/a')} (UTC).
+  Star counts come from the GitHub API. Data through {esc(meta['day'] or 'n/a')}. Days end at 08:00 UTC, as GitHub's do.
   <a href="{REPO_URL}">Source and data</a> · <a href="{REPO_URL}/blob/main/docs/ranking.md">How the ranking works</a></p>
 </footer>
 </div>

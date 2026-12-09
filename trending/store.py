@@ -3,7 +3,7 @@
 Layout, relative to the data directory:
 
   repos.csv                       one row per tracked repository
-  snapshots/YYYY/YYYY-MM-DD.csv   star and fork totals at the end of that UTC day
+  snapshots/YYYY/YYYY-MM-DD.csv   star and fork totals at the end of that day (see DAY_ENDS_UTC_HOUR)
   backfill/NN.csv                 daily star gains before tracking began, from
                                   GitHub's star history endpoint
   hn.csv                          Hacker News stories that link to a tracked
@@ -157,5 +157,13 @@ def day_add(day, n):
     return (datetime.date.fromisoformat(day) + datetime.timedelta(days=n)).isoformat()
 
 
-def utc_today():
-    return datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+# GitHub's star history closes a day at 08:00 UTC (midnight Pacific standard
+# time), not at midnight UTC. Our days follow GitHub's so that snapshots and
+# backfilled history line up. Measured in December 2026; see docs/data.md.
+DAY_ENDS_UTC_HOUR = 8
+
+
+def current_day(now=None):
+    """The day GitHub is still counting stars into, as YYYY-MM-DD."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return (now - datetime.timedelta(hours=DAY_ENDS_UTC_HOUR)).date().isoformat()

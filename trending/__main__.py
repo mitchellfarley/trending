@@ -14,7 +14,7 @@ def main(argv=None):
     p.add_argument("--tier", action="append", choices=["established", "new", "named"],
                    help="which tiers to refresh (default: all)")
     p = sub.add_parser("snapshot", help="record today's star and fork totals")
-    p.add_argument("--day", help="label for the snapshot (default: the UTC day that just ended)")
+    p.add_argument("--day", help="label for the snapshot (default: the day that just ended, at 08:00 UTC)")
     p = sub.add_parser("backfill", help="fetch star history for repositories that have none")
     p.add_argument("--budget", type=int, default=500, help="most repositories to backfill in this run")
     p.add_argument("--repo", action="append", metavar="OWNER/NAME",

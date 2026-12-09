@@ -131,6 +131,15 @@ class HistoryTest(unittest.TestCase):
 
 
 class StoreTest(unittest.TestCase):
+    def test_day_follows_githubs_boundary_not_midnight_utc(self):
+        import datetime
+        at = lambda h, m=0: datetime.datetime(2026, 12, 9, h, m, tzinfo=datetime.timezone.utc)
+        # Before 08:00 UTC GitHub is still counting stars into the previous day.
+        self.assertEqual(store.current_day(at(0, 10)), "2026-12-08")
+        self.assertEqual(store.current_day(at(7, 59)), "2026-12-08")
+        self.assertEqual(store.current_day(at(8)), "2026-12-09")
+        self.assertEqual(store.current_day(at(23, 59)), "2026-12-09")
+
     def test_repos_round_trip(self):
         with tempfile.TemporaryDirectory() as data:
             r = repo(7, "o/n", language="C", created="2020-01-02", archived=True, stars=5,

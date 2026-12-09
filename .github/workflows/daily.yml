@@ -1,12 +1,12 @@
 name: Daily snapshot
 
-# Runs just after midnight UTC so each snapshot is labelled with the day that
-# has just ended. The second run finishes anything the first could not reach
+# Runs just after 08:00 UTC, when GitHub closes a day of star history, so each
+# snapshot is labelled with the day that has just ended. The second run finishes anything the first could not reach
 # before the hourly API quota ran out.
 on:
   schedule:
-    - cron: "10 0 * * *"
-    - cron: "40 1 * * *"
+    - cron: "10 8 * * *"
+    - cron: "40 9 * * *"
   workflow_dispatch:
 
 permissions:
@@ -57,7 +57,7 @@ jobs:
           else
             tiers="--tier new --tier named"
             # The full sweep of established repositories is slow, so do it weekly.
-            if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "00" ]; then tiers="$tiers --tier established"; fi
+            if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "08" ]; then tiers="$tiers --tier established"; fi
           fi
           python -m trending discover $tiers
       - name: Take the snapshot

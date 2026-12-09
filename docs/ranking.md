@@ -5,7 +5,7 @@ is wrong, open an issue or a pull request: the ranking is meant to be argued abo
 
 ## The data behind it
 
-For every tracked repository we keep the star total at the end of each UTC day. "Gained" always means the
+For every tracked repository we keep the star total at the end of each day. A day ends at 08:00 UTC, the moment GitHub's own star history closes it. "Gained" always means the
 total at the end of the latest day minus the total at the end of an earlier day:
 
 | List | Window |

@@ -8,7 +8,7 @@ dedicated to the public domain (CC0 1.0). Download it, mirror it, build on it.
 | File | What it holds |
 |---|---|
 | `repos.csv` | One row per tracked repository: GitHub id, name, language, creation date, archived flag, latest star count, description. |
-| `snapshots/YYYY/YYYY-MM-DD.csv` | `id,stars,forks` for every tracked repository at the end of that UTC day. One new file a day. |
+| `snapshots/YYYY/YYYY-MM-DD.csv` | `id,stars,forks` for every tracked repository at the end of that day. One new file a day. |
 | `backfill/NN.csv` | Daily star gains from before tracking began: `id,last_day,total,gains`. `gains` is a space-separated list, oldest first, ending on `last_day`; `total` is the star count at the end of `last_day`. |
 | `hn.csv` | Hacker News stories that link to a tracked repository: `item,repo_id,created,points,comments,title`. Swept every hour for the last 7 days, so points and comments keep updating for a week after a story is posted. Stories under 10 points or older than 30 days are stored but not shown. |
 
@@ -26,10 +26,13 @@ history but stops updating.
 
 ## How it is collected
 
-- **Snapshot (daily, just after 00:00 UTC).** One GraphQL request reads the star and fork totals of 100
+- **Snapshot (daily, just after 08:00 UTC).** One GraphQL request reads the star and fork totals of 100
   repositories, so the whole set costs under a thousand requests. The snapshot is labelled with the day that
   just ended. GitHub Actions can start late, and a large set can take a second run to finish, so a total may be
-  read up to about two hours after midnight.
+  read up to about two hours after that.
+- **What a day is.** A day here ends at 08:00 UTC, not at midnight. That is when GitHub's own star history
+  closes a day (midnight Pacific standard time, measured in December 2026), and following it keeps snapshots
+  and backfilled history on the same clock. The hour is `DAY_ENDS_UTC_HOUR` in `trending/store.py`.
 - **Discovery (daily and weekly).** GitHub search finds repositories that newly meet the rules.
 - **Backfill (hourly until done).** `GET /repos/{owner}/{repo}/stargazers/history` returns daily star counts.
   One request covers about 30 weeks for one repository, so new repositories get roughly seven months of history

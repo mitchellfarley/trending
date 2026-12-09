@@ -1,7 +1,8 @@
 """Backfill daily star history from GitHub's star history endpoint.
 
 GET /repos/{owner}/{repo}/stargazers/history returns weekly rows, newest first,
-each with seven daily counts (Sunday to Saturday, UTC). One request covers
+each with seven daily counts (Sunday to Saturday). GitHub closes each of those
+days at 08:00 UTC, which is why `today` below comes from store.current_day(). One request covers
 about 30 weeks. It costs one request per repository, so the backfill works
 through the tracked set a little at a time, most interesting repositories first.
 """
@@ -18,7 +19,7 @@ def parse_history(weeks, today):
     """Turn the endpoint's weekly rows into (last_day, gains, partial_today).
 
     `gains` are daily star gains, oldest first, ending on `last_day` (yesterday,
-    the latest complete UTC day). `partial_today` is what today has seen so far.
+    the latest complete day). `partial_today` is what today has seen so far.
     """
     per_day = {}
     for week in weeks:
@@ -51,7 +52,7 @@ def backfill(client, data, budget, in_collections=(), log=print):
     """Backfill up to `budget` repositories that have no history yet."""
     repos = store.load_repos(data)
     done = store.load_backfill(data)
-    today = store.utc_today()
+    today = store.current_day()
     in_collections = {n.lower() for n in in_collections}
     queue = sorted((r for r in repos.values() if r.id not in done), key=lambda r: priority(r, in_collections, today))
     queue = queue[:budget]
@@ -109,7 +110,7 @@ def backfill_named(client, data, names, log=print):
     repos = store.load_repos(data)
     by_name = {r.name.lower(): r for r in repos.values()}
     done = store.load_backfill(data)
-    today = store.utc_today()
+    today = store.current_day()
     written = []
     for name in names:
         repo = by_name.get(name.lower())
