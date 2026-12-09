@@ -6,6 +6,8 @@ Layout, relative to the data directory:
   snapshots/YYYY/YYYY-MM-DD.csv   star and fork totals at the end of that UTC day
   backfill/NN.csv                 daily star gains before tracking began, from
                                   GitHub's star history endpoint
+  hn.csv                          Hacker News stories that link to a tracked
+                                  repository
 """
 import csv
 import dataclasses
@@ -131,6 +133,24 @@ def save_backfill(data, backfill, only_ids=None):
             shards.setdefault(shard, []).append([rid, last_day, total, " ".join(map(str, gains))])
     for shard, rows in shards.items():
         _write(os.path.join(data, "backfill", f"{shard:02d}.csv"), ["id", "last_day", "total", "gains"], sorted(rows))
+
+
+def load_hn(data):
+    """{hn_item_id: (repo_id, day_posted, points, comments, title)}"""
+    stories = {}
+    path = os.path.join(data, "hn.csv")
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            reader = csv.reader(fh)
+            next(reader, None)
+            for item, rid, created, points, comments, title in reader:
+                stories[int(item)] = (int(rid), created, int(points), int(comments), title)
+    return stories
+
+
+def save_hn(data, stories):
+    rows = [[item, *story] for item, story in sorted(stories.items())]
+    _write(os.path.join(data, "hn.csv"), ["item", "repo_id", "created", "points", "comments", "title"], rows)
 
 
 def day_add(day, n):

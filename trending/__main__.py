@@ -17,6 +17,8 @@ def main(argv=None):
     p.add_argument("--day", help="label for the snapshot (default: the UTC day that just ended)")
     p = sub.add_parser("backfill", help="fetch star history for repositories that have none")
     p.add_argument("--budget", type=int, default=500, help="most repositories to backfill in this run")
+    p = sub.add_parser("hn", help="record Hacker News stories that link to tracked repositories")
+    p.add_argument("--days", type=int, default=7, help="how many days back to sweep")
     p = sub.add_parser("build", help="build the API files and the website")
     p.add_argument("--out", default="dist")
     sub.add_parser("validate", help="check collections/ and tracked.txt")
@@ -31,6 +33,10 @@ def main(argv=None):
     if args.cmd == "build":
         from . import build
         build.build(args.data, args.out)
+        return 0
+    if args.cmd == "hn":
+        from . import hn
+        hn.sweep(args.data, args.days)
         return 0
 
     client = Client()

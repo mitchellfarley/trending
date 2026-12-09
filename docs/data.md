@@ -10,6 +10,7 @@ dedicated to the public domain (CC0 1.0). Download it, mirror it, build on it.
 | `repos.csv` | One row per tracked repository: GitHub id, name, language, creation date, archived flag, latest star count, description. |
 | `snapshots/YYYY/YYYY-MM-DD.csv` | `id,stars,forks` for every tracked repository at the end of that UTC day. One new file a day. |
 | `backfill/NN.csv` | Daily star gains from before tracking began: `id,last_day,total,gains`. `gains` is a space-separated list, oldest first, ending on `last_day`; `total` is the star count at the end of `last_day`. |
+| `hn.csv` | Hacker News stories that link to a tracked repository: `item,repo_id,created,points,comments,title`. Swept every hour for the last 7 days, so points and comments keep updating for a week after a story is posted. Stories under 10 points or older than 30 days are stored but not shown. |
 
 Repositories are keyed by GitHub's numeric id, so renames and transfers do not break a history.
 

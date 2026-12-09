@@ -46,6 +46,10 @@ jobs:
           python -m trending discover $tiers
       - name: Take the snapshot
         run: python -m trending snapshot
+      - name: Record Hacker News stories
+        # Context only. A failure here must not stop the snapshot.
+        continue-on-error: true
+        run: python -m trending hn
       - name: Save the data
         run: |
           cd data

@@ -58,7 +58,10 @@ Static JSON, served from a CDN, with open CORS. No key.
 | `/api/v1/collections/{slug}.json` | One collection, ranked (includes `stars`, `gained_7d`, `gained_30d`, `forks`, `forks_gained_7d`, `forks_gained_30d`) |
 | `/api/v1/repos/{owner}/{repo}.json` | Daily star totals for one repository |
 | `/api/v1/languages.json` | Languages that have their own lists |
+| `/api/v1/hn.json` | Tracked repositories with a recent Hacker News story, most points first |
 | `/api/v1/meta.json` | Latest day covered and how many repositories are tracked |
+
+Every ranking and collection entry also has an `hn` field: the most-discussed Hacker News story of the last 30 days that links to the repository (`id`, `url`, `title`, `points`, `comments`, `date`), or `null`. It is context only and never changes the order.
 
 ```sh
 curl https://trending.co/api/v1/trending/weekly.json

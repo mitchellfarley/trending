@@ -7,7 +7,7 @@ import re
 import shutil
 from urllib.parse import urlsplit
 
-from . import collections, rank, store
+from . import collections, hn, rank, store
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_URL_OVERRIDE = os.environ.get("TRENDING_SITE_URL")
@@ -46,13 +46,23 @@ def build(data, out, log=print):
     generated = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     envelope = {"day": latest, "generated": generated, "source": SITE_URL, "license": "CC0-1.0"}
 
+    # Hacker News stories are attached to entries after ranking; they never affect the order.
+    by_name = {r.name.lower(): r for r in repos.values()}
+    stories = hn.best_by_repo(store.load_hn(data), latest) if latest else {}
+
+    def with_hn(items):
+        for item in items:
+            repo = by_name.get(item["repo"].lower())
+            item["hn"] = stories.get(repo.id) if repo else None
+        return items
+
     # Rankings
     lists = {}
     for period in rank.PERIODS:
-        lists[period] = rank.trending(repos, series, period)
+        lists[period] = with_hn(rank.trending(repos, series, period))
         write_json(out, f"api/v1/trending/{period}.json", dict(envelope, period=period, items=lists[period]))
         write_json(out, f"api/v1/breakout/{period}.json",
-                   dict(envelope, period=period, items=rank.breakout(repos, series, period)))
+                   dict(envelope, period=period, items=with_hn(rank.breakout(repos, series, period))))
     counts = {}
     for repo in repos.values():
         if repo.language:
@@ -63,13 +73,23 @@ def build(data, out, log=print):
         slug = slugify(language)
         lang_index.append({"language": language, "slug": slug, "repos": counts[language]})
         for period in rank.PERIODS:
-            items = rank.trending(repos, series, period, language=language, limit=50)
+            items = with_hn(rank.trending(repos, series, period, language=language, limit=50))
             write_json(out, f"api/v1/trending/{period}/{slug}.json",
                        dict(envelope, period=period, language=language, items=items))
     write_json(out, "api/v1/languages.json", dict(envelope, items=lang_index))
 
+    # Discussions, most points first
+    discussed = []
+    for rid, story in stories.items():
+        repo, s = repos.get(rid), series.get(rid)
+        if repo is not None:
+            discussed.append({"repo": repo.name, "url": "https://github.com/" + repo.name,
+                              "stars": s.totals[-1] if s else repo.stars,
+                              "gained_7d": s.gained(7) if s else None, "hn": story})
+    discussed.sort(key=lambda i: (-i["hn"]["points"], i["repo"].lower()))
+    write_json(out, "api/v1/hn.json", dict(envelope, items=discussed))
+
     # Collections
-    by_name = {r.name.lower(): r for r in repos.values()}
     cols = []
     for col in collections.load():
         items = []
@@ -84,6 +104,7 @@ def build(data, out, log=print):
                     "forks_gained_7d": s.forks_gained(7) if s else None,
                     "forks_gained_30d": s.forks_gained(30) if s else None}
             items.append(item)
+        with_hn(items)
         items.sort(key=lambda i: (-(i["gained_30d"] if i["gained_30d"] is not None else -10**9), -(i["stars"] or 0)))
         doc = dict(envelope, slug=col["slug"], name=col["name"], description=col["description"], items=items)
         write_json(out, f"api/v1/collections/{col['slug']}.json", doc)
@@ -116,7 +137,7 @@ def build(data, out, log=print):
         if os.path.exists(src):
             shutil.copy(src, os.path.join(out, extra))
     write_text(out, ".nojekyll", "")
-    write_text(out, "index.html", page_home(meta, lists, series, repos, cols))
+    write_text(out, "index.html", page_home(meta, lists, series, repos, cols, discussed))
     write_text(out, "collections/index.html", page_collections(meta, cols))
     for col in cols:
         write_text(out, f"collections/{col['slug']}/index.html", page_collection(meta, col))
@@ -177,6 +198,14 @@ def spark(gains):
     return f'<svg class="spark" viewBox="0 0 84 26" aria-hidden="true"><path d="{pts}"/></svg>'
 
 
+def hn_link(item):
+    story = item.get("hn")
+    if not story:
+        return ""
+    return (f' · <a class="hn" href="{esc(story["url"])}" title="{esc(story["title"])}">'
+            f'Hacker News: {num(story["points"])} points, {num(story["comments"])} comments</a>')
+
+
 def rows(items, by_name, series, gained_key="gained", limit=10):
     if not items:
         return '<p class="empty">Not enough history yet. This list fills in as daily snapshots accumulate.</p>'
@@ -190,13 +219,13 @@ def rows(items, by_name, series, gained_key="gained", limit=10):
         gain = f"<b>+{num(gained)}</b>" if gained is not None and gained >= 0 else f"<b>{num(gained)}</b>"
         out.append(
             f'<li><span class="rank">{i + 1}</span><div><a class="name" href="{esc(item["url"])}">{esc(item["repo"])}</a>'
-            f'<p class="desc">{esc(item["description"])}</p><span class="meta">{esc(meta)}</span></div>'
+            f'<p class="desc">{esc(item["description"])}</p><span class="meta">{esc(meta)}{hn_link(item)}</span></div>'
             f'{chart or "<span></span>"}<div class="gain">{gain}<small>stars</small></div></li>')
     out.append("</ol>")
     return "\n".join(out)
 
 
-def page_home(meta, lists, series, repos, cols):
+def page_home(meta, lists, series, repos, cols, discussed=()):
     by_name = {r.name.lower(): r for r in repos.values()}
     panels = []
     for period in rank.PERIODS:
@@ -209,6 +238,17 @@ def page_home(meta, lists, series, repos, cols):
     featured = sorted(cols, key=lambda c: -sum((i["gained_30d"] or 0) for i in c["items"]))[:9]
     cards = "".join(f'<a class="card" href="collections/{esc(c["slug"])}/"><b>{esc(c["name"])}</b>'
                     f'<span>{len(c["items"])} repositories</span></a>' for c in featured)
+    talk = ""
+    if discussed:
+        lines = "".join(
+            f'<li><a class="name" href="{esc(d["url"])}">{esc(d["repo"])}</a> '
+            f'<a class="hn" href="{esc(d["hn"]["url"])}">{esc(d["hn"]["title"])}</a>'
+            f'<span class="meta">{num(d["hn"]["points"])} points · {num(d["hn"]["comments"])} comments · {d["hn"]["date"]}</span></li>'
+            for d in discussed[:6])
+        talk = (f'<h2>Discussed on Hacker News</h2><p class="sub">Tracked repositories with the most-discussed '
+                f'stories of the last {hn.DISPLAY_MAX_AGE_DAYS} days. Shown for context; they do not affect the ranking.</p>'
+                f'<ul class="talk">{lines}</ul>'
+                f'<p class="sub" style="margin-top:14px">All of them are in the <a href="api/v1/hn.json">API</a>.</p>')
     waiting = meta["tracked"] - meta["with_history"]
     progress = (f" History is loaded for {num(meta['with_history'])} so far; the rest are added a few thousand a day."
                 if waiting > 0 else "")
@@ -230,6 +270,8 @@ every day and publishes the result as free data: rankings, an API and charts for
 </div>
 <p class="sub" style="margin-top:14px">The top 100 for each period, and lists by language, are in the
 <a href="api/v1/trending/weekly.json">API</a>.{progress}</p>
+
+{talk}
 
 <h2>Why this exists</h2>
 <p>For years anyone could work out which projects were taking off, because GitHub's public data showed every star
@@ -299,7 +341,7 @@ def page_collection(meta, col):
         g = item["gained"]
         gain = f'<b>{"+" if g >= 0 else ""}{num(g)}</b><small>{window}</small>' if g is not None else "<small>history pending</small>"
         out.append(f'<li><span class="rank">{n + 1}</span><div><a class="name" href="{esc(item["url"])}">{esc(item["repo"])}</a>'
-                   f'<p class="desc">{esc(item["description"])}</p><span class="meta">{esc(meta_line)}</span></div>'
+                   f'<p class="desc">{esc(item["description"])}</p><span class="meta">{esc(meta_line)}{hn_link(item)}</span></div>'
                    f'<span></span><div class="gain">{gain}</div></li>')
     out.append("</ol>")
     edit = f"{REPO_URL}/edit/main/collections/{col['slug']}.toml"
