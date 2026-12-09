@@ -7,3 +7,6 @@
 # Keep the list sorted. Open a pull request to add a line.
 
 mitchellfarley/trending
+zhuozhiyongde/Introduction-to-Computer-System-2023Fall-PKU
+zhuozhiyongde/PKU-Art
+camera-2018/hdu-cs-wiki
