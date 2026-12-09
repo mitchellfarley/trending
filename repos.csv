@@ -314,7 +314,7 @@ id,node_id,name,language,created,archived,stars,description
 12738012,MDEwOlJlcG9zaXRvcnkxMjczODAxMg==,Cecilapp/Cecil,PHP,2013-09-10,0,298,A simple and powerful content-driven static site generator.
 12791642,MDEwOlJlcG9zaXRvcnkxMjc5MTY0Mg==,BVLC/caffe,C++,2013-09-12,0,34550,Caffe: a fast open framework for deep learning.
 12820537,MDEwOlJlcG9zaXRvcnkxMjgyMDUzNw==,slatedocs/slate,,2013-09-13,1,35970,Beautiful static documentation for your API
-13124802,MDEwOlJlcG9zaXRvcnkxMzEyNDgwMg==,influxdata/influxdb,Rust,2013-09-26,0,31856,"Scalable datastore for metrics, events, and real-time analytics"
+13124802,MDEwOlJlcG9zaXRvcnkxMzEyNDgwMg==,influxdata/influxdb,Rust,2013-09-26,0,31855,"Scalable datastore for metrics, events, and real-time analytics"
 13131265,MDEwOlJlcG9zaXRvcnkxMzEzMTI2NQ==,finom/matreshka,JavaScript,2013-09-26,0,895,"An old-school framework, maintained since 2013: two-way data binding for the HTML you already have."
 13142126,MDEwOlJlcG9zaXRvcnkxMzE0MjEyNg==,riot/riot,JavaScript,2013-09-27,0,14928,Simple and elegant component-based UI library
 13206906,MDEwOlJlcG9zaXRvcnkxMzIwNjkwNg==,purescript/purescript,Haskell,2013-09-30,0,8939,A strongly-typed language that compiles to JavaScript
@@ -910,7 +910,7 @@ id,node_id,name,language,created,archived,stars,description
 104656275,MDEwOlJlcG9zaXRvcnkxMDQ2NTYyNzU=,chaostoolkit/chaostoolkit,Python,2017-09-24,0,2037,Chaos Engineering Toolkit & Orchestration for Developers
 105098649,MDEwOlJlcG9zaXRvcnkxMDUwOTg2NDk=,origin-brain/deepops,TypeScript,2017-09-28,0,3961,"Observe any stack, any service and any data, using any UI components you prefer, never missing any X factors and resolve them before they become real problems."
 105138356,MDEwOlJlcG9zaXRvcnkxMDUxMzgzNTY=,AssemblyScript/assemblyscript,WebAssembly,2017-09-28,0,18051,A TypeScript-like language for WebAssembly.
-105379569,MDEwOlJlcG9zaXRvcnkxMDUzNzk1Njk=,actix/actix-web,Rust,2017-09-30,0,25036,"Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust."
+105379569,MDEwOlJlcG9zaXRvcnkxMDUzNzk1Njk=,actix/actix-web,Rust,2017-09-30,0,25037,"Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust."
 105699750,MDEwOlJlcG9zaXRvcnkxMDU2OTk3NTA=,yzhao062/pyod,Python,2017-10-03,0,10120,"A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents."
 105808767,MDEwOlJlcG9zaXRvcnkxMDU4MDg3Njc=,aws/aws-cdk,TypeScript,2017-10-04,0,13000,The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code
 105944401,MDEwOlJlcG9zaXRvcnkxMDU5NDQ0MDE=,yugabyte/yugabyte-db,C,2017-10-05,0,10689,YugabyteDB - the cloud native distributed SQL database for mission-critical applications.
@@ -1074,7 +1074,7 @@ id,node_id,name,language,created,archived,stars,description
 148657183,MDEwOlJlcG9zaXRvcnkxNDg2NTcxODM=,unit8co/darts,Python,2018-09-13,0,9614,A python library for user-friendly forecasting and anomaly detection on time series.
 149026292,MDEwOlJlcG9zaXRvcnkxNDkwMjYyOTI=,cube-js/cube,Rust,2018-09-16,0,21361,"📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics"
 149111813,MDEwOlJlcG9zaXRvcnkxNDkxMTE4MTM=,Tencent/MMKV,C++,2018-09-17,0,18785,"An efficient, small mobile key-value storage framework developed by WeChat. Works on Android, iOS, macOS, Windows, POSIX, and OHOS."
-149121954,MDEwOlJlcG9zaXRvcnkxNDkxMjE5NTQ=,openjdk/jdk,Java,2018-09-17,0,23619,JDK main-line development https://openjdk.org/projects/jdk
+149121954,MDEwOlJlcG9zaXRvcnkxNDkxMjE5NTQ=,openjdk/jdk,Java,2018-09-17,0,23618,JDK main-line development https://openjdk.org/projects/jdk
 149310214,MDEwOlJlcG9zaXRvcnkxNDkzMTAyMTQ=,graphql-editor/graphql-editor,TypeScript,2018-09-18,0,6063,📺 Visual Editor & GraphQL IDE.
 149515625,MDEwOlJlcG9zaXRvcnkxNDk1MTU2MjU=,fluxcd/flagger,Go,2018-09-19,0,5443,"Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments)"
 149626591,MDEwOlJlcG9zaXRvcnkxNDk2MjY1OTE=,uber/aresdb,Go,2018-09-20,0,3078,A GPU-powered real-time analytics storage and query engine.
@@ -1366,7 +1366,7 @@ id,node_id,name,language,created,archived,stars,description
 255865265,MDEwOlJlcG9zaXRvcnkyNTU4NjUyNjU=,gazebosim/gz-sim,C++,2020-04-15,0,1610,Open source robotics simulator. The latest version of Gazebo.
 257321711,MDEwOlJlcG9zaXRvcnkyNTczMjE3MTE=,ansible-community/protogen,Makefile,2020-04-20,1,18,(Archived) Protogen :: Sample on how to write maintainable Ansible content
 257485422,MDEwOlJlcG9zaXRvcnkyNTc0ODU0MjI=,vitejs/vite,TypeScript,2020-04-21,0,84552,Next generation frontend tooling. It's fast!
-258469100,MDEwOlJlcG9zaXRvcnkyNTg0NjkxMDA=,fluxcd/flux2,Go,2020-04-24,0,8687,Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+258469100,MDEwOlJlcG9zaXRvcnkyNTg0NjkxMDA=,fluxcd/flux2,Go,2020-04-24,0,8688,Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 259354262,MDEwOlJlcG9zaXRvcnkyNTkzNTQyNjI=,scaffold-eth/scaffold-eth,CSS,2020-04-27,1,9025,🏗 forkable Ethereum dev stack focused on fast product iterations
 259407371,MDEwOlJlcG9zaXRvcnkyNTk0MDczNzE=,hyperledger/fabric-config,Go,2020-04-27,0,27,Hyperledger Fabric Packages for channel configuration transactions. Documentation at https://pkg.go.dev/github.com/hyperledger/fabric-config/configtx.
 260037952,MDEwOlJlcG9zaXRvcnkyNjAwMzc5NTI=,Uniswap/v3-core,TypeScript,2020-04-29,0,5074,🦄 🦄 🦄 Core smart contracts of Uniswap v3
@@ -1940,7 +1940,7 @@ id,node_id,name,language,created,archived,stars,description
 675431271,R_kgDOKEJDZw,codestoryai/aide,TypeScript,2023-08-06,1,2182,The open-source AI-native IDE
 676174564,R_kgDOKE2a5A,pinecone-io/canopy,Python,2023-08-08,1,1031,Retrieval Augmented Generation (RAG) framework and context engine powered by Pinecone
 676676006,R_kgDOKFVBpg,lllyasviel/Fooocus,Python,2023-08-09,0,54079,Focus on prompting and generating
-676829188,R_kgDOKFeYBA,confident-ai/deepeval,Python,2023-08-10,0,20083,The LLM Evaluation Framework
+676829188,R_kgDOKFeYBA,confident-ai/deepeval,Python,2023-08-10,0,20084,The LLM Evaluation Framework
 679017521,R_kgDOKHj8MQ,AgentOps-AI/agentops,Python,2023-08-15,0,5996,"Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and C…"
 679237742,R_kgDOKHxYbg,Pythagora-io/gpt-pilot,Python,2023-08-16,0,33625,The first real AI developer
 679343504,R_kgDOKH31kA,topoteretes/cognee,Python,2023-08-16,0,33897,Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free
@@ -1961,7 +1961,7 @@ id,node_id,name,language,created,archived,stars,description
 690825026,R_kgDOKS0nQg,ClickHouse/ClickStack,TypeScript,2023-09-13,0,10113,"Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry."
 691303110,R_kgDOKTRyxg,ollama/ollama-js,TypeScript,2023-09-13,0,4434,Ollama JavaScript library
 693382411,R_kgDOKVQtCw,hubertyoo/GPTFuzz,Python,2023-09-18,0,614,Official repo for GPTFUZZER : Red Teaming Large Language Models with Auto-Generated Jailbreak Prompts
-694266896,R_kgDOKWGsEA,intuitem/ciso-assistant-community,Python,2023-09-20,0,4732,"CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, BIA, Privacy, and Reporting. It supports 200+ global frameworks with automatic control mapping, i…"
+694266896,R_kgDOKWGsEA,intuitem/ciso-assistant-community,Python,2023-09-20,0,4733,"CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, BIA, Privacy, and Reporting. It supports 200+ global frameworks with automatic control mapping, i…"
 697550206,R_kgDOKZPFfg,codefuse-ai/codefuse-chatbot,Python,2023-09-28,0,1291,"An intelligent assistant serving the entire software development lifecycle, powered by a Multi-Agent Framework, working with DevOps Toolkits, Code&Doc Repo RAG, etc."
 699093133,R_kgDOKatQjQ,danielgross/localpilot,Python,2023-10-01,0,3328,
 700117650,R_kgDOKbrykg,SWE-bench/SWE-bench,Python,2023-10-04,0,6311,SWE-bench: Can Language Models Resolve Real-world Github Issues?
