@@ -70,7 +70,7 @@ item,repo_id,created,points,comments,title
 50742964,1200598308,2026-12-03,1,1,Faster Grep for Agents
 50743815,787076358,2026-12-03,1,0,Firecrawl Local
 50744076,1428752627,2026-12-03,2,0,"Build, release, and operate Xbox games from your terminal"
-50744488,1428752627,2026-12-03,197,95,Xbox partners CLI
+50744488,1428752627,2026-12-03,198,95,Xbox partners CLI
 50744529,1473478656,2026-12-03,1,0,Counter-Strike 1.6 recreated inside AutoCAD
 50744619,1471229692,2026-12-03,94,82,"Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust"
 50746575,12306800,2026-12-03,1,0,A Tox-based instant messaging and video chat client
@@ -124,12 +124,12 @@ item,repo_id,created,points,comments,title
 50773224,11061773,2026-12-05,271,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
 50773373,553665726,2026-12-05,2,0,XZ Utils 5.8.5: LZMA2 encoder bug can corrupt compressed data
-50774390,1426636867,2026-12-05,73,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+50774390,1426636867,2026-12-05,74,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
 50775031,281975310,2026-12-05,3,0,Type-challenges: Collection of TypeScript type challenges
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
 50778562,1424539377,2026-12-05,9,3,"Show HN: Study with a pen and paper, using AI as a tutor and grader"
-50778583,1480450111,2026-12-05,130,74,Windows Subsystem for macOS
+50778583,1480450111,2026-12-05,133,75,Windows Subsystem for macOS
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
@@ -192,9 +192,11 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,480,138,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,540,153,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
-50820387,438384984,2026-12-09,2,0,Hono v5.0.0
+50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
 50821725,1485318130,2026-12-09,1,0,Running iOS 27 on x86-64 Windows with QEMU and Vulkan
 50822279,1488096929,2026-12-09,1,1,"Canadian federal law, written in Lean 4?"
+50822904,187403699,2026-12-09,1,0,"Age: A simple, modern and secure encryption tool"
+50823102,1468870358,2026-12-09,1,0,Hisense TV are also watching you
