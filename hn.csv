@@ -87,7 +87,7 @@ item,repo_id,created,points,comments,title
 50751206,1481731731,2026-12-03,4,0,"Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have"
 50751738,1428752627,2026-12-03,3,0,Xbox CLI
 50752140,612354784,2026-12-03,2,0,Llama.cpp added support for unreleased qwen4 models
-50752625,1478572029,2026-12-03,157,53,Honeypots that hack the hacking agent back
+50752625,1478572029,2026-12-03,158,53,Honeypots that hack the hacking agent back
 50752911,1431972756,2026-12-03,2,1,Show HN: OpenLune: AI Development Environments as Code
 50753866,1476748221,2026-12-03,1,0,PS5-mvfg: Frame generation injected into PS5 games on a jailbroken PS5 Pro
 50754332,1466885413,2026-12-03,3,0,Olmicro
@@ -129,7 +129,7 @@ item,repo_id,created,points,comments,title
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
 50778562,1424539377,2026-12-05,9,3,"Show HN: Study with a pen and paper, using AI as a tutor and grader"
-50778583,1480450111,2026-12-05,144,77,Windows Subsystem for macOS
+50778583,1480450111,2026-12-05,146,80,Windows Subsystem for macOS
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
@@ -192,7 +192,7 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,682,198,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,701,204,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
