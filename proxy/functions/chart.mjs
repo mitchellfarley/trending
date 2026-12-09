@@ -2,6 +2,7 @@
 // repository, from the static series files that the daily build publishes.
 //
 //   /chart/OWNER/REPO.svg            ?days=90  ?theme=light|dark
+//   /badge/OWNER/REPO.svg            ?theme=light|dark
 //   /api/v1/repos/OWNER/REPO.json
 
 const ORIGIN = (process.env.TRENDING_DATA_ORIGIN || "https://mitchellfarley.github.io/trending").replace(/\/$/, "");
@@ -9,7 +10,7 @@ const SHARDS = 1024; // must match SERIES_SHARDS in trending/store.py
 const TTL_MS = 10 * 60 * 1000;
 const cache = new Map();
 
-export const config = { path: ["/chart/:owner/:repo", "/api/v1/repos/:owner/:repo"] };
+export const config = { path: ["/chart/:owner/:repo", "/badge/:owner/:repo", "/api/v1/repos/:owner/:repo"] };
 
 const CRC_TABLE = (() => {
   const table = new Uint32Array(256);
@@ -119,6 +120,24 @@ function renderMessage(repo, theme) {
   return frame(theme, body, `${repo}: not tracked yet`);
 }
 
+export function renderBadge(entry, theme) {
+  let text = "Not tracked yet";
+  if (entry) {
+    if (entry.gains.length < 7) {
+      text = "Not enough history";
+    } else {
+      const gain = entry.gains.slice(-7).reduce((sum, n) => sum + n, 0);
+      text = `★ ${gain < 0 ? "-" : "+"}${fmt(Math.abs(gain))} this week`;
+    }
+  }
+  const width = Math.max(100, text.length * 7 + 12);
+  const label = entry ? `${entry.repo}: ${text}` : text;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="20" viewBox="0 0 ${width} 20" role="img" aria-label="${esc(label)}">` +
+    `<title>${esc(label)}</title><style>${style(theme)}</style>` +
+    `<rect class="bg" x="0.5" y="0.5" width="${width - 1}" height="19" rx="4"/>` +
+    `<text class="fg" x="${width / 2}" y="14" font-size="11" text-anchor="middle">${esc(text)}</text></svg>`;
+}
+
 export default async function handler(request, context) {
   const url = new URL(request.url);
   const wantsJson = url.pathname.startsWith("/api/");
@@ -144,7 +163,8 @@ export default async function handler(request, context) {
     if (!entry) return Response.json({ error: "not tracked", repo: name }, { status: 404, headers });
     return Response.json({ repo: entry.repo, license: "CC0-1.0", history: expand(entry, days) }, { headers });
   }
-  const svg = entry ? renderChart(entry, days + 1, theme) : renderMessage(name, theme);
+  const svg = url.pathname.startsWith("/badge/") ? renderBadge(entry, theme)
+    : entry ? renderChart(entry, days + 1, theme) : renderMessage(name, theme);
   // A missing repository still gets a 200 so the README shows the hint, not a broken image.
   return new Response(svg, { headers: { ...headers, "Content-Type": "image/svg+xml; charset=utf-8" } });
 }

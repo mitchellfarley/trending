@@ -43,6 +43,14 @@ A star history chart for any tracked repository. It follows the reader's light o
 
 Options: `?days=90` for a shorter window, `?theme=light` or `?theme=dark` to force a theme.
 
+For a compact badge showing the last seven days of star growth:
+
+```markdown
+[![Stars gained this week](https://trending.co/badge/OWNER/REPO.svg)](https://trending.co)
+```
+
+The badge also supports `?theme=light` and `?theme=dark`.
+
 Moving from an OSSInsight chart? Replace the old image address with the one above.
 
 ### API

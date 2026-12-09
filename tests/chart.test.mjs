@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { crc32, expand, renderChart, shardOf } from "../proxy/functions/chart.mjs";
+import handler, * as chart from "../proxy/functions/chart.mjs";
+
+const { config, crc32, expand, renderBadge, renderChart, shardOf } = chart;
 
 test("shard matches the Python build (zlib.crc32 % 1024)", () => {
   assert.equal(crc32("torvalds/linux"), 2055713681);
@@ -29,4 +31,28 @@ test("chart is well-formed and escapes names", () => {
 test("a single data point renders a message, not a broken chart", () => {
   const svg = renderChart({ repo: "a/b", start: "2026-12-01", first: 10, gains: [] }, 30, "dark");
   assert.ok(svg.includes("Tracking started 2026-12-01"));
+});
+
+test("weekly badge route uses the last seven gains and honors theme", async (t) => {
+  assert.ok(config.path.includes("/badge/:owner/:repo"));
+  const series = { repo: "acme/rocket", start: "2026-12-01", first: 100, gains: [50, 3, 1, 2, 4, 6, 8, 10] };
+  t.mock.method(globalThis, "fetch", async () => Response.json({ repos: { "acme/rocket": series } }));
+  const badge = (repo, theme = "") => handler(new Request(`https://example.org/badge/acme/${repo}.svg${theme}`),
+    { params: { owner: "acme", repo: `${repo}.svg` } });
+  const response = await badge("rocket", "?theme=dark");
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get("content-type"), /^image\/svg\+xml/);
+  const svg = await response.text();
+  assert.match(svg, /height="20"/);
+  assert.match(svg, /\+34 this week/);
+  assert.match(svg, /#0e1014/);
+  assert.match(await (await badge("rocket", "?theme=light")).text(), /#ffffff/);
+  assert.match(await (await badge("rocket")).text(), /prefers-color-scheme: dark/);
+  assert.match(await (await badge("unknown")).text(), /Not tracked yet/);
+});
+
+test("weekly badge shows no seven-day figure without seven gains", () => {
+  const svg = renderBadge({ repo: "a/<b>", gains: [3, 4] }, "auto");
+  assert.match(svg, /Not enough history/);
+  assert.match(svg, /a\/&lt;b&gt;/);
 });
