@@ -91,6 +91,11 @@ class SweepTest(unittest.TestCase):
             page = fh.read()
         self.assertIn("news.ycombinator.com/item?id=7", page)
         self.assertIn("<b>12</b> stars", page)
+        with open(os.path.join(out, "card/daily.svg"), encoding="utf-8") as fh:
+            svg = fh.read()
+        self.assertIn("Trending today", svg)
+        self.assertLess(svg.index("a/alpha"), svg.index("b/beta"))
+        self.assertIn("+100", svg)
         self.assertIn("<b>4</b> forks", page)
 
 

@@ -88,6 +88,7 @@ def build(data, out, log=print):
     for period in rank.PERIODS:
         lists[period] = with_hn(rank.trending(repos, series, period))
         write_json(out, f"api/v1/trending/{period}.json", dict(envelope, period=period, items=lists[period]))
+        write_text(out, f"card/{period}.svg", card(f"Trending {PERIOD_LABEL[period].lower()}", lists[period], latest))
         write_json(out, f"api/v1/breakout/{period}.json",
                    dict(envelope, period=period, items=with_hn(rank.breakout(repos, series, period))))
     counts = {}
@@ -103,6 +104,8 @@ def build(data, out, log=print):
             items = with_hn(rank.trending(repos, series, period, language=language, limit=50))
             write_json(out, f"api/v1/trending/{period}/{slug}.json",
                        dict(envelope, period=period, language=language, items=items))
+            write_text(out, f"card/{period}/{slug}.svg",
+                       card(f"Trending {PERIOD_LABEL[period].lower()} · {language}", items, latest))
     write_json(out, "api/v1/languages.json", dict(envelope, items=lang_index))
 
     # Discussions, most points first
@@ -172,6 +175,42 @@ def build(data, out, log=print):
     log(f"build: {len(repos)} tracked, {len(series)} with history, {len(cols)} collections, day {latest}")
 
 
+# ---------- Cards ----------
+
+CARD_STYLE = ('svg{--bg:#ffffff;--fg:#16181d;--muted:#666c78;--line:#e6e8ec;--accent:#e8470f;--up:#1a7f37;'
+              'font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}'
+              '@media (prefers-color-scheme: dark){svg{--bg:#0e1014;--fg:#e8eaee;--muted:#9299a6;--line:#23272f;'
+              '--accent:#ff6a36;--up:#4cc26b}}'
+              '.bg{fill:var(--bg);stroke:var(--line)}.fg{fill:var(--fg)}.muted{fill:var(--muted)}'
+              '.up{fill:var(--up)}.accent{fill:var(--accent)}.rule{stroke:var(--line)}')
+CARD_ROWS = 10
+
+
+def card(title, items, day):
+    """A small SVG list of the top repositories, for embedding in a README or a blog post."""
+    width, row, top = 480, 26, 58
+    items = items[:CARD_ROWS]
+    height = top + row * max(1, len(items)) + 30
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+             f'role="img" aria-label="{esc(title)}"><title>{esc(title)}</title><style>{CARD_STYLE}</style>',
+             f'<rect class="bg" x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8"/>',
+             f'<text class="fg" x="20" y="31" font-size="16" font-weight="600">{esc(title)}</text>',
+             f'<text class="muted" x="{width - 20}" y="31" font-size="12" text-anchor="end">stars gained</text>',
+             f'<line class="rule" x1="20" x2="{width - 20}" y1="44" y2="44"/>']
+    if not items:
+        parts.append(f'<text class="muted" x="20" y="{top + 16}" font-size="13">Not enough history yet.</text>')
+    for i, item in enumerate(items):
+        y = top + row * i + 16
+        name = item["repo"] if len(item["repo"]) <= 44 else item["repo"][:43] + "…"
+        parts.append(f'<text class="muted" x="20" y="{y}" font-size="13">{i + 1}</text>'
+                     f'<text class="fg" x="46" y="{y}" font-size="13">{esc(name)}</text>'
+                     f'<text class="up" x="{width - 20}" y="{y}" font-size="13" font-weight="600" text-anchor="end">'
+                     f'+{num(item["gained"])}</text>')
+    parts.append(f'<text class="muted" x="20" y="{height - 14}" font-size="11">{esc(day or "")}</text>'
+                 f'<text class="accent" x="{width - 20}" y="{height - 14}" font-size="11" text-anchor="end">trending.co</text></svg>')
+    return "".join(parts)
+
+
 # ---------- HTML ----------
 
 def esc(text):
@@ -195,6 +234,8 @@ def layout(title, description, body, root, meta, path=""):
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE_URL}/{path}">
+<meta property="og:image" content="{SITE_URL}/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}style.css">
 </head>

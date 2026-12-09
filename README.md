@@ -7,7 +7,9 @@ as free data: rankings, a JSON API, charts for your README, and the raw CSV file
 
 **Live site: [trending.co](https://trending.co)**
 
-[![Star history of this repository](https://trending.co/chart/mitchellfarley/trending.svg)](https://trending.co)
+[![Trending this week](https://trending.co/card/weekly.svg)](https://trending.co)
+
+That list is live: it is rebuilt from the data every day. If this is useful to you, a star helps other people find it.
 
 ## Why
 
@@ -50,6 +52,15 @@ For a compact badge showing the last seven days of star growth:
 ```
 
 The badge also supports `?theme=light` and `?theme=dark`.
+
+For a live top 10 you can put in a README or a blog post:
+
+```markdown
+[![Trending this week](https://trending.co/card/weekly.svg)](https://trending.co)
+[![Trending this week in Rust](https://trending.co/card/weekly/rust.svg)](https://trending.co)
+```
+
+Use `daily`, `weekly` or `monthly`, and any language slug from `/api/v1/languages.json`.
 
 Moving from an OSSInsight chart? Replace the old image address with the one above.
 
