@@ -49,7 +49,7 @@ item,repo_id,created,points,comments,title
 50730532,1218231004,2026-12-02,2,0,CUDA-oxide v0.5.0 with provably safe GPU kernels using Lean 4 verification
 50731736,1237979735,2026-12-02,1,0,Google AI Ultra (€219.99/mo) weekly Gemini cap cut ~2.5x-3x after Dec 1 reset
 50732644,330008801,2026-12-02,1,0,Experimental WebGPU SDLGPU Back end lands
-50733083,1452032226,2026-12-02,301,247,Laravel Go
+50733083,1452032226,2026-12-02,302,247,Laravel Go
 50733838,1477388943,2026-12-02,132,110,Truss: A programming language optimized for agent-written software
 50733910,1405750733,2026-12-02,9,1,Laravel Rust
 50734752,1326008263,2026-12-02,31,6,A counterexample to the invariant subspace problem [pdf]
@@ -70,23 +70,25 @@ item,repo_id,created,points,comments,title
 50742964,1200598308,2026-12-03,1,1,Faster Grep for Agents
 50743815,787076358,2026-12-03,1,0,Firecrawl Local
 50744076,1428752627,2026-12-03,2,0,"Build, release, and operate Xbox games from your terminal"
-50744488,1428752627,2026-12-03,196,95,Xbox partners CLI
+50744488,1428752627,2026-12-03,197,95,Xbox partners CLI
 50744529,1473478656,2026-12-03,1,0,Counter-Strike 1.6 recreated inside AutoCAD
 50744619,1471229692,2026-12-03,94,82,"Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust"
 50746575,12306800,2026-12-03,1,0,A Tox-based instant messaging and video chat client
 50746858,76408906,2026-12-03,34,12,Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust
 50747009,1481773725,2026-12-03,3,0,MiniMax M4 Technical Report [pdf]
 50747050,1479971891,2026-12-03,3,0,"OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem"
-50747624,1481773725,2026-12-03,568,206,"MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
-50748433,1481145363,2026-12-03,474,172,Laravel for COBOL
+50747624,1481773725,2026-12-03,569,206,"MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+50748433,1481145363,2026-12-03,475,172,Laravel for COBOL
 50748676,1481773725,2026-12-03,3,0,MiniMax-M4: Scaling Model Intelligence Under Compute Constraints [pdf]
 50749385,1456182311,2026-12-03,4,1,Run Linux VMs on iPhone and iPad
 50749520,1461163610,2026-12-03,2,0,"FreeHand, an agent harness that leaves the decisions to the model"
+50749954,1476861668,2026-12-03,4,1,"F-Office: Rust layout, rendering and editing engine for DOCX built for AI agents"
 50749974,1263158313,2026-12-03,1,0,"Show HN: SiliconScope – Neural Engine and memory bandwidth monitor, no sudo"
 50751206,1481731731,2026-12-03,4,0,"Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have"
 50751738,1428752627,2026-12-03,3,0,Xbox CLI
 50752140,612354784,2026-12-03,2,0,Llama.cpp added support for unreleased qwen4 models
 50752625,1478572029,2026-12-03,157,53,Honeypots that hack the hacking agent back
+50752911,1431972756,2026-12-03,2,1,Show HN: OpenLune: AI Development Environments as Code
 50753866,1476748221,2026-12-03,1,0,PS5-mvfg: Frame generation injected into PS5 games on a jailbroken PS5 Pro
 50754332,1466885413,2026-12-03,3,0,Olmicro
 50755000,1479276142,2026-12-04,12,2,eBPFOS: Compile Linux into eBPF and make it a dynamically composable OS
@@ -117,7 +119,7 @@ item,repo_id,created,points,comments,title
 50769342,1407950271,2026-12-05,266,162,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
 50770010,1453357079,2026-12-05,3,0,/visualize Turn a prompt into an interactive visual explainer
 50771913,169677297,2026-12-05,6,0,V Programming Language 0.5.3
-50772977,15991457,2026-12-05,633,344,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
+50772977,15991457,2026-12-05,634,344,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
 50773105,1479971891,2026-12-05,140,60,OpenAI mcpfs: MCP Filesystem Tools
 50773224,11061773,2026-12-05,270,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
@@ -127,14 +129,14 @@ item,repo_id,created,points,comments,title
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
 50778562,1424539377,2026-12-05,9,3,"Show HN: Study with a pen and paper, using AI as a tutor and grader"
-50778583,1480450111,2026-12-05,2,0,Windows Subsystem for macOS
+50778583,1480450111,2026-12-05,121,72,Windows Subsystem for macOS
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
 50780464,1483557210,2026-12-06,50,47,Practical Quantum Safe Bitcoin
 50780547,1483794163,2026-12-06,3,1,Formal Papers by DeepMind
 50780871,7945139,2026-12-06,1,0,Cliclick – execute mouse and keyboard related actions from the macOS shell
-50781297,15991457,2026-12-06,433,176,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+50781297,15991457,2026-12-06,434,176,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
 50783571,1244296820,2026-12-06,1,0,Exo is an open source runtime for agents
 50783638,1483794163,2026-12-06,3,0,An open collection of 28000 machine-checked math and CS formalizations in Lean 4
 50785425,677953180,2026-12-06,2,2,Run MiniMax-H3 with Only 4 GB of VRAM
@@ -143,7 +145,7 @@ item,repo_id,created,points,comments,title
 50789800,830523531,2026-12-07,4,1,wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax
 50790068,784742855,2026-12-07,2,0,PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)
 50790257,937253475,2026-12-07,2,0,Claude in Chrome blocks all of amazon.com
-50790663,5736080,2026-12-07,342,223,"FreeCAD 26.3 released, moving to three releases a year"
+50790663,5736080,2026-12-07,344,223,"FreeCAD 26.3 released, moving to three releases a year"
 50792210,1480955049,2026-12-07,2,0,"Go Anything: Migrate your app to Go, and check it still behaves the same"
 50792935,1480450111,2026-12-07,4,0,WSM: Run macOS Applications on Windows
 50792978,1484365786,2026-12-07,36,0,Sparse attention offload to SSD from MiniMax
@@ -159,7 +161,7 @@ item,repo_id,created,points,comments,title
 50797747,241524703,2026-12-07,2,0,Secretive: Protect your SSH keys with your Mac's Secure Enclave
 50799512,1450525814,2026-12-07,2,0,Arke: File explorer for Windows that never freezes. GPU-rendered written in Rust
 50800030,357728969,2026-12-07,2,0,Bun lint and Bun format are merged
-50800728,30551167,2026-12-07,10,3,"The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability"
+50800728,30551167,2026-12-07,11,3,"The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability"
 50800891,112024290,2026-12-07,1,1,"Show HN: Apprise v2.4.0 – 200M+ Downloads, 200 Services – A WUPHF reality"
 50801595,1468587428,2026-12-07,7,3,"Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs"
 50801809,1305213943,2026-12-07,3,0,Opengym: The gym tracker you host yourself
@@ -177,15 +179,19 @@ item,repo_id,created,points,comments,title
 50807780,1456652206,2026-12-08,1,0,"Show HN: Nexus – Local runtime for AI agents, now with custom script tools"
 50808044,1467195923,2026-12-08,1,0,Swipterm – Linux environment and Ghostty terminal for iOS
 50808263,1446277821,2026-12-08,2,0,Sophon-Realtime v2: an open 29B voice model that thinks while it talks
+50808996,1431972756,2026-12-08,1,0,Show HN: AI Development Environments as Code
 50809077,995289258,2026-12-08,1,0,Show HN: Dompdf.js – 10k-page vector PDFs from DOM in the browser (Rust/WASM)
-50809336,1480450111,2026-12-08,3,0,Xcode Running on Windows
+50809336,1480450111,2026-12-08,4,0,Xcode Running on Windows
 50809395,110724756,2026-12-08,1,0,Why am I unable to connect to a (Google Colab) runtime?
 50810048,1483717271,2026-12-08,4,1,Show HN: Nanolize – Simplify any repo into a smaller one using coding agents
 50810649,1470611610,2026-12-08,4,0,Formal verification for Rust programs in Lean 4
 50810761,1409806011,2026-12-08,1,0,VibeOffice – a free office suite that runs in the browser
+50811324,1474103113,2026-12-08,1,0,"Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
 50813814,455878073,2026-12-08,1,1,Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH
 50814752,1433612617,2026-12-08,1,0,LinuxRunner – Linux on iOS(>=iPhone 6s) via sideload
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
-50817350,1155025406,2026-12-09,1,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,2,1,Anneal – Formal verification for Rust programs in Lean 4
+50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
+50818064,1470611610,2026-12-09,354,111,Anneal – Formal verification for Rust programs in Lean 4
+50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
+50820387,438384984,2026-12-09,2,0,Hono v5.0.0
