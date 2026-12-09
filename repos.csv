@@ -6003,7 +6003,7 @@ id,node_id,name,language,created,archived,stars,description
 7551429,MDEwOlJlcG9zaXRvcnk3NTUxNDI5,HerculesWS/Hercules,C++,2013-01-11,0,1029,"Hercules is a collaborative software development project revolving around the creation of a robust massively multiplayer online role playing game (MMORPG) server package. Written in C, the program is…"
 7551469,MDEwOlJlcG9zaXRvcnk3NTUxNDY5,x-tag/core,JavaScript,2013-01-11,0,1246,The Heart of X-Tag
 7551837,MDEwOlJlcG9zaXRvcnk3NTUxODM3,VerySleepy/verysleepy,C++,2013-01-11,0,1244,"Very Sleepy, a sampling CPU profiler for Windows"
-7560589,MDEwOlJlcG9zaXRvcnk3NTYwNTg5,JeffreySu/WeiXinMPSDK,C#,2013-01-11,0,8928,微信全平台 .NET SDK， Senparc.Weixin for C#，支持 .NET Framework 及 .NET Core、.NET 10.0。已支持微信公众号、小程序、小游戏、微信支付、企业微信/企业号、开放平台、JSSDK、微信周边等全平台。 WeChat SDK for C#.
+7560589,MDEwOlJlcG9zaXRvcnk3NTYwNTg5,JeffreySu/WeiXinMPSDK,C#,2013-01-11,0,8927,微信全平台 .NET SDK， Senparc.Weixin for C#，支持 .NET Framework 及 .NET Core、.NET 10.0。已支持微信公众号、小程序、小游戏、微信支付、企业微信/企业号、开放平台、JSSDK、微信周边等全平台。 WeChat SDK for C#.
 7560719,MDEwOlJlcG9zaXRvcnk3NTYwNzE5,jeremykendall/php-domain-parser,PHP,2013-01-11,0,1249,Public Suffix List based domain parsing implemented in PHP
 7560960,MDEwOlJlcG9zaXRvcnk3NTYwOTYw,pikock/bootstrap-magic,HTML,2013-01-11,0,1789,Bootstrap themes generator made with AngularJS
 7561862,MDEwOlJlcG9zaXRvcnk3NTYxODYy,ideawu/ssdb,C++,2013-01-11,0,8324,"SSDB - A fast NoSQL database, an alternative to Redis"
@@ -48933,6 +48933,7 @@ id,node_id,name,language,created,archived,stars,description
 432180204,R_kgDOGcKL7A,aimeos/aimeos-headless,JavaScript,2021-11-26,0,2585,"Aimeos cloud-native, API-first ecommerce headless distribution based on Laravel for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce"
 432216041,R_kgDOGcMX6Q,editso/fuso,Rust,2021-11-26,0,1942,"一款体积小, 快速, 稳定, 高效, 轻量的内网穿透, 端口转发工具 支持多连接,级联代理,传输加密 (A small volume, fast, stable, efficient, and lightweight intranet penetration, port forwarding tool supports multiple connections, cascading proxy,…"
 432433088,R_kgDOGcZnwA,icon11-community/Folder-Ico,,2021-11-27,0,3525,Ico repository for Folder11
+432452371,R_kgDOGcazEw,zhuozhiyongde/PKU-Art,CSS,2021-11-27,0,401,一个北大教学网的美化样式
 432476753,R_kgDOGccSUQ,lizhipay/acg-faka,PHP,2021-11-27,0,6032,个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
 432596002,R_kgDOGcjkIg,zetaloop/ExplorerPatcher,C,2021-11-28,1,2012,ExplorerPatcher Chinese L10n - 在 Windows 11 上恢复高效的工作环境
 432598139,R_kgDOGcjsew,plugdata-team/plugdata,C,2021-11-28,0,2422,"Pure Data as a plugin, with a new GUI"
@@ -54009,6 +54010,7 @@ id,node_id,name,language,created,archived,stars,description
 627480054,R_kgDOJWaV9g,eosphoros-ai/DB-GPT,Python,2023-04-13,0,20389,Open-Source Product for Controlled Data Agents
 627512543,R_kgDOJWcU3w,nomic-ai/gpt4all-chat,C++,2023-04-13,1,1250,gpt4all-j chat
 627512878,R_kgDOJWcWLg,puffinsoft/jscanify,JavaScript,2023-04-13,0,1798,The Javascript document scanning library.
+627536768,R_kgDOJWdzgA,camera-2018/hdu-cs-wiki,Vue,2023-04-13,0,266,HDU 计算机科学讲义 如果对你🫵的学习📚有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！
 627549710,R_kgDOJWemDg,grishka/NearDrop,Swift,2023-04-13,0,6373,An unofficial Google Nearby Share/Quick Share app for macOS
 627561173,R_kgDOJWfS1Q,mlc-ai/web-llm,TypeScript,2023-04-13,0,19454,High-performance In-browser LLM Inference Engine
 627567877,R_kgDOJWftBQ,openrundev/openrun,Go,2023-04-13,0,1012,"Deployment platform for teams to deploy internal tools. Deploy web apps declaratively, on a single-node or on Kubernetes, with OIDC/SAML auth and RBAC."
@@ -55774,6 +55776,7 @@ id,node_id,name,language,created,archived,stars,description
 695770822,R_kgDOKXiexg,fastai/lm-hackers,Jupyter Notebook,2023-09-24,0,1870,Hackers' Guide to Language Models
 695833506,R_kgDOKXmTog,laixintao/flameshow,Python,2023-09-24,0,1127,A terminal Flamegraph viewer.
 695864515,R_kgDOKXoMww,hacksider/Deep-Live-Cam,Python,2023-09-24,0,99377,real time face swap and one-click video deepfake with only a single image
+695888614,R_kgDOKXpq5g,zhuozhiyongde/Introduction-to-Computer-System-2023Fall-PKU,Assembly,2023-09-24,0,599,北京大学 2023 年秋计算机系统导论课程（ICS）作业、笔记、经验
 696013725,R_kgDOKXxTnQ,danielbrendel/hortusfox-web,PHP,2023-09-24,0,1705,Self-hosted collaborative plant management and tracking system for plant enthusiasts
 696023668,R_kgDOKXx6dA,pondorasti/emojis,TypeScript,2023-09-24,0,1764,Turn your ideas into emojis in seconds. Generate your favorite Slack emojis with just one click.
 696098135,R_kgDOKX2dVw,saisathvik1/OSCP-Cheatsheet,,2023-09-25,0,1208,OSCP Cheatsheet by Sai Sathvik Ruppa
