@@ -126,7 +126,19 @@ python -m trending snapshot     # record today's totals
 python -m trending backfill     # fetch earlier history
 ```
 
-Forks run the whole thing for free on GitHub Actions and Pages: see [docs/hosting.md](docs/hosting.md).
+## Fork it to track your own corner of open source
+
+A fork is a complete, free tracker of its own: daily snapshots, rankings, an API and a site on GitHub Pages. Use it
+for your organization's repositories, your ecosystem, or the competitors you watch.
+
+1. Fork this repository.
+2. Put the repositories you care about in `tracked.txt` and `collections/` (delete the collections you do not want).
+3. In the fork's settings: set Pages to deploy from GitHub Actions, and add a repository variable
+   `TRENDING_TIERS` with the value `named` so it tracks only your list.
+4. Enable Actions in the fork and run the "Daily snapshot" workflow once.
+
+Your site appears at `https://YOUR-NAME.github.io/trending/` and updates itself every day. Details are in
+[docs/hosting.md](docs/hosting.md). If you build something with it, open a discussion and show it.
 
 ## How it works
 

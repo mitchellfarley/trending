@@ -19,11 +19,14 @@ trending.co (Netlify, free plan) ───────┘  proxies every request
 
 ## Run your own copy
 
-1. Fork the repository and create an empty `data` branch
-   (`git switch --orphan data && git commit --allow-empty -m "start" && git push origin data`).
-2. In the fork's settings, set Pages to deploy from GitHub Actions.
+1. Fork the repository. The `data` branch is created for you on the first run.
+2. In the fork's settings, set Pages to deploy from GitHub Actions, and enable Actions.
 3. Run the "Daily snapshot" workflow once by hand. It discovers repositories and takes the first snapshot.
 4. Optional: deploy the `proxy/` folder to Netlify and set `TRENDING_DATA_ORIGIN` to your Pages address.
+
+To track only the repositories named in `tracked.txt` and `collections/`, set the repository variable
+`TRENDING_TIERS` to `named`. Without it a fork tracks everything this project does, which is about 78,000
+repositories.
 
 Set the repository variables `TRENDING_SITE_URL` and `TRENDING_REPO_URL` if you want the built pages to point at
 your copy.
