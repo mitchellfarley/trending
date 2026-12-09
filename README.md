@@ -40,7 +40,7 @@ an API, README charts and public-domain data. No account, no key, no cost.
 | **Trending** | The repositories that gained the most stars today, this week and this month, overall and for 25 languages. |
 | **Breakout** | The repositories growing fastest relative to their size, so small projects taking off are not buried. |
 | **Collections** | 138 curated lists (vector databases, coding agents, web frameworks and more), each ranked by recent growth. |
-| **Context** | Hacker News discussions shown beside the repositories they link to. |
+| **Context** | Hacker News discussions shown beside the repositories they link to. Show HN can also match a repository's configured homepage. |
 | **Charts and badges** | Live images for any tracked repository, ready to paste into a README. |
 | **Open data** | Every daily snapshot as a CSV file, public domain. |
 

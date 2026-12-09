@@ -17,7 +17,7 @@ import zlib
 
 BACKFILL_SHARDS = 64
 SERIES_SHARDS = 1024
-REPO_FIELDS = ["id", "node_id", "name", "language", "created", "archived", "stars", "description"]
+REPO_FIELDS = ["id", "node_id", "name", "language", "created", "archived", "stars", "description", "homepage"]
 
 
 @dataclasses.dataclass
@@ -30,6 +30,7 @@ class Repo:
     archived: bool = False
     description: str = ""
     stars: int = 0
+    homepage: str = ""
 
 
 def clean(text, limit=200):
@@ -64,13 +65,15 @@ def load_repos(data):
                 id=int(row["id"]), node_id=row["node_id"], name=row["name"], language=row["language"],
                 created=row["created"], archived=row["archived"] == "1",
                 description=row["description"], stars=int(row["stars"] or 0),
+                homepage=row.get("homepage") or "",
             )
     return repos
 
 
 def save_repos(data, repos):
     rows = [
-        [r.id, r.node_id, r.name, r.language, r.created, "1" if r.archived else "0", r.stars, r.description]
+        [r.id, r.node_id, r.name, r.language, r.created, "1" if r.archived else "0", r.stars, r.description,
+         r.homepage]
         for r in sorted(repos.values(), key=lambda r: r.id)
     ]
     _write(os.path.join(data, "repos.csv"), REPO_FIELDS, rows)
