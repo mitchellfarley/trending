@@ -322,14 +322,17 @@ def page_home(meta, lists, series, repos, cols, discussed=()):
         stars, forks = meta["project"]["stars"], meta["project"]["forks"]
         counts = (f'<a class="count" href="{REPO_URL}/stargazers"><b>{num(stars)}</b> {"star" if stars == 1 else "stars"}</a>'
                   f'<a class="count" href="{REPO_URL}/forks"><b>{num(forks)}</b> {"fork" if forks == 1 else "forks"}</a>')
+    # A round figure reads better than an exact count that changes daily; the exact one is in meta.json.
+    tracked = (f"more than {num(meta['tracked'] // 1000 * 1000)}" if meta["tracked"] >= 2000
+               else num(meta["tracked"]))
     waiting = meta["tracked"] - meta["with_history"]
     progress = (f" History is loaded for {num(meta['with_history'])} so far; the rest are added a few thousand a day."
                 if waiting > 0 else "")
     body = f"""
 <main>
 <h1>What is rising in open source, recorded every day.</h1>
-<p class="lede">trending is an open project that records the star count of {num(meta['tracked'])} GitHub repositories
-every day and publishes the result as free data: rankings, an API and charts for your README.</p>
+<p class="lede">trending tracks {tracked} GitHub repositories and records their stars every day.
+The rankings, the API, the README charts and the data itself are free and open.</p>
 <div class="actions">
   <a class="btn primary" href="{REPO_URL}">View on GitHub</a>
   <a class="btn" href="{REPO_URL}/blob/main/CONTRIBUTING.md">Contribute</a>
