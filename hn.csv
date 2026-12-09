@@ -1,0 +1,42 @@
+item,repo_id,created,points,comments,title
+50428756,400501136,2026-11-09,1,0,"MuJoCo 4: Studio and Filament, Deformables, Speculative Contacts"
+50443728,35866694,2026-11-10,2,0,Rocket.Chat 9.0.0
+50447937,1035029907,2026-11-10,2,0,Pi: Virtual Models
+50449631,965415649,2026-11-11,2,0,Private Chat Thread Exfiltration
+50451913,937253475,2026-11-11,2,1,"Cloud Projects sessions run at low reasoning effort while effort_level is ""high"""
+50462217,965415649,2026-11-12,1,0,Subscription Sharing usage limit on app blocking OpenAI model usage after reset
+50463487,81598961,2026-11-12,5,1,Timsort
+50471793,724712,2026-11-12,315,9,Rust 1.100
+50476702,95817032,2026-11-13,2,0,"Gel: Supercharges Postgres with a modern data model, graph queries and Auth"
+50477704,937253475,2026-11-13,26,7,"Anthropic carelessly killed a Claude Code feature users built on, no warning"
+50481715,612354784,2026-11-13,5,1,llama.cpp v1.0
+50484682,642497346,2026-11-13,9,1,"Show HN: Langfuse AI Gateway, open source rust gateway to trace every LLM call"
+50505734,965415649,2026-11-15,2,1,Codex is deprecating plan mode
+50508293,92829622,2026-11-15,1,0,Daptin Plus an LLM Router
+50509205,138754790,2026-11-15,2,1,DuckDB might soon support more than 38 digits
+50537156,167174,2026-11-17,381,204,jQuery 4.1.0
+50539610,156939672,2026-11-17,474,120,Microsoft's ONNX Runtime has disappeared from GitHub
+50546498,333303663,2026-11-18,2,0,Bytebase: Open-source database governance platform
+50546541,391740664,2026-11-18,1,0,OpenMetadata: The Open Context Layer for Data and AI
+50549424,49662222,2026-11-18,2,0,GraalVM fixed the java4shell bug in September
+50557008,257485422,2026-11-19,2,0,Vite Remote Code Execution
+50558906,149121954,2026-11-19,464,139,Someone reported java4shell bug in September 2026
+50560411,1903522,2026-11-19,5,0,PHP-FPM request smuggling allows unauthenticated remote code execution
+50561210,1903522,2026-11-19,3,0,PHP Timezone cache use-after-free can lead to remote code execution
+50562890,1903522,2026-11-19,1,0,PHP: Mixed-case HTTPS and FTPS URLs can expose data in plaintext
+50569315,1903522,2026-11-20,13,2,PHP advisory: mixed-case HTTPS and FTPS URLs can expose data in plaintext
+50570972,747512,2026-11-20,2,0,Clojure: Deserialization of Untrusted Data Allows Remote Code Execution
+50631281,951115072,2026-11-24,1,0,Show HN: Bifrost hit 10k stars on GitHub
+50675069,1035029907,2026-11-28,30,6,Google adding official Google AI plan support to Pi coding agent
+50677445,552661142,2026-11-28,1,4,LangChain DevContainer
+50677979,119190187,2026-11-28,1,0,Gitleaks – detect secrets in Git repos
+50678433,937253475,2026-11-28,5,0,"Claude Code wastes millions of tokens for ""Waiting"" notifications"
+50681170,747319327,2026-11-28,1,0,How do you know your AI agent is quietly wrong in production?
+50682659,510607652,2026-11-28,396,242,PocketBase has moved off GitHub
+50752140,612354784,2026-12-03,2,0,Llama.cpp added support for unreleased qwen4 models
+50771913,169677297,2026-12-05,6,0,V Programming Language 0.5.3
+50790257,937253475,2026-12-07,2,0,Claude in Chrome blocks all of amazon.com
+50796712,937253475,2026-12-07,1,1,Claude in Chrome Blocking *.amazon.com
+50800030,357728969,2026-12-07,2,0,Bun lint and Bun format are merged
+50803835,16408992,2026-12-08,5,0,Neovim v0.12.7 Released
+50816365,436658287,2026-12-08,1,0,Surrealdb 4.0.2
