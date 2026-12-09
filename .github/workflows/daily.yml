@@ -32,6 +32,15 @@ jobs:
       TRENDING_LIVE_COUNTS: "1"
     steps:
       - uses: actions/checkout@v4
+      - name: Create the data branch on first run
+        # Lets a fork start with no manual setup: an empty commit becomes the data branch.
+        run: |
+          if ! git ls-remote --exit-code --heads origin data >/dev/null; then
+            export GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+            export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+            tree=$(git hash-object -t tree -w /dev/null)
+            git push origin "$(git commit-tree "$tree" -m "start"):refs/heads/data"
+          fi
       - uses: actions/checkout@v4
         with:
           ref: data
@@ -41,9 +50,15 @@ jobs:
           python-version: "3.12"
       - name: Find repositories to track
         run: |
-          tiers="--tier new --tier named"
-          # The full sweep of established repositories is slow, so do it weekly.
-          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "00" ]; then tiers="$tiers --tier established"; fi
+          # A fork that only wants its own list sets the repository variable TRENDING_TIERS to "named".
+          chosen="${{ vars.TRENDING_TIERS }}"
+          if [ -n "$chosen" ]; then
+            tiers=""; for t in $chosen; do tiers="$tiers --tier $t"; done
+          else
+            tiers="--tier new --tier named"
+            # The full sweep of established repositories is slow, so do it weekly.
+            if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "00" ]; then tiers="$tiers --tier established"; fi
+          fi
           python -m trending discover $tiers
       - name: Take the snapshot
         run: python -m trending snapshot
