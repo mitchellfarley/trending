@@ -242,7 +242,7 @@ def layout(title, description, body, root, meta, path=""):
 <body>
 <div class="wrap">
 <header class="top">
-  <a class="brand" href="{root}">trending<span>.</span></a>
+  <a class="brand" href="{root}">trending <span aria-hidden="true">☄️</span></a>
   <nav><a href="{root}collections/">Collections</a><a href="{REPO_URL}#api">API</a><a href="{REPO_URL}">GitHub</a></nav>
 </header>
 {body}
