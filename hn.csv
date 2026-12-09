@@ -70,7 +70,7 @@ item,repo_id,created,points,comments,title
 50742964,1200598308,2026-12-03,1,1,Faster Grep for Agents
 50743815,787076358,2026-12-03,1,0,Firecrawl Local
 50744076,1428752627,2026-12-03,2,0,"Build, release, and operate Xbox games from your terminal"
-50744488,1428752627,2026-12-03,195,95,Xbox partners CLI
+50744488,1428752627,2026-12-03,196,95,Xbox partners CLI
 50744529,1473478656,2026-12-03,1,0,Counter-Strike 1.6 recreated inside AutoCAD
 50744619,1471229692,2026-12-03,94,82,"Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust"
 50746575,12306800,2026-12-03,1,0,A Tox-based instant messaging and video chat client
@@ -146,7 +146,7 @@ item,repo_id,created,points,comments,title
 50790663,5736080,2026-12-07,342,222,"FreeCAD 26.3 released, moving to three releases a year"
 50792210,1480955049,2026-12-07,2,0,"Go Anything: Migrate your app to Go, and check it still behaves the same"
 50792935,1480450111,2026-12-07,4,0,WSM: Run macOS Applications on Windows
-50792978,1484365786,2026-12-07,35,0,Sparse attention offload to SSD from MiniMax
+50792978,1484365786,2026-12-07,36,0,Sparse attention offload to SSD from MiniMax
 50793029,138393139,2026-12-07,2,0,The Book of Secret Knowledge
 50793285,1467655981,2026-12-07,2,0,Game Asset Studio
 50794419,197018189,2026-12-07,1,0,Vue Flow is now part of xyflow
@@ -186,5 +186,5 @@ item,repo_id,created,points,comments,title
 50813814,455878073,2026-12-08,1,1,Show HN: Warpgate 0.32 – open-source bastion with post-quantum TLS and SSH
 50814752,1433612617,2026-12-08,1,0,LinuxRunner – Linux on iOS(>=iPhone 6s) via sideload
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
-50816365,436658287,2026-12-08,1,0,Surrealdb 4.0.2
+50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,1,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
