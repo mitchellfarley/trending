@@ -122,7 +122,7 @@ item,repo_id,created,points,comments,title
 50773224,11061773,2026-12-05,270,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
 50773373,553665726,2026-12-05,2,0,XZ Utils 5.8.5: LZMA2 encoder bug can corrupt compressed data
-50774390,1426636867,2026-12-05,72,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+50774390,1426636867,2026-12-05,73,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
 50775031,281975310,2026-12-05,3,0,Type-challenges: Collection of TypeScript type challenges
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
@@ -188,3 +188,4 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,1,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
+50818064,1470611610,2026-12-09,2,1,Anneal – Formal verification for Rust programs in Lean 4
