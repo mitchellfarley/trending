@@ -1,13 +1,14 @@
 // Draws a star history chart (SVG) or returns the raw series (JSON) for one
 // repository, from the static series files that the daily build publishes.
 //
-//   /chart/OWNER/REPO.svg            ?days=90  ?theme=light|dark
+//   /chart/OWNER/REPO.svg            ?days=90|all  ?theme=light|dark
 //   /badge/OWNER/REPO.svg            ?theme=light|dark
 //   /api/v1/repos/OWNER/REPO.json
 
 const ORIGIN = (process.env.TRENDING_DATA_ORIGIN || "https://mitchellfarley.github.io/trending").replace(/\/$/, "");
 const SHARDS = 1024; // must match SERIES_SHARDS in trending/store.py
 const TTL_MS = 10 * 60 * 1000;
+const MAX_DAYS = 36500;
 const cache = new Map();
 
 export const config = { path: ["/chart/:owner/:repo", "/badge/:owner/:repo", "/api/v1/repos/:owner/:repo"] };
@@ -145,7 +146,9 @@ export default async function handler(request, context) {
   const repo = (context.params.repo || "").replace(/\.(svg|json)$/i, "");
   const name = `${owner}/${repo}`;
   const theme = ["light", "dark"].includes(url.searchParams.get("theme")) ? url.searchParams.get("theme") : "auto";
-  const days = Math.min(3650, Math.max(7, parseInt(url.searchParams.get("days") || "365", 10) || 365));
+  // ?days=all shows everything recorded, back to the repository's first star when that is known.
+  const wanted = url.searchParams.get("days") || "365";
+  const days = wanted === "all" ? MAX_DAYS : Math.min(MAX_DAYS, Math.max(7, parseInt(wanted, 10) || 365));
   const headers = {
     "Cache-Control": "public, max-age=1800, s-maxage=3600",
     "Access-Control-Allow-Origin": "*",

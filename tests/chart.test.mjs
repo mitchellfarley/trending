@@ -56,3 +56,13 @@ test("weekly badge shows no seven-day figure without seven gains", () => {
   assert.match(svg, /Not enough history/);
   assert.match(svg, /a\/&lt;b&gt;/);
 });
+
+test("?days=all shows the whole recorded history", async (t) => {
+  const gains = Array.from({ length: 5000 }, () => 1);
+  const series = { repo: "acme/old", start: "2013-01-06", first: 0, gains };
+  t.mock.method(globalThis, "fetch", async () => Response.json({ repos: { "acme/old": series } }));
+  const get = (query) => handler(new Request(`https://example.org/chart/acme/old.svg${query}`),
+    { params: { owner: "acme", repo: "old.svg" } });
+  assert.match(await (await get("?days=all")).text(), /in 5000 days/);
+  assert.match(await (await get("")).text(), /in 365 days/);
+});

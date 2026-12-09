@@ -5,6 +5,7 @@ import unittest
 from unittest import mock
 
 from trending import build, rank, store
+from trending import backfill
 from trending.backfill import parse_history
 
 
@@ -147,6 +148,32 @@ class StoreTest(unittest.TestCase):
         self.assertEqual(store.series_shard("Torvalds/Linux"), store.series_shard("torvalds/linux"))
         # Fixed value: the chart function computes the same shard in JavaScript.
         self.assertEqual(store.series_shard("torvalds/linux"), 913)
+
+
+class FullHistoryTest(unittest.TestCase):
+    def test_follows_pages_until_a_short_one(self):
+        week = 1796515200  # Sunday 2026-12-06
+        pages = {1: [{"week": week - 7 * 86400 * n, "days": [1] * 7} for n in range(30)],
+                 2: [{"week": week - 7 * 86400 * (30 + n), "days": [2] * 7} for n in range(4)]}
+
+        class Client:
+            calls = []
+
+            def check(self, resource):
+                pass
+
+            def get(self, path, **params):
+                self.calls.append(params["page"])
+                return 200, pages.get(params["page"], []), {}
+
+        client = Client()
+        weeks = backfill.full_history(client, 1)
+        self.assertEqual(client.calls, [1, 2])
+        self.assertEqual(len(weeks), 34)
+        last_day, gains, partial = parse_history(weeks, "2026-12-09")
+        self.assertEqual(last_day, "2026-12-08")
+        self.assertEqual(len(gains), 33 * 7 + 3)
+        self.assertEqual(gains[0], 2)
 
 
 if __name__ == "__main__":
