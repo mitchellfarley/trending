@@ -76,7 +76,8 @@ img.chart { max-width: 100%; height: auto; border: 1px solid var(--line); border
 footer { margin: 70px 0 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 @media (max-width: 560px) {
   ol.list li { grid-template-columns: 22px minmax(0, 1fr) 78px; }
-  ol.list li svg.spark { display: none; }
+  /* The third column is dropped on phones, so its content must not take a grid cell. */
+  ol.list li svg.spark, ol.list li > span:empty { display: none; }
   nav a { margin-left: 12px; }
 }
 .hn { color: inherit; }
