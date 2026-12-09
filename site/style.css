@@ -84,3 +84,6 @@ footer { margin: 70px 0 40px; padding-top: 20px; border-top: 1px solid var(--lin
 .talk li { padding: 10px 0; border-top: 1px solid var(--line); display: grid; gap: 2px; }
 .talk .hn { color: var(--muted); font-size: 14px; text-decoration: none; }
 .talk .hn:hover { text-decoration: underline; }
+.count { align-self: center; color: var(--muted); font-size: 14px; text-decoration: none; margin-left: 6px; }
+.count b { color: var(--fg); }
+.count:hover { text-decoration: underline; }

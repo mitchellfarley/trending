@@ -29,6 +29,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       TRENDING_SITE_URL: ${{ vars.TRENDING_SITE_URL }}
       TRENDING_REPO_URL: ${{ vars.TRENDING_REPO_URL }}
+      TRENDING_LIVE_COUNTS: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4

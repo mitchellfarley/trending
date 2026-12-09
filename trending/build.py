@@ -5,6 +5,7 @@ import json
 import os
 import re
 import shutil
+import urllib.request
 from urllib.parse import urlsplit
 
 from . import collections, hn, rank, store
@@ -35,6 +36,32 @@ def write_text(out, path, text):
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as fh:
         fh.write(text)
+
+
+def project_stats(repos, series):
+    """Stars and forks of this project's own repository, for the home page.
+
+    Uses the latest snapshot. With TRENDING_LIVE_COUNTS set (the scheduled jobs do) it asks the API for the current
+    numbers so the page is not a day behind, and falls back to the snapshot.
+    """
+    name = "/".join(urlsplit(REPO_URL).path.strip("/").split("/")[:2])
+    stats = None
+    repo = next((r for r in repos.values() if r.name.lower() == name.lower()), None)
+    s = series.get(repo.id) if repo else None
+    if s:
+        stats = {"stars": s.totals[-1], "forks": s.latest_forks() or 0}
+    if os.environ.get("TRENDING_LIVE_COUNTS") and "github.com" in REPO_URL:
+        try:
+            request = urllib.request.Request(f"https://api.github.com/repos/{name}", headers={"User-Agent": "trending"})
+            token = os.environ.get("GITHUB_TOKEN")
+            if token:
+                request.add_header("Authorization", f"Bearer {token}")
+            with urllib.request.urlopen(request, timeout=10) as response:
+                doc = json.load(response)
+            stats = {"stars": doc["stargazers_count"], "forks": doc["forks_count"]}
+        except (OSError, KeyError, ValueError):
+            pass
+    return stats
 
 
 def build(data, out, log=print):
@@ -127,7 +154,7 @@ def build(data, out, log=print):
         write_json(out, f"api/v1/series/{shard:04d}.json", dict(day=latest, repos=shards.get(shard, {})))
 
     meta = dict(envelope, tracked=len(repos), with_history=sum(1 for s in series.values() if len(s.totals) > 7), collections=len(cols),
-                languages=len(languages), repo=REPO_URL)
+                languages=len(languages), repo=REPO_URL, project=project_stats(repos, series))
     write_json(out, "api/v1/meta.json", meta)
 
     # Website
@@ -249,6 +276,11 @@ def page_home(meta, lists, series, repos, cols, discussed=()):
                 f'stories of the last {hn.DISPLAY_MAX_AGE_DAYS} days. Shown for context; they do not affect the ranking.</p>'
                 f'<ul class="talk">{lines}</ul>'
                 f'<p class="sub" style="margin-top:14px">All of them are in the <a href="api/v1/hn.json">API</a>.</p>')
+    counts = ""
+    if meta.get("project"):
+        stars, forks = meta["project"]["stars"], meta["project"]["forks"]
+        counts = (f'<a class="count" href="{REPO_URL}/stargazers"><b>{num(stars)}</b> {"star" if stars == 1 else "stars"}</a>'
+                  f'<a class="count" href="{REPO_URL}/forks"><b>{num(forks)}</b> {"fork" if forks == 1 else "forks"}</a>')
     waiting = meta["tracked"] - meta["with_history"]
     progress = (f" History is loaded for {num(meta['with_history'])} so far; the rest are added a few thousand a day."
                 if waiting > 0 else "")
@@ -260,6 +292,7 @@ every day and publishes the result as free data: rankings, an API and charts for
 <div class="actions">
   <a class="btn primary" href="{REPO_URL}">View on GitHub</a>
   <a class="btn" href="{REPO_URL}/blob/main/CONTRIBUTING.md">Contribute</a>
+  {counts}
 </div>
 
 <h2>Trending now</h2>

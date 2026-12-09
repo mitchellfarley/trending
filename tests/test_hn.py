@@ -35,7 +35,8 @@ class SweepTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.data = self.tmp.name
-        store.save_repos(self.data, {1: repo(1, "a/alpha", stars=500), 2: repo(2, "b/beta", stars=90)})
+        store.save_repos(self.data, {1: repo(1, "a/alpha", stars=500), 2: repo(2, "b/beta", stars=90),
+                                     3: repo(3, "mitchellfarley/trending", stars=12)})
         self.now = 1796774400  # 2026-12-09 00:00 UTC
 
     def tearDown(self):
@@ -75,7 +76,7 @@ class SweepTest(unittest.TestCase):
 
     def test_build_attaches_stories_without_changing_the_order(self):
         store.save_snapshot(self.data, "2026-12-07", {1: (400, 1), 2: (80, 1)})
-        store.save_snapshot(self.data, "2026-12-08", {1: (500, 1), 2: (90, 1)})
+        store.save_snapshot(self.data, "2026-12-08", {1: (500, 1), 2: (90, 1), 3: (12, 4)})
         store.save_hn(self.data, {7: (2, "2026-12-08", 300, 120, "Show HN: beta")})
         out = os.path.join(self.data, "dist")
         build.build(self.data, out, log=lambda m: None)
@@ -87,7 +88,10 @@ class SweepTest(unittest.TestCase):
         with open(os.path.join(out, "api/v1/hn.json"), encoding="utf-8") as fh:
             self.assertEqual([i["repo"] for i in json.load(fh)["items"]], ["b/beta"])
         with open(os.path.join(out, "index.html"), encoding="utf-8") as fh:
-            self.assertIn("news.ycombinator.com/item?id=7", fh.read())
+            page = fh.read()
+        self.assertIn("news.ycombinator.com/item?id=7", page)
+        self.assertIn("<b>12</b> stars", page)
+        self.assertIn("<b>4</b> forks", page)
 
 
 if __name__ == "__main__":
