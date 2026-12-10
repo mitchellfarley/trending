@@ -112,24 +112,24 @@ item,repo_id,created,points,comments,title
 50766671,1480450111,2026-12-04,2,0,WSM 0.2.4
 50766728,1479882595,2026-12-04,1,0,`walle` – a utility that cleans up after your coding agents
 50766735,1360644822,2026-12-04,3,3,Glasshouse Home – Fixing Privacy LG TVs Plus Custom Dashboards
-50767258,430744346,2026-12-04,7,0,Fframes: Programmatic video rendering framework in Rust
+50767258,430744346,2026-12-04,8,0,Fframes: Programmatic video rendering framework in Rust
 50767806,1459971684,2026-12-04,13,2,Port your codebase to Rust with AI coding agents
 50768307,1407738188,2026-12-04,1,0,Xolotl: Open-source engine for running MoE models on a normal PC
 50769076,1407950271,2026-12-05,98,1,"OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
 50769342,1407950271,2026-12-05,266,162,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
 50770010,1453357079,2026-12-05,3,0,/visualize Turn a prompt into an interactive visual explainer
 50771913,169677297,2026-12-05,6,0,V Programming Language 0.5.3
-50772977,15991457,2026-12-05,635,344,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
+50772977,15991457,2026-12-05,636,344,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
 50773105,1479971891,2026-12-05,140,60,OpenAI mcpfs: MCP Filesystem Tools
 50773224,11061773,2026-12-05,271,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
 50773373,553665726,2026-12-05,2,0,XZ Utils 5.8.5: LZMA2 encoder bug can corrupt compressed data
-50774390,1426636867,2026-12-05,75,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+50774390,1426636867,2026-12-05,77,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
 50775031,281975310,2026-12-05,3,0,Type-challenges: Collection of TypeScript type challenges
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
 50778562,1424539377,2026-12-05,9,3,"Show HN: Study with a pen and paper, using AI as a tutor and grader"
-50778583,1480450111,2026-12-05,148,83,Windows Subsystem for macOS
+50778583,1480450111,2026-12-05,151,85,Windows Subsystem for macOS
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
@@ -145,7 +145,7 @@ item,repo_id,created,points,comments,title
 50789800,830523531,2026-12-07,4,1,wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax
 50790068,784742855,2026-12-07,2,0,PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)
 50790257,937253475,2026-12-07,2,0,Claude in Chrome blocks all of amazon.com
-50790663,5736080,2026-12-07,345,223,"FreeCAD 26.3 released, moving to three releases a year"
+50790663,5736080,2026-12-07,346,226,"FreeCAD 26.3 released, moving to three releases a year"
 50792210,1480955049,2026-12-07,2,0,"Go Anything: Migrate your app to Go, and check it still behaves the same"
 50792935,1480450111,2026-12-07,4,0,WSM: Run macOS Applications on Windows
 50792978,1484365786,2026-12-07,36,0,Sparse attention offload to SSD from MiniMax
@@ -161,7 +161,7 @@ item,repo_id,created,points,comments,title
 50797747,241524703,2026-12-07,2,0,Secretive: Protect your SSH keys with your Mac's Secure Enclave
 50799512,1450525814,2026-12-07,2,0,Arke: File explorer for Windows that never freezes. GPU-rendered written in Rust
 50800030,357728969,2026-12-07,2,0,Bun lint and Bun format are merged
-50800728,30551167,2026-12-07,11,3,"The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability"
+50800728,30551167,2026-12-07,11,4,"The Magic of Lisp, the Speed of C: How ChrysaLisp Delivers Malleability"
 50800891,112024290,2026-12-07,1,1,"Show HN: Apprise v2.4.0 – 200M+ Downloads, 200 Services – A WUPHF reality"
 50801595,1468587428,2026-12-07,7,3,"Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs"
 50801809,1305213943,2026-12-07,3,0,Opengym: The gym tracker you host yourself
@@ -183,7 +183,7 @@ item,repo_id,created,points,comments,title
 50809077,995289258,2026-12-08,1,0,Show HN: Dompdf.js – 10k-page vector PDFs from DOM in the browser (Rust/WASM)
 50809336,1480450111,2026-12-08,4,0,Xcode Running on Windows
 50809395,110724756,2026-12-08,1,0,Why am I unable to connect to a (Google Colab) runtime?
-50810048,1483717271,2026-12-08,4,1,Show HN: Nanolize – Simplify any repo into a smaller one using coding agents
+50810048,1483717271,2026-12-08,4,3,Show HN: Nanolize – Simplify any repo into a smaller one using coding agents
 50810649,1470611610,2026-12-08,4,0,Formal verification for Rust programs in Lean 4
 50810761,1409806011,2026-12-08,1,0,VibeOffice – a free office suite that runs in the browser
 50811324,1474103113,2026-12-08,1,0,"Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
@@ -192,7 +192,7 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,750,207,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,768,216,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
@@ -201,10 +201,22 @@ item,repo_id,created,points,comments,title
 50822904,187403699,2026-12-09,3,0,"Age: A simple, modern and secure encryption tool"
 50823102,1468870358,2026-12-09,2,0,Hisense TV are also watching you
 50823284,759893102,2026-12-09,1,0,What do you use PGlite for?
-50824209,37912398,2026-12-09,7,1,Nginx 1.31.11 and 1.30.9 (6x CVEs)
+50824209,37912398,2026-12-09,8,1,Nginx 1.31.11 and 1.30.9 (6x CVEs)
 50826493,937253475,2026-12-09,2,0,"Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
 50828902,20580498,2026-12-09,1,0,CVE-2026-124275: kube-apiserver remote code execution via data race
 50829521,241524703,2026-12-09,2,0,Secretive adds support for ECDSA P384 (and makes them the default)
 50831640,1471422729,2026-12-10,4,1,"Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
-50831718,1457238537,2026-12-10,1,0,Githubnext/projections: Review code changes (without reviewing code)
-50832105,31768514,2026-12-10,1,0,Aedes v2.0.0 released – barebone MQTT broker for Node.js
+50831718,1457238537,2026-12-10,3,2,Githubnext/projections: Review code changes (without reviewing code)
+50832105,31768514,2026-12-10,3,0,Aedes v2.0.0 released – barebone MQTT broker for Node.js
+50832258,322484700,2026-12-10,2,0,Jujutsu (Jj) v0.48.0 Released
+50832435,107914493,2026-12-10,3,0,Datasette 1.0a48 adds drag-and-drop CSV/JSON import and trusted queries
+50834275,1062261519,2026-12-10,65,0,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+50835017,1426287665,2026-12-10,3,0,Blaze: Incremental rust builds up to 92x faster than cargo/rustc
+50835029,1112533539,2026-12-10,1,0,Help to get Mistral Vibe Desktop open sourced
+50835208,1402635154,2026-12-10,1,1,"The agentic native operating system, veda can now run with local LLMs"
+50835397,1396397208,2026-12-10,2,0,Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents
+50835696,432717637,2026-12-10,1,0,"Show HN: A comprehensive, efficient, and reusable util function library of Go"
+50836105,1481116531,2026-12-10,3,0,"Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender"
+50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
+50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
+50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
