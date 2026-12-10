@@ -79,4 +79,13 @@ jobs:
           path: dist
       - id: deploy
         if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        # GitHub sometimes cannot find the artifact for a few seconds after the upload,
+        # so a failed deploy is tried once more instead of failing the run.
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before deploying again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - name: Deploy again
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
