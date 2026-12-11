@@ -125,7 +125,7 @@ item,repo_id,created,points,comments,title
 50773224,11061773,2026-12-05,272,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
 50773373,553665726,2026-12-05,2,0,XZ Utils 5.8.5: LZMA2 encoder bug can corrupt compressed data
-50774390,1426636867,2026-12-05,77,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+50774390,1426636867,2026-12-05,78,16,"Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
 50775031,281975310,2026-12-05,3,0,Type-challenges: Collection of TypeScript type challenges
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
@@ -227,7 +227,7 @@ item,repo_id,created,points,comments,title
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,186,72,Artex: AI autonomous penetration testing system
+50846892,1410961834,2026-12-11,187,74,Artex: AI autonomous penetration testing system
 50847102,1148330949,2026-12-11,8,13,pi_agent_rust – Native AI coding agent CLI written in Rust
 50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
@@ -235,5 +235,6 @@ item,repo_id,created,points,comments,title
 50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
 50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
 50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
-50856026,1484161144,2026-12-11,14,1,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,1,0,Crush v1.0.0
+50856026,1484161144,2026-12-11,18,3,"US federal and state law, in Lean 4"
+50856699,987670088,2026-12-11,40,28,Crush v1.0.0
+50857375,1491626650,2026-12-11,2,0,Tear
