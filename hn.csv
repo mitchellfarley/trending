@@ -197,7 +197,7 @@ item,repo_id,created,points,comments,title
 50818064,1470611610,2026-12-09,772,221,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
-50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
+50821298,1481168471,2026-12-09,1,1,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
 50821725,1485318130,2026-12-09,1,0,Running iOS 27 on x86-64 Windows with QEMU and Vulkan
 50822279,1488096929,2026-12-09,1,1,"Canadian federal law, written in Lean 4?"
 50822904,187403699,2026-12-09,3,0,"Age: A simple, modern and secure encryption tool"
@@ -227,16 +227,16 @@ item,repo_id,created,points,comments,title
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,189,74,Artex: AI autonomous penetration testing system
+50846892,1410961834,2026-12-11,192,75,Artex: AI autonomous penetration testing system
 50847102,1148330949,2026-12-11,8,13,pi_agent_rust – Native AI coding agent CLI written in Rust
 50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
-50849504,1488390077,2026-12-11,4,0,Run Apple's ecosystem at near-native speed on Linux
+50849504,1488390077,2026-12-11,5,0,Run Apple's ecosystem at near-native speed on Linux
 50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
 50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
 50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
-50856026,1484161144,2026-12-11,21,3,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,118,78,Crush v1.0.0
+50856026,1484161144,2026-12-11,21,4,"US federal and state law, in Lean 4"
+50856699,987670088,2026-12-11,143,94,Crush v1.0.0
 50857375,1491626650,2026-12-11,2,0,Tear
 50857997,605995490,2026-12-11,1,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
