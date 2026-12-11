@@ -13,7 +13,7 @@ query($ids: [ID!]!) {
   nodes(ids: $ids) {
     ... on Repository {
       id databaseId nameWithOwner stargazerCount forkCount isArchived isPrivate
-      createdAt description primaryLanguage { name }
+      createdAt description homepageUrl primaryLanguage { name }
     }
   }
 }
@@ -34,6 +34,8 @@ def apply(repo, node):
     repo.language = (node.get("primaryLanguage") or {}).get("name") or ""
     repo.description = store.clean(node.get("description"))
     repo.created = (node.get("createdAt") or "")[:10]
+    homepage = node.get("homepageUrl") or ""
+    repo.homepage = homepage if homepage.lower().startswith(("http://", "https://")) else ""
 
 
 def snapshot(client, data, day=None, log=print):

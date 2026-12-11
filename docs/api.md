@@ -31,7 +31,9 @@ Ranking entries (`trending`, `breakout`):
 | `gained` | Stars gained over the period |
 | `growth_pct` | `gained` as a percentage of the stars at the start of the period |
 | `forks`, `forks_gained` | Fork total and forks gained over the period; `null` until enough snapshots exist |
-| `hn` | The most-discussed Hacker News story of the last 30 days that links to the repository (`id`, `url`, `title`, `points`, `comments`, `date`), or `null` |
+| `hn` | The most-discussed Hacker News story of the last 30 days that links to the repository, or a Show HN post that matches its configured homepage (`id`, `url`, `title`, `points`, `comments`, `date`), or `null` |
+
+Homepage matching skips ambiguous URLs. The Show HN pass reads at most one result page for each covered day, so homepage coverage can be partial.
 
 Collection entries carry `stars`, `gained_7d`, `gained_30d`, `forks`, `forks_gained_7d`, `forks_gained_30d` and `hn`.
 
