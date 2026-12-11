@@ -120,7 +120,7 @@ item,repo_id,created,points,comments,title
 50769342,1407950271,2026-12-05,267,162,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
 50770010,1453357079,2026-12-05,3,0,/visualize Turn a prompt into an interactive visual explainer
 50771913,169677297,2026-12-05,6,0,V Programming Language 0.5.3
-50772977,15991457,2026-12-05,636,344,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
+50772977,15991457,2026-12-05,636,345,"OpenSSH: ""switch default key type generated to ECDSA NISTP384"""
 50773105,1479971891,2026-12-05,140,60,OpenAI mcpfs: MCP Filesystem Tools
 50773224,11061773,2026-12-05,272,276,Why not rewrite ESLint in Rust?
 50773307,1445237330,2026-12-05,3,0,Winc is a desktop editor built with Rust and its own rendering engine
@@ -130,7 +130,7 @@ item,repo_id,created,points,comments,title
 50776430,1483794163,2026-12-05,18,2,Collection of AI-checked math and CS formalizations in Lean 4
 50776501,50806714,2026-12-05,3,0,Yubikey-Guide – protect secrets with hardware crypto
 50778562,1424539377,2026-12-05,9,3,"Show HN: Study with a pen and paper, using AI as a tutor and grader"
-50778583,1480450111,2026-12-05,151,87,Windows Subsystem for macOS
+50778583,1480450111,2026-12-05,153,88,Windows Subsystem for macOS
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
@@ -194,7 +194,7 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,770,221,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,771,221,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
@@ -213,7 +213,7 @@ item,repo_id,created,points,comments,title
 50832105,31768514,2026-12-10,3,0,Aedes v2.0.0 released – barebone MQTT broker for Node.js
 50832258,322484700,2026-12-10,2,0,Jujutsu (Jj) v0.48.0 Released
 50832435,107914493,2026-12-10,3,0,Datasette 1.0a48 adds drag-and-drop CSV/JSON import and trusted queries
-50834275,1062261519,2026-12-10,72,5,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+50834275,1062261519,2026-12-10,73,5,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
 50835017,1426287665,2026-12-10,3,0,Blaze: Incremental rust builds up to 92x faster than cargo/rustc
 50835029,1112533539,2026-12-10,1,0,Help to get Mistral Vibe Desktop open sourced
 50835208,1402635154,2026-12-10,1,1,"The agentic native operating system, veda can now run with local LLMs"
@@ -227,7 +227,10 @@ item,repo_id,created,points,comments,title
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,125,45,Artex: AI autonomous penetration testing system
-50847102,1148330949,2026-12-11,6,11,pi_agent_rust – Native AI coding agent CLI written in Rust
-50849504,1488390077,2026-12-11,3,0,Run Apple's ecosystem at near-native speed on Linux
+50846892,1410961834,2026-12-11,176,60,Artex: AI autonomous penetration testing system
+50847102,1148330949,2026-12-11,8,11,pi_agent_rust – Native AI coding agent CLI written in Rust
+50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
+50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
+50849504,1488390077,2026-12-11,4,0,Run Apple's ecosystem at near-native speed on Linux
 50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
+50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
