@@ -194,7 +194,7 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,771,221,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,772,221,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
@@ -217,7 +217,7 @@ item,repo_id,created,points,comments,title
 50835017,1426287665,2026-12-10,3,0,Blaze: Incremental rust builds up to 92x faster than cargo/rustc
 50835029,1112533539,2026-12-10,1,0,Help to get Mistral Vibe Desktop open sourced
 50835208,1402635154,2026-12-10,1,1,"The agentic native operating system, veda can now run with local LLMs"
-50835397,1396397208,2026-12-10,2,0,Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents
+50835397,1396397208,2026-12-10,3,1,Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents
 50835696,432717637,2026-12-10,1,0,"Show HN: A comprehensive, efficient, and reusable util function library of Go"
 50836105,1481116531,2026-12-10,4,0,"Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender"
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
@@ -227,8 +227,8 @@ item,repo_id,created,points,comments,title
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,181,70,Artex: AI autonomous penetration testing system
-50847102,1148330949,2026-12-11,8,11,pi_agent_rust – Native AI coding agent CLI written in Rust
+50846892,1410961834,2026-12-11,185,72,Artex: AI autonomous penetration testing system
+50847102,1148330949,2026-12-11,8,13,pi_agent_rust – Native AI coding agent CLI written in Rust
 50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
 50849504,1488390077,2026-12-11,4,0,Run Apple's ecosystem at near-native speed on Linux
