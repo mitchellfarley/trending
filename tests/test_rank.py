@@ -114,6 +114,20 @@ class SeriesTest(unittest.TestCase):
         self.assertIsNone(col_api["b/backfill-only"]["forks_gained_7d"])
 
 
+class LatestDayTest(unittest.TestCase):
+    def test_history_newer_than_the_latest_snapshot_does_not_move_the_latest_day(self):
+        with tempfile.TemporaryDirectory() as data:
+            store.save_snapshot(data, "2026-12-08", {1: (100, 1), 2: (50, 1)})
+            store.save_snapshot(data, "2026-12-09", {1: (110, 1), 2: (55, 1)})
+            # Repository 2 was backfilled after the snapshot and already covers December 10.
+            store.save_backfill(data, {2: ("2026-12-10", 70, [5, 5, 15])})
+            latest, series = rank.build_series(data, log=lambda _: None)
+            self.assertEqual(latest, "2026-12-09")
+            self.assertEqual(sorted(series), [1, 2])
+            self.assertEqual(list(series[2].totals), [50, 55])
+            self.assertEqual(series[1].gained(1), 10)
+
+
 class HistoryTest(unittest.TestCase):
     def test_parse_history(self):
         # Weeks start on Sunday. 2026-12-06 is a Sunday (1796515200).
