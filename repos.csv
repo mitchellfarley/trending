@@ -8815,7 +8815,7 @@ id,node_id,name,language,created,archived,stars,description
 14315181,MDEwOlJlcG9zaXRvcnkxNDMxNTE4MQ==,KonradIT/goprowifihack,,2013-11-11,1,2175,"Unofficial GoPro WiFi API Documentation - HTTP GET requests for commands, status, livestreaming and media query."
 14315553,MDEwOlJlcG9zaXRvcnkxNDMxNTU1Mw==,oswaldoacauan/ghostium,Handlebars,2013-11-11,0,1264,A Ghost theme focused on content based on Medium design/ux.
 14318990,MDEwOlJlcG9zaXRvcnkxNDMxODk5MA==,opentk/opentk,C#,2013-11-12,0,3544,"The Open Toolkit library is a fast, low-level C# wrapper for OpenGL, OpenAL & OpenCL. It also includes windowing, mouse, keyboard and joystick input and a robust and fast math library, giving you eve…"
-14325757,MDEwOlJlcG9zaXRvcnkxNDMyNTc1Nw==,memononen/nanovg,C,2013-11-12,0,5757,Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
+14325757,MDEwOlJlcG9zaXRvcnkxNDMyNTc1Nw==,memononen/nanovg,C,2013-11-12,0,5758,Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations.
 14329321,MDEwOlJlcG9zaXRvcnkxNDMyOTMyMQ==,phusion/baseimage-docker,Shell,2013-11-12,0,9078,A minimal Ubuntu base image modified for Docker-friendliness
 14343142,MDEwOlJlcG9zaXRvcnkxNDM0MzE0Mg==,BlackArch/webshells,PHP,2013-11-12,0,1038,Various webshells. We accept pull requests for additions to this collection.
 14343981,MDEwOlJlcG9zaXRvcnkxNDM0Mzk4MQ==,bubenshchykov/ngrok,JavaScript,2013-11-12,0,2409,Expose your localhost to the web. Node wrapper for ngrok.
@@ -11042,7 +11042,7 @@ id,node_id,name,language,created,archived,stars,description
 20466037,MDEwOlJlcG9zaXRvcnkyMDQ2NjAzNw==,ankurp/Dollar,Swift,2014-06-04,0,4227,A functional tool-belt for Swift Language similar to Lo-Dash or Underscore.js in Javascript
 20468810,MDEwOlJlcG9zaXRvcnkyMDQ2ODgxMA==,kylemanna/docker-openvpn,Shell,2014-06-04,0,9084,🔒 OpenVPN server in a Docker container complete with an EasyRSA PKI CA
 20469086,MDEwOlJlcG9zaXRvcnkyMDQ2OTA4Ng==,austinzheng/swift-2048,Swift,2014-06-04,0,3117,2048 for Swift
-20470449,MDEwOlJlcG9zaXRvcnkyMDQ3MDQ0OQ==,Breakthrough/PySceneDetect,Python,2014-06-04,0,5809,:movie_camera: Python and OpenCV-based scene cut/transition detection program & library.
+20470449,MDEwOlJlcG9zaXRvcnkyMDQ3MDQ0OQ==,Breakthrough/PySceneDetect,Python,2014-06-04,0,5811,:movie_camera: Python and OpenCV-based scene cut/transition detection program & library.
 20473418,MDEwOlJlcG9zaXRvcnkyMDQ3MzQxOA==,apache/phoenix,Java,2014-06-04,0,1055,Apache Phoenix
 20474738,MDEwOlJlcG9zaXRvcnkyMDQ3NDczOA==,pocketjoso/penthouse,HTML,2014-06-04,0,2676,Generate critical css for your web pages
 20477065,MDEwOlJlcG9zaXRvcnkyMDQ3NzA2NQ==,DesarrolloAntonio/FragmentTransactionExtended,XML,2014-06-04,0,1078,FragmentTransactionExtended is a library which provide us a set of custom animations between fragments.
@@ -13972,7 +13972,7 @@ id,node_id,name,language,created,archived,stars,description
 30325550,MDEwOlJlcG9zaXRvcnkzMDMyNTU1MA==,GoogleCloudPlatform/gcsfuse,Go,2015-02-04,0,2323,A user-space file system for interacting with Google Cloud Storage
 30326497,MDEwOlJlcG9zaXRvcnkzMDMyNjQ5Nw==,ZieIony/Carbon,Java,2015-02-04,1,3017,"Material Design implementation for Android 4.0+. Shadows, ripples, vectors, fonts, animations, widgets, rounded corners and more."
 30327615,MDEwOlJlcG9zaXRvcnkzMDMyNzYxNQ==,Kong/httpsnippet,TypeScript,2015-02-04,0,1210,HTTP Request snippet generator for many languages & libraries
-30329296,MDEwOlJlcG9zaXRvcnkzMDMyOTI5Ng==,matthewmueller/x-ray,JavaScript,2015-02-05,0,5896,The next web scraper. See through the <html> noise.
+30329296,MDEwOlJlcG9zaXRvcnkzMDMyOTI5Ng==,matthewmueller/x-ray,JavaScript,2015-02-05,0,5895,The next web scraper. See through the <html> noise.
 30329495,MDEwOlJlcG9zaXRvcnkzMDMyOTQ5NQ==,watson-developer-cloud/speech-to-text-nodejs,JavaScript,2015-02-05,0,1114,:microphone: Sample Node.js Application for the IBM Watson Speech to Text Service
 30329538,MDEwOlJlcG9zaXRvcnkzMDMyOTUzOA==,coreos/go-iptables,Go,2015-02-05,0,1219,Go wrapper around iptables utility
 30332006,MDEwOlJlcG9zaXRvcnkzMDMzMjAwNg==,whxaxes/canvas-test,HTML,2015-02-05,0,1958,🎮 happy canvas
@@ -15549,7 +15549,7 @@ id,node_id,name,language,created,archived,stars,description
 35890002,MDEwOlJlcG9zaXRvcnkzNTg5MDAwMg==,publicsuffix/list,Go,2015-05-19,0,3059,The Public Suffix List
 35890081,MDEwOlJlcG9zaXRvcnkzNTg5MDA4MQ==,dotnet/docs,,2015-05-19,0,4793,This repository contains .NET Documentation.
 35890808,MDEwOlJlcG9zaXRvcnkzNTg5MDgwOA==,wbkd/awesome-d3,,2015-05-19,0,5325,"A list of D3 libraries, plugins and utilities"
-35894511,MDEwOlJlcG9zaXRvcnkzNTg5NDUxMQ==,serde-rs/json,Rust,2015-05-19,0,5840,Strongly typed JSON library for Rust
+35894511,MDEwOlJlcG9zaXRvcnkzNTg5NDUxMQ==,serde-rs/json,Rust,2015-05-19,0,5841,Strongly typed JSON library for Rust
 35903830,MDEwOlJlcG9zaXRvcnkzNTkwMzgzMA==,OfficeDev/office-ui-fabric-core,SCSS,2015-05-19,1,3728,The front-end CSS framework for building experiences for Office and Microsoft 365.
 35912494,MDEwOlJlcG9zaXRvcnkzNTkxMjQ5NA==,britecharts/britecharts,TypeScript,2015-05-19,0,3723,"Finished, accessible charts that any page, and any agent, can add with one script tag or one validated JSON config."
 35914020,MDEwOlJlcG9zaXRvcnkzNTkxNDAyMA==,ajv-validator/ajv,TypeScript,2015-05-19,0,14901,The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)
@@ -16740,7 +16740,7 @@ id,node_id,name,language,created,archived,stars,description
 40295570,MDEwOlJlcG9zaXRvcnk0MDI5NTU3MA==,saiwu-bigkoo/Android-AlertView,Java,2015-08-06,0,1372,仿iOS的AlertViewController
 40301833,MDEwOlJlcG9zaXRvcnk0MDMwMTgzMw==,element-hq/element-ios,Swift,2015-08-06,0,1842,Element's Classic app for Matrix collaboration on iOS
 40303078,MDEwOlJlcG9zaXRvcnk0MDMwMzA3OA==,knownsec/Pocsuite,Python,2015-08-06,0,1809,"This project has stopped to maintenance, please to https://github.com/knownsec/pocsuite3 project."
-40306512,MDEwOlJlcG9zaXRvcnk0MDMwNjUxMg==,LuaJIT/LuaJIT,C,2015-08-06,0,5870,Mirror of the LuaJIT git repository
+40306512,MDEwOlJlcG9zaXRvcnk0MDMwNjUxMg==,LuaJIT/LuaJIT,C,2015-08-06,0,5871,Mirror of the LuaJIT git repository
 40306583,MDEwOlJlcG9zaXRvcnk0MDMwNjU4Mw==,syhw/wer_are_we,,2015-08-06,0,1861,Attempt at tracking states of the arts and recent results (bibliography) on speech recognition.
 40307019,MDEwOlJlcG9zaXRvcnk0MDMwNzAxOQ==,walkor/phpsocket.io,PHP,2015-08-06,0,2337,A server side alternative implementation of socket.io in PHP based on workerman.
 40307075,MDEwOlJlcG9zaXRvcnk0MDMwNzA3NQ==,zudochkin/awesome-newsletters,,2015-08-06,0,4516,A list of amazing Newsletters
@@ -19695,7 +19695,7 @@ id,node_id,name,language,created,archived,stars,description
 51658450,MDEwOlJlcG9zaXRvcnk1MTY1ODQ1MA==,BrainJS/brain.js,TypeScript,2016-02-13,0,14857,🤖 GPU accelerated Neural networks in JavaScript for Browsers and Node.js
 51667480,MDEwOlJlcG9zaXRvcnk1MTY2NzQ4MA==,Sapd/HeadsetControl,C++,2016-02-13,0,2003,"Sidetone and Battery status for Logitech G930, G533, G633, G933 SteelSeries Arctis 7/PRO 2019 and Corsair VOID (Pro) in Linux and MacOSX"
 51669578,MDEwOlJlcG9zaXRvcnk1MTY2OTU3OA==,mntmn/amiga2000-gfxcard,Verilog,2016-02-13,0,1021,"MNT VA2000, an Open Source Amiga 2/3/4000 Graphics Card (Zorro II/III), written in Verilog"
-51669870,MDEwOlJlcG9zaXRvcnk1MTY2OTg3MA==,djadmin/awesome-bug-bounty,,2016-02-13,0,6015,A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.
+51669870,MDEwOlJlcG9zaXRvcnk1MTY2OTg3MA==,djadmin/awesome-bug-bounty,,2016-02-13,0,6016,A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.
 51673050,MDEwOlJlcG9zaXRvcnk1MTY3MzA1MA==,ScottfreeLLC/AlphaPy,Python,2016-02-14,0,1794,Python AutoML for Trading Systems and Sports Betting
 51680092,MDEwOlJlcG9zaXRvcnk1MTY4MDA5Mg==,langhuihui/jessibuca,C,2016-02-14,0,2925,Jessibuca是一款开源的纯H5直播流播放器
 51682497,MDEwOlJlcG9zaXRvcnk1MTY4MjQ5Nw==,jcjohnson/torch-rnn,Lua,2016-02-14,0,2557,"Efficient, reusable RNNs and LSTMs for torch"
@@ -20696,7 +20696,7 @@ id,node_id,name,language,created,archived,stars,description
 56321375,MDEwOlJlcG9zaXRvcnk1NjMyMTM3NQ==,amitmerchant1990/electron-markdownify,JavaScript,2016-04-15,0,1091,:closed_book: A minimal Markdown editor desktop app
 56333861,MDEwOlJlcG9zaXRvcnk1NjMzMzg2MQ==,verdaccio/verdaccio,TypeScript,2016-04-15,0,18048,A lightweight Node.js private proxy registry
 56342508,MDEwOlJlcG9zaXRvcnk1NjM0MjUwOA==,jaegertracing/jaeger,Go,2016-04-15,0,23499,"CNCF Jaeger, a Distributed Tracing Platform"
-56346088,MDEwOlJlcG9zaXRvcnk1NjM0NjA4OA==,grassmunk/Chicago95,HTML,2016-04-15,0,6046,A rendition of everyone's favorite 1995 Microsoft operating system for Linux.
+56346088,MDEwOlJlcG9zaXRvcnk1NjM0NjA4OA==,grassmunk/Chicago95,HTML,2016-04-15,0,6047,A rendition of everyone's favorite 1995 Microsoft operating system for Linux.
 56348759,MDEwOlJlcG9zaXRvcnk1NjM0ODc1OQ==,coryhouse/pluralsight-redux-starter,JavaScript,2016-04-15,1,1250,"Completed Dev Environment for ""Building Applications with React and Redux"" on Pluralsight"
 56352157,MDEwOlJlcG9zaXRvcnk1NjM1MjE1Nw==,infinitered/reactotron,TypeScript,2016-04-15,0,15608,"A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows."
 56353740,MDEwOlJlcG9zaXRvcnk1NjM1Mzc0MA==,kubernetes/minikube,Go,2016-04-15,0,32303,Run Kubernetes locally
@@ -38514,7 +38514,7 @@ id,node_id,name,language,created,archived,stars,description
 197400272,MDEwOlJlcG9zaXRvcnkxOTc0MDAyNzI=,wgzhao/Addax,Java,2019-07-17,0,1457,"Actively maintained successor to Alibaba DataX — a fast, versatile, open-source ETL tool for 30+ RDBMS and NoSQL data sources. 一个快速、通用的开源 ETL 数据采集工具，支持 30+ 关系型与非关系型数据源"
 197409619,MDEwOlJlcG9zaXRvcnkxOTc0MDk2MTk=,deepset-ai/FARM,Python,2019-07-17,1,1753,:house_with_garden: Fast & easy transfer learning for NLP. Harvesting language models for the industry. Focus on Question Answering.
 197432079,MDEwOlJlcG9zaXRvcnkxOTc0MzIwNzk=,AutoViML/AutoViz,Python,2019-07-17,0,1907,"Automatically Visualize any dataset, any size with a single line of code. Created by Ram Seshadri. Collaborators Welcome. Permission Granted upon Request."
-197432758,MDEwOlJlcG9zaXRvcnkxOTc0MzI3NTg=,jedisct1/dsvpn,C,2019-07-17,0,5931,A Dead Simple VPN.
+197432758,MDEwOlJlcG9zaXRvcnkxOTc0MzI3NTg=,jedisct1/dsvpn,C,2019-07-17,0,5930,A Dead Simple VPN.
 197446409,MDEwOlJlcG9zaXRvcnkxOTc0NDY0MDk=,gillescastel/latex-snippets,Vim Snippet,2019-07-17,0,1200,Vim + LaTeX snippets setup
 197451023,MDEwOlJlcG9zaXRvcnkxOTc0NTEwMjM=,antfu/eslint-config,JavaScript,2019-07-17,0,6283,Anthony's ESLint config preset
 197458822,MDEwOlJlcG9zaXRvcnkxOTc0NTg4MjI=,subeeshvasu/Awesome-Deblurring,,2019-07-17,0,2922,A curated list of resources for Image and Video Deblurring
@@ -39599,7 +39599,7 @@ id,node_id,name,language,created,archived,stars,description
 213751251,MDEwOlJlcG9zaXRvcnkyMTM3NTEyNTE=,syxanash/awesome-web-desktops,Ruby,2019-10-08,0,2173,"Websites, web apps, portfolios that look like desktop operating systems"
 213791587,MDEwOlJlcG9zaXRvcnkyMTM3OTE1ODc=,hugomd/ascii-live,Go,2019-10-09,0,1121,"An extension to parrot.live, with support for more animations! http://ascii.live"
 213812935,MDEwOlJlcG9zaXRvcnkyMTM4MTI5MzU=,bytedance/scene,Java,2019-10-09,0,2562,Android Single Activity Framework compatible with Fragment.
-213836768,MDEwOlJlcG9zaXRvcnkyMTM4MzY3Njg=,dtolnay/thiserror,Rust,2019-10-09,0,5775,derive(Error) for struct and enum error types
+213836768,MDEwOlJlcG9zaXRvcnkyMTM4MzY3Njg=,dtolnay/thiserror,Rust,2019-10-09,0,5776,derive(Error) for struct and enum error types
 213852395,MDEwOlJlcG9zaXRvcnkyMTM4NTIzOTU=,goccy/go-yaml,Go,2019-10-09,0,2248,YAML support for the Go language
 213915094,MDEwOlJlcG9zaXRvcnkyMTM5MTUwOTQ=,GitLiveApp/firebase-kotlin-sdk,Kotlin,2019-10-09,0,1736,Firebase Kotlin Multiplatform SDK
 213915793,MDEwOlJlcG9zaXRvcnkyMTM5MTU3OTM=,fluttercandies/NeteaseCloudMusic,Dart,2019-10-09,1,1741,Flutter - NeteaseCloudMusic Flutter 版本的网易云音乐
@@ -41463,7 +41463,7 @@ id,node_id,name,language,created,archived,stars,description
 245359522,MDEwOlJlcG9zaXRvcnkyNDUzNTk1MjI=,pqina/flip,JavaScript,2020-03-06,0,1026,⏳ The online version of the classic flip clock
 245369097,MDEwOlJlcG9zaXRvcnkyNDUzNjkwOTc=,EvgenyKashin/stylegan2-distillation,Python,2020-03-06,0,1018,
 245372923,MDEwOlJlcG9zaXRvcnkyNDUzNzI5MjM=,WindRunnerMax/TKScript,TypeScript,2020-03-06,0,1398,油猴脚本 & 浏览器扩展
-245385714,MDEwOlJlcG9zaXRvcnkyNDUzODU3MTQ=,ocsjs/ocsjs,TypeScript,2020-03-06,0,5795,OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。
+245385714,MDEwOlJlcG9zaXRvcnkyNDUzODU3MTQ=,ocsjs/ocsjs,TypeScript,2020-03-06,0,5796,OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。
 245391245,MDEwOlJlcG9zaXRvcnkyNDUzOTEyNDU=,Fate-Grand-Automata/FGA,Kotlin,2020-03-06,0,2485,Auto-battle app for F/GO Android
 245438989,MDEwOlJlcG9zaXRvcnkyNDU0Mzg5ODk=,JAVClub/core,JavaScript,2020-03-06,1,2867,🔞 JAVClub - 让你的大姐姐不再走丢
 245467274,MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=,ashutosh1919/masterPortfolio,JavaScript,2020-03-06,0,4226,🔥 The Complete Customizable Software Developer Portfolio Template which lets you showcase your work and provides each and every detail about you as Software Developer.
@@ -41918,7 +41918,7 @@ id,node_id,name,language,created,archived,stars,description
 252646465,MDEwOlJlcG9zaXRvcnkyNTI2NDY0NjU=,beartype/beartype,Python,2020-04-03,0,3528,Unbearably fast near-real-time pure-Python runtime-static type-checker.
 252650176,MDEwOlJlcG9zaXRvcnkyNTI2NTAxNzY=,sqlancer/sqlancer,Java,2020-04-03,0,1782,Automated testing to find logic and performance bugs in database systems
 252658699,MDEwOlJlcG9zaXRvcnkyNTI2NTg2OTk=,silevis/reactgrid,TypeScript,2020-04-03,0,1671,Add spreadsheet-like behavior to your React app
-252724819,MDEwOlJlcG9zaXRvcnkyNTI3MjQ4MTk=,workadventure/workadventure,TypeScript,2020-04-03,0,5985,A collaborative web application (virtual office) presented as a 16-bit RPG video game
+252724819,MDEwOlJlcG9zaXRvcnkyNTI3MjQ4MTk=,workadventure/workadventure,TypeScript,2020-04-03,0,5986,A collaborative web application (virtual office) presented as a 16-bit RPG video game
 252745692,MDEwOlJlcG9zaXRvcnkyNTI3NDU2OTI=,timescale/promscale,Go,2020-04-03,1,1309,"[DEPRECATED] Promscale is a unified metric and trace observability backend for Prometheus, Jaeger and OpenTelemetry built on PostgreSQL and TimescaleDB."
 252767566,MDEwOlJlcG9zaXRvcnkyNTI3Njc1NjY=,Adminisme/ServerScan,Go,2020-04-03,0,1657,ServerScan一款使用Golang开发的高并发网络扫描、服务探测工具。
 252778465,MDEwOlJlcG9zaXRvcnkyNTI3Nzg0NjU=,NVIDIA-Merlin/NVTabular,Python,2020-04-03,0,1153,NVTabular is a feature engineering and preprocessing library for tabular data designed to quickly and easily manipulate terabyte scale datasets used to train deep learning based recommender systems.
@@ -44617,7 +44617,7 @@ id,node_id,name,language,created,archived,stars,description
 302611150,MDEwOlJlcG9zaXRvcnkzMDI2MTExNTA=,moshowgame/Navicat_Keygen_Patch,Batchfile,2020-10-09,0,1291,"Navicat Keygen Patch/Navicat Cracker for 17 , warning , its for trial only ,please delete it within 12 hours."
 302626854,MDEwOlJlcG9zaXRvcnkzMDI2MjY4NTQ=,tabby-sec/tabby,Java,2020-10-09,0,1658,A CAT called tabby ( Code Analysis Tool )
 302645979,MDEwOlJlcG9zaXRvcnkzMDI2NDU5Nzk=,flashbots/mev-research,Python,2020-10-09,0,1012,Project management for MEV Research
-302670797,MDEwOlJlcG9zaXRvcnkzMDI2NzA3OTc=,ossf/scorecard,Go,2020-10-09,0,5917,OpenSSF Scorecard - Security health metrics for Open Source
+302670797,MDEwOlJlcG9zaXRvcnkzMDI2NzA3OTc=,ossf/scorecard,Go,2020-10-09,0,5918,OpenSSF Scorecard - Security health metrics for Open Source
 302673564,MDEwOlJlcG9zaXRvcnkzMDI2NzM1NjQ=,amis92/csharp-source-generators,,2020-10-09,0,2418,"A list of C# Source Generators (not necessarily awesome) and associated resources: articles, talks, demos."
 302703576,MDEwOlJlcG9zaXRvcnkzMDI3MDM1NzY=,project-akri/akri,Rust,2020-10-09,0,1266,A Kubernetes Resource Interface for the Edge
 302749270,MDEwOlJlcG9zaXRvcnkzMDI3NDkyNzA=,Canop/dysk,Rust,2020-10-09,0,2910,"A linux utility to get information on filesystems, like df but better"
@@ -45751,7 +45751,7 @@ id,node_id,name,language,created,archived,stars,description
 330314740,MDEwOlJlcG9zaXRvcnkzMzAzMTQ3NDA=,MultiPaper/MultiPaper,Java,2021-01-17,0,1488,"Multi-server, single-world papermc implementation"
 330325505,MDEwOlJlcG9zaXRvcnkzMzAzMjU1MDU=,lucidrains/deep-daze,Python,2021-01-17,0,4310,Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun
 330334224,MDEwOlJlcG9zaXRvcnkzMzAzMzQyMjQ=,yang991178/fluent-reader-lite,Dart,2021-01-17,0,1785,Simplistic mobile RSS client built with Flutter
-330355479,MDEwOlJlcG9zaXRvcnkzMzAzNTU0Nzk=,xfangfang/wiliwili,C++,2021-01-17,0,5857,第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上
+330355479,MDEwOlJlcG9zaXRvcnkzMzAzNTU0Nzk=,xfangfang/wiliwili,C++,2021-01-17,0,5858,第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上
 330365763,MDEwOlJlcG9zaXRvcnkzMzAzNjU3NjM=,adrianhajdin/chat_application,JavaScript,2021-01-17,0,1207,"This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a real-time chat application. Covered topics: React.js, Socket.io."
 330392279,MDEwOlJlcG9zaXRvcnkzMzAzOTIyNzk=,SmileZXLee/uni-z-paging,JavaScript,2021-01-17,0,1484,【uni-app下拉刷新、上拉加载】高性能，全平台兼容(ios、安卓、鸿蒙next、h5以及各家小程序)。支持vue、nvue、vue2、vue3，使用wxs+renderjs实现。支持虚拟列表，支持自定义下拉刷新、上拉加载更多，支持自动管理空数据图、点击返回顶部，支持聊天分页、本地分页，支持国际化等数百项配置，流畅渲染百万级列表数据。
 330399283,MDEwOlJlcG9zaXRvcnkzMzAzOTkyODM=,emikulic/darkhttpd,C,2021-01-17,0,1360,When you need a web server in a hurry.
@@ -58370,7 +58370,7 @@ id,node_id,name,language,created,archived,stars,description
 823728188,R_kgDOMRkYPA,educlopez/smoothui,TypeScript,2024-07-03,0,1094,"SmoothUI is a collection of beautifully designed components with smooth animations built with React, Tailwind CSS, Shadcn/ui and Motion"
 823738767,R_kgDOMRlBjw,ibelick/motion-primitives,TypeScript,2024-07-03,0,7178,"UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source."
 823745702,R_kgDOMRlcpg,KlingAIResearch/LivePortrait,Python,2024-07-03,0,19731,Bring portraits to life!
-823761490,R_kgDOMRmaUg,amnweb/yasb,Python,2024-07-03,0,5924,A highly configurable Windows status bar written in Python.
+823761490,R_kgDOMRmaUg,amnweb/yasb,Python,2024-07-03,0,5923,A highly configurable Windows status bar written in Python.
 823871392,R_kgDOMRtHoA,Polymarket/agents,Python,2024-07-03,1,3818,Trade autonomously on Polymarket using AI Agents
 823943506,R_kgDOMRxhUg,veasion/AiPPT,JavaScript,2024-07-04,0,1931,"AI 智能生成 PPT，通过主题/文件/网址等方式生成PPT，支持原生图表、动画、3D特效等复杂PPT的解析和渲染，支持用户自定义模板，支持智能添加动画，可在线体验。AI generates PowerPoint Presentation, Supports parsing and rendering of complex PPT features such as native charts,…"
 824077244,R_kgDOMR5rvA,winterx/color4bg.js,JavaScript,2024-07-04,0,1121,"Cool colorful backgrounds, generated by JS"
@@ -58953,7 +58953,7 @@ id,node_id,name,language,created,archived,stars,description
 861937484,R_kgDOM2AfTA,aws/amazon-q-developer-cli,Rust,2024-09-23,0,1986,✨ Agentic chat experience in your terminal. Build applications using natural language.
 862085773,R_kgDOM2JijQ,haystackeditor/haystack-editor,TypeScript,2024-09-24,0,1291,
 862090368,R_kgDOM2J0gA,huggingface/chat-macOS,Swift,2024-09-24,1,1952,Making the community's best AI chat models available to everyone.
-862104721,R_kgDOM2KskQ,LOWERTOP/Shadowrocket-First,,2024-09-24,0,5881,小火箭配色与配置
+862104721,R_kgDOM2KskQ,LOWERTOP/Shadowrocket-First,,2024-09-24,0,5882,小火箭配色与配置
 862132238,R_kgDOM2MYDg,LOWERTOP/Shadowrocket,HTML,2024-09-24,0,5676,Shadowrocket 使用手册 补完计划
 862223185,R_kgDOM2R7UQ,NVlabs/ProtoMotions,Python,2024-09-24,0,2539,ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots.
 862289957,R_kgDOM2WAJQ,shadcn-labs/form-builder,TypeScript,2024-09-24,0,2704,"A dynamic form-building tool that allows users to create, customize, and validate forms seamlessly within web applications."
@@ -64405,7 +64405,7 @@ id,node_id,name,language,created,archived,stars,description
 1174747993,R_kgDORgU7WQ,siddsachar/row-bot,Python,2026-03-06,0,1703,"Row-Bot: a local-first AI assistant that gets real work done. It remembers what matters, works in your files, code, designs, browser and apps, runs workflows and agents, and tells you when something…"
 1174789082,R_kgDORgXb2g,block/buzz,Rust,2026-03-06,0,38046,A hive mind communication platform
 1174806247,R_kgDORgYe5w,byted-technologies/Fractal-PrivacyPolicy,HTML,2026-03-06,0,1418,
-1174815292,R_kgDORgZCPA,Pouzor/homelable,TypeScript,2026-03-06,0,5776,Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
+1174815292,R_kgDORgZCPA,Pouzor/homelable,TypeScript,2026-03-06,0,5778,Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
 1174820787,R_kgDORgZXsw,karpathy/autoresearch,Python,2026-03-06,0,101947,AI agents running research on single-GPU nanochat training automatically
 1174904970,R_kgDORgegig,elder-plinius/V3SP3R,Java,2026-03-07,0,1802,AI Flipper control
 1175168650,R_kgDORgumig,brightdata/cli,TypeScript,2026-03-07,0,6167,"Official Bright Data CLI - scrape, search, and extract structured web data directly from your terminal."
@@ -65428,7 +65428,7 @@ id,node_id,name,language,created,archived,stars,description
 1222587475,R_kgDOSN80Uw,Trystan-SA/product-engineer-skills,Python,2026-04-27,0,2076,"Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and…"
 1222665950,R_kgDOSOBm3g,nyakang/nyaterm,Rust,2026-04-27,0,2866,A modern remote terminal workspace
 1222774647,R_kgDOSOIPdw,Lucas0623z/NoteLite,Java,2026-04-27,0,1089,"Open-source OMR and guided music practice: turn sheet music PDFs/images into MusicXML/MIDI, refine scores, and practice with MIDI or microphone feedback."
-1222789989,R_kgDOSOJLZQ,weave-os/router,Go,2026-04-27,0,5884,Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
+1222789989,R_kgDOSOJLZQ,weave-os/router,Go,2026-04-27,0,5887,Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 1222809373,R_kgDOSOKXHQ,chunxiaoxx/nautilus-compass,Python,2026-04-27,0,1160,"Open memory & reliability layer for AI agents + independent judging/verification (NACRE judge, caliber-bench meta-benchmark, preregistered criteria) — by Nautilus Platform"
 1222917575,R_kgDOSOQ9xw,Nutlope/hallmark,CSS,2026-04-27,0,69415,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
 1222953295,R_kgDOSOTJTw,NVIDIA/auto-ontology,Python,2026-04-27,0,19935,"Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM…"
@@ -75730,7 +75730,7 @@ id,node_id,name,language,created,archived,stars,description
 1461446085,R_kgDOVxvlxQ,ATtacK030130/antigrative-dashboard,JavaScript,2026-11-17,0,285,Compact Antigravity token throughput and quota widget
 1461462071,R_kgDOVxwkNw,dmitrykurash/holospot,TypeScript,2026-11-17,0,275,"The holographic materials of holo.spot for your own three.js scenes, made to be handed to an AI agent"
 1461476363,R_kgDOVxxcCw,capllen/Subnook,Kotlin,2026-11-17,0,203,本地优先的 Android 订阅/分期管理 App：自动计算未来每月/年需要花费的金额，自动滚动账单日、到期前每日提醒、30+ 币种实时汇率换算、账单日历、支出统计与桌面小组件，内置 240+ 国内外服务预设，支持余额钱包订阅。所有数据均存储在本地
-1461521809,R_kgDOVx0NkQ,WeChatCV/WeGen2,Python,2026-11-17,0,262,
+1461521809,R_kgDOVx0NkQ,WeChatCV/WeGen2,Python,2026-11-17,0,263,
 1461522454,R_kgDOVx0QFg,Lemxy/WinRust,Rust,2026-11-17,0,4140,"Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
 1461533106,R_kgDOVx05sg,xikhar/papertrails,JavaScript,2026-11-17,0,387,Explore an endless paper world
 1461549032,R_kgDOVx136A,FloorTurtleResurrect/free-adobe-activation,,2026-11-17,0,153,simple tutorial adobe activation with GenP
@@ -78224,7 +78224,7 @@ id,node_id,name,language,created,archived,stars,description
 1488418249,R_kgDOWLd1yQ,athadbabu1972/lost-ark-embertally-meter,,2026-12-08,0,113,"Real-time DPS meter for Lost Ark: live party damage, rDPS, crit and back attack %, support buff uptime, boss HP bar and a searchable raid log history. Windows."
 1488418340,R_kgDOWLd2JA,mofortyouhoo1983/voidsieve,,2026-12-08,0,111,"Fissure reward overlay for Warframe: instant platinum and ducat prices for every relic reward, relic value stats, Snap-it inventory scan and warframe.market link. Windows."
 1488419390,R_kgDOWLd6Pg,tulitepar1986/genshin-impact-starsift-scanner,,2026-12-08,0,113,"Artifact and inventory scanner for Genshin Impact: reads artifacts, characters, talents, weapons and materials from the game window via OCR and exports one GOOD JSON file. Windows."
-1488420490,R_kgDOWLd-ig,vipeak/vipeak-ai-intro,,2026-12-08,0,162,"Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, w…"
+1488420490,R_kgDOWLd-ig,vipeak/vipeak-ai-intro,,2026-12-08,0,163,"Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, w…"
 1488421667,R_kgDOWLeDIw,sordopudderp1987/final-fantasy-xiv-ravelight-meter,,2026-12-08,0,115,"Real-time DPS meter and overlay for Final Fantasy XIV: live party DPS and HPS, encounter history, enmity and aggro lists, party cooldown timers and stream-ready overlays. Windows."
 1488421803,R_kgDOWLeDqw,rettasechar1975/genshin-impact-featherkey-overlay,,2026-12-08,0,110,"Automation overlay for Genshin Impact: auto pickup, dialogue skip, auto domain, fishing, gather routes and artifact salvage. Computer vision only, Windows."
 1488424740,R_kgDOWLePJA,antostanislav/Dota2Guide,,2026-12-08,0,178,"dota2, dota2helper, Dota2help, dotahelper, dota2guide, dota community, learn dota, dota users, dota help, dota experts, dota2 offline guide, dota manual guide"
