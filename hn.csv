@@ -134,7 +134,7 @@ item,repo_id,created,points,comments,title
 50778981,593773927,2026-12-05,3,0,Microsoft Quantum Development Kit
 50779630,1477088548,2026-12-06,189,55,Linux 7.3 on a stock 4 MB Macintosh Plus
 50779997,1453357079,2026-12-06,1,0,Visualize: Agent Skill that turns a one-line request into a step-through visual
-50780464,1483557210,2026-12-06,50,54,Practical Quantum Safe Bitcoin
+50780464,1483557210,2026-12-06,50,55,Practical Quantum Safe Bitcoin
 50780547,1483794163,2026-12-06,3,1,Formal Papers by DeepMind
 50780871,7945139,2026-12-06,1,0,Cliclick – execute mouse and keyboard related actions from the macOS shell
 50781297,15991457,2026-12-06,437,176,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
@@ -146,7 +146,7 @@ item,repo_id,created,points,comments,title
 50789800,830523531,2026-12-07,4,1,wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax
 50790068,784742855,2026-12-07,2,0,PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)
 50790257,937253475,2026-12-07,2,0,Claude in Chrome blocks all of amazon.com
-50790663,5736080,2026-12-07,347,226,"FreeCAD 26.3 released, moving to three releases a year"
+50790663,5736080,2026-12-07,348,226,"FreeCAD 26.3 released, moving to three releases a year"
 50792210,1480955049,2026-12-07,2,0,"Go Anything: Migrate your app to Go, and check it still behaves the same"
 50792935,1480450111,2026-12-07,4,0,WSM: Run macOS Applications on Windows
 50792978,1484365786,2026-12-07,36,0,Sparse attention offload to SSD from MiniMax
@@ -194,7 +194,7 @@ item,repo_id,created,points,comments,title
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
-50818064,1470611610,2026-12-09,770,219,Anneal – Formal verification for Rust programs in Lean 4
+50818064,1470611610,2026-12-09,770,221,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
 50820387,438384984,2026-12-09,3,0,Hono v5.0.0
 50821298,1481168471,2026-12-09,1,0,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
@@ -208,7 +208,7 @@ item,repo_id,created,points,comments,title
 50828902,20580498,2026-12-09,1,0,CVE-2026-124275: kube-apiserver remote code execution via data race
 50829521,241524703,2026-12-09,2,0,Secretive adds support for ECDSA P384 (and makes them the default)
 50831328,1477642820,2026-12-10,2,1,Go-Linux: A Linux machine inside a Go process
-50831640,1471422729,2026-12-10,4,1,"Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
+50831640,1471422729,2026-12-10,5,1,"Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
 50831718,1457238537,2026-12-10,3,2,Githubnext/projections: Review code changes (without reviewing code)
 50832105,31768514,2026-12-10,3,0,Aedes v2.0.0 released – barebone MQTT broker for Node.js
 50832258,322484700,2026-12-10,2,0,Jujutsu (Jj) v0.48.0 Released
@@ -219,13 +219,15 @@ item,repo_id,created,points,comments,title
 50835208,1402635154,2026-12-10,1,1,"The agentic native operating system, veda can now run with local LLMs"
 50835397,1396397208,2026-12-10,2,0,Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents
 50835696,432717637,2026-12-10,1,0,"Show HN: A comprehensive, efficient, and reusable util function library of Go"
-50836105,1481116531,2026-12-10,3,0,"Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender"
+50836105,1481116531,2026-12-10,4,0,"Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender"
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
 50841389,1416442720,2026-12-10,1,0,TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents
-50841541,994093166,2026-12-10,9,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
+50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,47,21,Artex: AI autonomous penetration testing system
-50847102,1148330949,2026-12-11,5,6,pi_agent_rust – Native AI coding agent CLI written in Rust
+50846892,1410961834,2026-12-11,125,45,Artex: AI autonomous penetration testing system
+50847102,1148330949,2026-12-11,6,11,pi_agent_rust – Native AI coding agent CLI written in Rust
+50849504,1488390077,2026-12-11,3,0,Run Apple's ecosystem at near-native speed on Linux
+50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
