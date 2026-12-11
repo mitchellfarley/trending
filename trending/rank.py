@@ -47,7 +47,10 @@ def build_series(data, log=print):
     """Return (latest_day, {repo_id: Series}) for repos whose data reaches latest_day."""
     backfill = store.load_backfill(data)
     days = store.snapshot_days(data)
-    latest = max([d for d in days] + [b[0] for b in backfill.values()], default=None)
+    # The latest day is the latest snapshot. A history fetched after that can
+    # already cover a newer day for a few repositories; if that day won, every
+    # repository without it would drop out until the next snapshot.
+    latest = max(days, default=None) or max((b[0] for b in backfill.values()), default=None)
     if latest is None:
         return None, {}
     points = {}  # repo_id -> {day: total}, from snapshots
@@ -63,6 +66,11 @@ def build_series(data, log=print):
         last = None
         if rid in backfill:
             last, total, gains = backfill[rid]
+            ahead = _ord(last) - _ord(latest)
+            if ahead > 0:  # trim the days after the latest snapshot
+                total -= sum(gains[-ahead:])
+                gains = gains[:-ahead] if ahead < len(gains) else []
+                last = latest
             run = [total]
             for gain in reversed(gains):
                 run.append(run[-1] - gain)
