@@ -314,29 +314,31 @@ item,repo_id,created,points,comments,title
 50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
 50855375,1474266506,2026-12-11,6,0,An open source alternative to Vibe from Uber
 50856026,1484161144,2026-12-11,25,6,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,259,161,Crush v1.0
+50856699,987670088,2026-12-11,260,161,Crush v1.0
 50856996,1485609056,2026-12-11,1,1,Show HN: Palm WebOS ported to iPod Nano 7G
 50857375,1491626650,2026-12-11,2,0,Tear
 50857813,1252136178,2026-12-11,1,1,NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,399,104,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,402,108,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,193,116,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,199,119,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,1,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,78,27,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
-50866006,1425445320,2026-12-12,84,26,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50865651,1473242803,2026-12-12,80,27,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50866006,1425445320,2026-12-12,89,27,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,403,398,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,440,431,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,3,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
-50868755,1489585340,2026-12-12,3,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
-50869920,1407950271,2026-12-12,43,7,OpenAI claims a proof of Schanuel's conjecture [pdf]
+50868755,1489585340,2026-12-12,4,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
+50869920,1407950271,2026-12-12,99,53,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
-50870327,1442447669,2026-12-12,1,0,BMDS – Bare Metal Do Stuff
+50870327,1442447669,2026-12-12,5,2,BMDS – Bare Metal Do Stuff
+50870425,1407950271,2026-12-12,5,1,Algebraic Independence of Odd Zeta Values [pdf]
+50870611,260496705,2026-12-12,2,1,.NET Runtime – NativeAOT-LLVM
