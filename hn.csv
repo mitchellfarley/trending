@@ -168,14 +168,17 @@ item,repo_id,created,points,comments,title
 50801809,1305213943,2026-12-07,3,0,Opengym: The gym tracker you host yourself
 50801974,1481474922,2026-12-07,2,0,The Official Unofficial Nvidia Windows Driver
 50803106,1481035846,2026-12-08,3,0,An MLIR-based lifter and deobfuscator for obfuscated code
+50803342,14712750,2026-12-08,82,22,"Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows"
 50803835,16408992,2026-12-08,5,0,Neovim v0.12.7 Released
 50803963,1433612617,2026-12-08,2,0,"LinuxRunner: Run ARM64 Linux desktop apps on iPhone, no jailbreak needed"
 50804090,480930803,2026-12-08,1,0,Cosmic Epoch 1.12 released with Constellations theme bundles
 50804171,1460814476,2026-12-08,3,1,Open-Artifacts
 50804523,455229168,2026-12-08,2,1,Immich v4.0.0
+50804807,1460853104,2026-12-08,3,2,Show HN: Actually good self-hosted Heroku / Railway
 50806253,1098139076,2026-12-08,2,0,Show HN: Dockerlings v1.0 – TUI / web / agents
 50806482,587772905,2026-12-08,2,1,Go bindings to SQLite using wasm2go
 50807496,1487029964,2026-12-08,2,0,Vidu S3 – Open-weights real-time talking avatars and live video editing
+50807502,1483299756,2026-12-08,58,36,Show HN: Minimail – A Gmail client for multiple accounts and AI agents
 50807566,1061953414,2026-12-08,1,0,Anthropic front end design skill rules on colour choices
 50807780,1456652206,2026-12-08,1,0,"Show HN: Nexus – Local runtime for AI agents, now with custom script tools"
 50808044,1467195923,2026-12-08,1,0,Swipterm – Linux environment and Ghostty terminal for iOS
@@ -185,6 +188,7 @@ item,repo_id,created,points,comments,title
 50809336,1480450111,2026-12-08,4,0,Xcode Running on Windows
 50809395,110724756,2026-12-08,1,0,Why am I unable to connect to a (Google Colab) runtime?
 50810048,1483717271,2026-12-08,4,3,Show HN: Nanolize – Simplify any repo into a smaller one using coding agents
+50810313,1408243400,2026-12-08,5,1,ZRuby: A Ruby implementation written in Zig
 50810649,1470611610,2026-12-08,4,0,Formal verification for Rust programs in Lean 4
 50810761,1409806011,2026-12-08,1,0,VibeOffice – a free office suite that runs in the browser
 50811324,1474103113,2026-12-08,1,0,"Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
@@ -226,15 +230,19 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
+50840818,1425258204,2026-12-10,1,0,Show HN: Limbowatch – security advisories your scanner can't see yet
 50841389,1416442720,2026-12-10,1,0,TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
+50844396,1408243400,2026-12-10,4,0,ZRuby: A Ruby implementation written in Zig
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
+50845444,1490985468,2026-12-10,3,1,Meta's Brain Perception Decoder reconstructs video from 60h of fMRI scans
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,203,77,Artex: AI autonomous penetration testing system
+50846892,1410961834,2026-12-11,205,77,Artex: AI autonomous penetration testing system
 50847102,1148330949,2026-12-11,8,13,pi_agent_rust – Native AI coding agent CLI written in Rust
 50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
+50847581,1452175064,2026-12-11,2,0,"Show HN: Dpad, a TUI for managing containers on Docker and Podman"
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
-50848651,1492066555,2026-12-11,98,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+50848651,1492066555,2026-12-11,101,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
 50849359,1486824926,2026-12-11,4,0,Show HN: Mirabase – Dropbox for Agents is now open source
 50849504,1488390077,2026-12-11,5,0,Run Apple's ecosystem at near-native speed on Linux
 50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
@@ -243,10 +251,12 @@ item,repo_id,created,points,comments,title
 50852352,1490819124,2026-12-11,2,1,Burn Holograms on a Disc
 50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
 50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
-50856026,1484161144,2026-12-11,24,5,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,214,129,Crush v1.0
+50856026,1484161144,2026-12-11,25,6,"US federal and state law, in Lean 4"
+50856699,987670088,2026-12-11,223,132,Crush v1.0
 50857375,1491626650,2026-12-11,2,0,Tear
 50857997,605995490,2026-12-11,1,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,7,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,231,49,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,266,60,Cosmopolitan v5.0
+50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
+50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
