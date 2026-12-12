@@ -205,6 +205,8 @@ item,repo_id,created,points,comments,title
 50823284,759893102,2026-12-09,1,0,What do you use PGlite for?
 50824209,37912398,2026-12-09,9,1,Nginx 1.31.11 and 1.30.9 (6x CVEs)
 50826493,937253475,2026-12-09,2,0,"Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
+50826873,1490164006,2026-12-09,2,0,Use-After-Rebirth: Linux TCP/IP bug class enables LPE and container escape
+50826965,1490164006,2026-12-09,4,0,Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP
 50828902,20580498,2026-12-09,1,0,CVE-2026-124275: kube-apiserver remote code execution via data race
 50829521,241524703,2026-12-09,2,0,Secretive adds support for ECDSA P384 (and makes them the default)
 50831328,1477642820,2026-12-10,2,1,Go-Linux: A Linux machine inside a Go process
@@ -213,6 +215,7 @@ item,repo_id,created,points,comments,title
 50832105,31768514,2026-12-10,3,0,Aedes v2.0.0 released – barebone MQTT broker for Node.js
 50832258,322484700,2026-12-10,2,0,Jujutsu (Jj) v0.48.0 Released
 50832435,107914493,2026-12-10,3,0,Datasette 1.0a48 adds drag-and-drop CSV/JSON import and trusted queries
+50833708,1490164006,2026-12-10,1,0,Use-After-Rebirth
 50834275,1062261519,2026-12-10,73,5,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
 50835017,1426287665,2026-12-10,3,0,Blaze: Incremental rust builds up to 92x faster than cargo/rustc
 50835029,1112533539,2026-12-10,1,0,Help to get Mistral Vibe Desktop open sourced
@@ -227,17 +230,23 @@ item,repo_id,created,points,comments,title
 50841541,994093166,2026-12-10,10,1,"Omarchy 4.6.1 released with a wave of fixes with Raspberry Pi 5, T2 Macs support"
 50844873,1135233078,2026-12-10,4,0,Show HN: Aurral – Open-source music server and desktop app to replace Spotify
 50845958,1133707766,2026-12-10,4,0,"Multica, Linear for Humans and AI Agents"
-50846892,1410961834,2026-12-11,194,76,Artex: AI autonomous penetration testing system
+50846892,1410961834,2026-12-11,196,76,Artex: AI autonomous penetration testing system
 50847102,1148330949,2026-12-11,8,13,pi_agent_rust – Native AI coding agent CLI written in Rust
 50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
+50848651,1492066555,2026-12-11,97,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+50849359,1486824926,2026-12-11,4,0,Show HN: Mirabase – Dropbox for Agents is now open source
 50849504,1488390077,2026-12-11,5,0,Run Apple's ecosystem at near-native speed on Linux
 50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
 50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
+50852309,1491360770,2026-12-11,2,0,GitHub – Openface-AI/Openface
+50852352,1490819124,2026-12-11,2,1,Burn Holograms on a Disc
 50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
+50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
 50856026,1484161144,2026-12-11,23,4,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,169,113,Crush v1.0
+50856699,987670088,2026-12-11,176,117,Crush v1.0
 50857375,1491626650,2026-12-11,2,0,Tear
 50857997,605995490,2026-12-11,1,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
+50858887,1471502475,2026-12-11,7,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,74,14,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,94,22,Cosmopolitan v5.0
