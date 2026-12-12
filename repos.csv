@@ -2284,7 +2284,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1690480,MDEwOlJlcG9zaXRvcnkxNjkwNDgw,qgis/QGIS,C++,2011-05-02,0,14983,"QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS)",https://qgis.org
 1691187,MDEwOlJlcG9zaXRvcnkxNjkxMTg3,WordPress/WordPress-Coding-Standards,PHP,2011-05-02,0,2848,PHP_CodeSniffer rules (sniffs) to enforce WordPress coding conventions,
 1691576,MDEwOlJlcG9zaXRvcnkxNjkxNTc2,honcheng/RTLabel,Objective-C,2011-05-02,0,1446,simple rich text display for iOS using html-like markups,http://honcheng.com
-1691967,MDEwOlJlcG9zaXRvcnkxNjkxOTY3,synfig/synfig,C++,2011-05-02,0,2528,This is the Official source code repository of Synfig Studio animation software,https://synfig.org
+1691967,MDEwOlJlcG9zaXRvcnkxNjkxOTY3,synfig/synfig,C++,2011-05-02,0,2530,This is the Official source code repository of Synfig Studio animation software,https://synfig.org
 1692604,MDEwOlJlcG9zaXRvcnkxNjkyNjA0,jiaaro/pydub,Python,2011-05-02,0,9813,Manipulate audio with a simple and easy high level interface,http://pydub.com
 1696822,MDEwOlJlcG9zaXRvcnkxNjk2ODIy,clips/pattern,Python,2011-05-03,0,8855,"Web mining module for Python, with tools for scraping, natural language processing, machine learning, network analysis and visualization.",https://github.com/clips/pattern/wiki
 1697403,MDEwOlJlcG9zaXRvcnkxNjk3NDAz,orangeduck/Corange,C,2011-05-03,0,2005,Pure C Game Engine,http://www.youtube.com/watch?v=482GxqTWXtA
@@ -3710,7 +3710,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 3337027,MDEwOlJlcG9zaXRvcnkzMzM3MDI3,jackaudio/jack2,C++,2012-02-02,0,2463,jack2 codebase,
 3337657,MDEwOlJlcG9zaXRvcnkzMzM3NjU3,jnordberg/wintersmith,CoffeeScript,2012-02-02,0,3472,A flexible static site generator,http://wintersmith.io/
 3339276,MDEwOlJlcG9zaXRvcnkzMzM5Mjc2,jverkoey/iOS-Framework,Shell,2012-02-02,1,2580,"How to create, develop, and distribute iOS Static Frameworks quickly and efficiently",
-3342046,MDEwOlJlcG9zaXRvcnkzMzQyMDQ2,RDFLib/rdflib,Python,2012-02-03,0,2576,"RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.",https://rdflib.readthedocs.org
+3342046,MDEwOlJlcG9zaXRvcnkzMzQyMDQ2,RDFLib/rdflib,Python,2012-02-03,0,2577,"RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.",https://rdflib.readthedocs.org
 3342055,MDEwOlJlcG9zaXRvcnkzMzQyMDU1,nodejs/node-gyp,Python,2012-02-03,0,10753,Node.js native addon build tool,
 3342539,MDEwOlJlcG9zaXRvcnkzMzQyNTM5,Twipped/Kalendae,JavaScript,2012-02-03,0,1968,A javascript date picker that just works.,
 3342568,MDEwOlJlcG9zaXRvcnkzMzQyNTY4,d5/node.native,C++,2012-02-03,0,1160,C++11 port for the Node: native performance and modern simplicity.,
@@ -4237,7 +4237,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 4057468,MDEwOlJlcG9zaXRvcnk0MDU3NDY4,twitter-archive/recess,CSS,2012-04-17,1,2159,A simple and attractive code quality tool for CSS built on top of LESS,http://twitter.github.com/recess
 4058214,MDEwOlJlcG9zaXRvcnk0MDU4MjE0,markjaquith/WP-Stack,PHP,2012-04-17,0,1093,A toolkit for creating professional WordPress deployments,
 4058372,MDEwOlJlcG9zaXRvcnk0MDU4Mzcy,TritonDataCenter/node-verror,JavaScript,2012-04-17,0,1188,Rich JavaScript errors,
-4058868,MDEwOlJlcG9zaXRvcnk0MDU4ODY4,pret/pokecrystal,Assembly,2012-04-18,0,2572,Disassembly of Pokémon Crystal,https://pret.github.io/pokecrystal/
+4058868,MDEwOlJlcG9zaXRvcnk0MDU4ODY4,pret/pokecrystal,Assembly,2012-04-18,0,2573,Disassembly of Pokémon Crystal,https://pret.github.io/pokecrystal/
 4059138,MDEwOlJlcG9zaXRvcnk0MDU5MTM4,dgrijalva/jwt-go,Go,2012-04-18,1,10722,ARCHIVE - Golang implementation of JSON Web Tokens (JWT). This project is now maintained at:,https://github.com/golang-jwt/jwt
 4063516,MDEwOlJlcG9zaXRvcnk0MDYzNTE2,AnySoftKeyboard/AnySoftKeyboard,Java,2012-04-18,0,3403,Android on screen keyboard for multiple languages and NO internet access,http://anysoftkeyboard.github.io/
 4065790,MDEwOlJlcG9zaXRvcnk0MDY1Nzkw,railsgirls/guides.railsgirls.com,CSS,2012-04-18,0,7282,Rails Girls Guides,https://guides.railsgirls.com/
@@ -5546,7 +5546,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 6547965,MDEwOlJlcG9zaXRvcnk2NTQ3OTY1,getpelican/pelican-plugins,Python,2012-11-05,0,1399,Collection of plugins for the Pelican static site generator,
 6551658,MDEwOlJlcG9zaXRvcnk2NTUxNjU4,spekframework/spek,Kotlin,2012-11-05,0,2218,A specification framework for Kotlin,
 6554957,MDEwOlJlcG9zaXRvcnk2NTU0OTU3,edankwan/penis.js,JavaScript,2012-11-06,0,1367,,
-6558262,MDEwOlJlcG9zaXRvcnk2NTU4MjYy,YahnisElsts/plugin-update-checker,PHP,2012-11-06,0,2585,"A custom update checker for WordPress plugins. Useful if you don't want to host your project in the official WP repository, but would still like it to support automatic updates. Despite the name, it…",
+6558262,MDEwOlJlcG9zaXRvcnk2NTU4MjYy,YahnisElsts/plugin-update-checker,PHP,2012-11-06,0,2586,"A custom update checker for WordPress plugins. Useful if you don't want to host your project in the official WP repository, but would still like it to support automatic updates. Despite the name, it…",
 6561551,MDEwOlJlcG9zaXRvcnk2NTYxNTUx,mdbootstrap/TW-Elements,JavaScript,2012-11-06,0,13195,"𝙃𝙪𝙜𝙚 collection of Tailwind MIT licensed (free) components, sections and templates 😎",https://tw-elements.com
 6564048,MDEwOlJlcG9zaXRvcnk2NTY0MDQ4,GDG-Korea/PinterestLikeAdapterView,Java,2012-11-06,1,1156,[Deprecated] An Android multi column list view like Pinterest.,
 6566487,MDEwOlJlcG9zaXRvcnk2NTY2NDg3,HuddleEng/PhantomCSS,JavaScript,2012-11-06,1,4675,Visual/CSS regression testing with PhantomJS,
@@ -6606,7 +6606,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 8869463,MDEwOlJlcG9zaXRvcnk4ODY5NDYz,openfl/openfl,Haxe,2013-03-19,0,2184,"An open source library for creative expression on the web, desktop, mobile and consoles. Inspired by the classic Flash and AIR APIs.",https://www.openfl.org
 8870031,MDEwOlJlcG9zaXRvcnk4ODcwMDMx,nigels-com/glew,C,2013-03-19,0,2914,The OpenGL Extension Wrangler Library,
 8875190,MDEwOlJlcG9zaXRvcnk4ODc1MTkw,Ocramius/ProxyManager,PHP,2013-03-19,0,4932,🎩✨🌈 OOP Proxy wrappers/utilities - generates and manages proxies of your objects,
-8876769,MDEwOlJlcG9zaXRvcnk4ODc2NzY5,mkj/dropbear,C,2013-03-19,0,2517,Dropbear SSH,https://matt.ucc.asn.au/dropbear/dropbear.html
+8876769,MDEwOlJlcG9zaXRvcnk4ODc2NzY5,mkj/dropbear,C,2013-03-19,0,2518,Dropbear SSH,https://matt.ucc.asn.au/dropbear/dropbear.html
 8877321,MDEwOlJlcG9zaXRvcnk4ODc3MzIx,hzlzh/AlfredWorkflow.com,Python,2013-03-19,0,2552,A public Collection of Alfred Workflows.,
 8877512,MDEwOlJlcG9zaXRvcnk4ODc3NTEy,nhaarman/ListViewAnimations,Java,2013-03-19,1,5512,[DEPRECATED] An Android library which allows developers to easily add animations to ListView items,
 8879986,MDEwOlJlcG9zaXRvcnk4ODc5OTg2,ioscreator/ioscreator,Swift,2013-03-19,0,3989,Tutorials from ioscreator.com,https://ioscreator.com
@@ -6896,7 +6896,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 9534968,MDEwOlJlcG9zaXRvcnk5NTM0OTY4,haywire/haywire,C,2013-04-19,0,1122,Haywire is an asynchronous HTTP server framework written in C that's built using the event loop based libuv platform layer that node.js is built on top of.,
 9542455,MDEwOlJlcG9zaXRvcnk5NTQyNDU1,esvit/ng-table,TypeScript,2013-04-19,0,2734,Simple table with sorting and filtering on AngularJS,http://esvit.github.io/ng-table
 9542474,MDEwOlJlcG9zaXRvcnk5NTQyNDc0,kirillkovalenko/nssm,C++,2013-04-19,0,1211,Non-Sucking Service Manager,https://nssm.cc
-9549081,MDEwOlJlcG9zaXRvcnk5NTQ5MDgx,rspamd/rspamd,C,2013-04-19,0,2582,Rapid spam filtering system.,
+9549081,MDEwOlJlcG9zaXRvcnk5NTQ5MDgx,rspamd/rspamd,C,2013-04-19,0,2583,Rapid spam filtering system.,
 9555602,MDEwOlJlcG9zaXRvcnk5NTU1NjAy,mauricecruz/chrome-devtools-zerodarkmatrix-theme,JavaScript,2013-04-19,0,1993,A highly customized dark theme for Chrome,
 9556291,MDEwOlJlcG9zaXRvcnk5NTU2Mjkx,dfm/osrc,Python,2013-04-19,1,1028,The Open Source Report Card,http://osrc.dfm.io
 9559821,MDEwOlJlcG9zaXRvcnk5NTU5ODIx,jtyjty99999/mobileTech,,2013-04-20,0,3303,A useful tools or tips list for mobile web application developing,
@@ -8561,7 +8561,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 13691805,MDEwOlJlcG9zaXRvcnkxMzY5MTgwNQ==,briandilley/jsonrpc4j,Java,2013-10-18,0,1117,JSON-RPC for Java,
 13692183,MDEwOlJlcG9zaXRvcnkxMzY5MjE4Mw==,nunit/nunit,C#,2013-10-18,0,2634,NUnit Framework,https://nunit.org/
 13693007,MDEwOlJlcG9zaXRvcnkxMzY5MzAwNw==,karlseguin/ccache,Go,2013-10-19,0,1396,A golang LRU Cache for high concurrency,
-13696235,MDEwOlJlcG9zaXRvcnkxMzY5NjIzNQ==,effekseer/Effekseer,C,2013-10-19,0,2536,,
+13696235,MDEwOlJlcG9zaXRvcnkxMzY5NjIzNQ==,effekseer/Effekseer,C,2013-10-19,0,2546,,
 13698035,MDEwOlJlcG9zaXRvcnkxMzY5ODAzNQ==,IanHarvey/bluepy,C,2013-10-19,0,1636,Python interface to Bluetooth LE on Linux,
 13699726,MDEwOlJlcG9zaXRvcnkxMzY5OTcyNg==,fcambus/ansiweather,Shell,2013-10-19,0,1950,"Weather in terminal, with ANSI colors and Unicode symbols",
 13700142,MDEwOlJlcG9zaXRvcnkxMzcwMDE0Mg==,stephenturner/oneliners,,2013-10-19,0,2038,Useful bash one-liners for bioinformatics.,
@@ -8688,7 +8688,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 14028404,MDEwOlJlcG9zaXRvcnkxNDAyODQwNA==,prime31/CharacterController2D,C#,2013-10-31,0,1112,,
 14029328,MDEwOlJlcG9zaXRvcnkxNDAyOTMyOA==,videojs/videojs-contrib-hls,JavaScript,2013-10-31,1,2854,HLS library for video.js,http://videojs.github.io/videojs-contrib-hls/
 14035585,MDEwOlJlcG9zaXRvcnkxNDAzNTU4NQ==,sajari/docconv,Go,2013-11-01,0,1789,"Converts PDF, DOC, DOCX, XML, HTML, RTF, etc to plain text",
-14037931,MDEwOlJlcG9zaXRvcnkxNDAzNzkzMQ==,angular-ui-tree/angular-ui-tree,JavaScript,2013-11-01,0,2552,"A tree component for AngularJS, without jQuery as dependency.",http://angular-ui-tree.github.io/angular-ui-tree
+14037931,MDEwOlJlcG9zaXRvcnkxNDAzNzkzMQ==,angular-ui-tree/angular-ui-tree,JavaScript,2013-11-01,0,2553,"A tree component for AngularJS, without jQuery as dependency.",http://angular-ui-tree.github.io/angular-ui-tree
 14046563,MDEwOlJlcG9zaXRvcnkxNDA0NjU2Mw==,Bearded-Hen/Android-Bootstrap,Java,2013-11-01,0,7210,"Bootstrap style widgets for Android, with Glyph Icons",
 14049216,MDEwOlJlcG9zaXRvcnkxNDA0OTIxNg==,cockpit-project/cockpit,Python,2013-11-01,0,15505,Cockpit is a web-based graphical interface for servers.,http://www.cockpit-project.org/
 14050203,MDEwOlJlcG9zaXRvcnkxNDA1MDIwMw==,Katee/quietnet,Jupyter Notebook,2013-11-01,0,2940,Simple chat program that communicates using inaudible sounds,https://kate.io/
@@ -8751,7 +8751,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 14173126,MDEwOlJlcG9zaXRvcnkxNDE3MzEyNg==,EsotericSoftware/reflectasm,Java,2013-11-06,0,1534,High performance Java reflection,
 14173176,MDEwOlJlcG9zaXRvcnkxNDE3MzE3Ng==,EsotericSoftware/kryo,HTML,2013-11-06,0,6552,"Java binary serialization and cloning: fast, efficient, automatic",
 14173222,MDEwOlJlcG9zaXRvcnkxNDE3MzIyMg==,EsotericSoftware/kryonet,Java,2013-11-06,0,1849,"TCP/UDP client/server library for Java, based on Kryo",
-14176293,MDEwOlJlcG9zaXRvcnkxNDE3NjI5Mw==,ThirteenAG/Ultimate-ASI-Loader,C++,2013-11-06,0,2557,The Ultimate ASI Loader is a proxy DLL that loads custom .asi libraries into any game process.,
+14176293,MDEwOlJlcG9zaXRvcnkxNDE3NjI5Mw==,ThirteenAG/Ultimate-ASI-Loader,C++,2013-11-06,0,2558,The Ultimate ASI Loader is a proxy DLL that loads custom .asi libraries into any game process.,
 14176513,MDEwOlJlcG9zaXRvcnkxNDE3NjUxMw==,INRIA/spoon,Java,2013-11-06,0,1966,"Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful a…",http://spoon.gforge.inria.fr/
 14179252,MDEwOlJlcG9zaXRvcnkxNDE3OTI1Mg==,kelseyhightower/envconfig,Go,2013-11-06,0,5472,Golang library for managing configuration data from environment variables,
 14179728,MDEwOlJlcG9zaXRvcnkxNDE3OTcyOA==,POV-Ray/povray,C++,2013-11-06,0,1531,The Persistence of Vision Raytracer (POV-Ray),https://www.povray.org/
@@ -9487,7 +9487,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 15994863,MDEwOlJlcG9zaXRvcnkxNTk5NDg2Mw==,TargetProcess/tauCharts,JavaScript,2014-01-17,0,1896,D3 based data-focused charting library. Designed with passion. Flexible.,https://www.taucharts.com
 15996774,MDEwOlJlcG9zaXRvcnkxNTk5Njc3NA==,antonioribeiro/tracker,PHP,2014-01-17,0,2925,Laravel Stats Tracker,
 15999638,MDEwOlJlcG9zaXRvcnkxNTk5OTYzOA==,checkpoint-restore/criu,C,2014-01-17,0,4111,Checkpoint/Restore tool,
-16000225,MDEwOlJlcG9zaXRvcnkxNjAwMDIyNQ==,unode/firefox_decrypt,Python,2014-01-17,0,2527,"Firefox Decrypt is a tool to extract passwords from Mozilla (Firefox™, Waterfox™, Thunderbird®, SeaMonkey®) profiles",
+16000225,MDEwOlJlcG9zaXRvcnkxNjAwMDIyNQ==,unode/firefox_decrypt,Python,2014-01-17,0,2526,"Firefox Decrypt is a tool to extract passwords from Mozilla (Firefox™, Waterfox™, Thunderbird®, SeaMonkey®) profiles",
 16005410,MDEwOlJlcG9zaXRvcnkxNjAwNTQxMA==,hdodenhof/CircleImageView,Java,2014-01-17,0,14453,A circular ImageView for Android,
 16005637,MDEwOlJlcG9zaXRvcnkxNjAwNTYzNw==,wudi/swoole-ide-helper,PHP,2014-01-17,1,1115,"Auto completion, trigger suggest and view docs for Swoole in editor.",https://packagist.org/packages/eaglewu/swoole-ide-helper
 16009986,MDEwOlJlcG9zaXRvcnkxNjAwOTk4Ng==,optics-dev/Monocle,Scala,2014-01-17,0,1701,Optics library for Scala,https://www.optics.dev/Monocle/
@@ -9940,7 +9940,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 17266066,MDEwOlJlcG9zaXRvcnkxNzI2NjA2Ng==,IronLanguages/ironpython3,C#,2014-02-27,0,2767,Implementation of Python 3.x for .NET Framework that is built on top of the Dynamic Language Runtime.,
 17273151,MDEwOlJlcG9zaXRvcnkxNzI3MzE1MQ==,XRPLF/xrpl-dev-portal,JavaScript,2014-02-28,0,2312,Source code for xrpl.org including developer documentation,https://xrpl.org
 17273223,MDEwOlJlcG9zaXRvcnkxNzI3MzIyMw==,exercism/go,Go,2014-02-28,0,1196,Exercism exercises in Go.,https://exercism.org/tracks/go
-17274389,MDEwOlJlcG9zaXRvcnkxNzI3NDM4OQ==,exercism/python,Python,2014-02-28,0,2566,Exercism exercises in Python.,https://exercism.org/tracks/python
+17274389,MDEwOlJlcG9zaXRvcnkxNzI3NDM4OQ==,exercism/python,Python,2014-02-28,0,2567,Exercism exercises in Python.,https://exercism.org/tracks/python
 17276332,MDEwOlJlcG9zaXRvcnkxNzI3NjMzMg==,exercism/rust,Rust,2014-02-28,0,1807,Exercism exercises in Rust.,https://exercism.org/tracks/rust
 17277700,MDEwOlJlcG9zaXRvcnkxNzI3NzcwMA==,Pana/nrm,TypeScript,2014-02-28,0,3016,"NPM registry manager, fast switch between different registries: npm, cnpm, nj, taobao",
 17282157,MDEwOlJlcG9zaXRvcnkxNzI4MjE1Nw==,qunten/iOS-Core-Animation-Advanced-Techniques,,2014-02-28,0,4486,翻译,
@@ -10027,7 +10027,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 17492418,MDEwOlJlcG9zaXRvcnkxNzQ5MjQxOA==,fregante/GhostText,JavaScript,2014-03-06,0,3658,👻 Use your text editor to write in your browser. Everything you type in the editor will be instantly updated in the browser (and vice versa).,https://GhostText.fregante.com
 17494082,MDEwOlJlcG9zaXRvcnkxNzQ5NDA4Mg==,chipsec/chipsec,Python,2014-03-06,0,3339,Platform Security Assessment Framework,
 17496194,MDEwOlJlcG9zaXRvcnkxNzQ5NjE5NA==,AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet,C#,2014-03-06,0,1162,IdentityModel extensions for .NET,
-17503102,MDEwOlJlcG9zaXRvcnkxNzUwMzEwMg==,fex-team/styleguide,,2014-03-07,0,2516,文档与源码编写风格,
+17503102,MDEwOlJlcG9zaXRvcnkxNzUwMzEwMg==,fex-team/styleguide,,2014-03-07,0,2515,文档与源码编写风格,
 17504891,MDEwOlJlcG9zaXRvcnkxNzUwNDg5MQ==,gskinner/regexr,JavaScript,2014-03-07,0,10392,"RegExr is a HTML/JS based tool for creating, testing, and learning about Regular Expressions.",http://regexr.com/
 17505194,MDEwOlJlcG9zaXRvcnkxNzUwNTE5NA==,walkor/workerman-chat,PHP,2014-03-07,0,1206,Websocket chat room written in PHP based on workerman.,http://chat.workerman.net/
 17507288,MDEwOlJlcG9zaXRvcnkxNzUwNzI4OA==,matghazaryan/SOMotionDetector,Objective-C,2014-03-07,0,1052,"Simple library to detect motion type (walking, running, automotive) and count users steps. This library will make motion detection much more easily.",
@@ -12038,7 +12038,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 23401311,MDEwOlJlcG9zaXRvcnkyMzQwMTMxMQ==,gianarb/awesome-angularjs,,2014-08-27,1,2410,":cyclone: A list of awesome AngularJs services, directives, utilities and resources.",
 23401958,MDEwOlJlcG9zaXRvcnkyMzQwMTk1OA==,EasyIME/PIME,C++,2014-08-27,0,1549,Develop input methods for Windows easily with Python and node.js,
 23404083,MDEwOlJlcG9zaXRvcnkyMzQwNDA4Mw==,FasterXML/jackson-module-kotlin,Kotlin,2014-08-27,0,1185,Module that adds support for serialization/deserialization of Kotlin (http://kotlinlang.org) classes and data classes.,
-23404128,MDEwOlJlcG9zaXRvcnkyMzQwNDEyOA==,alephdata/aleph,JavaScript,2014-08-27,0,2526,Search and browse documents and data; find the people and companies you look for.,
+23404128,MDEwOlJlcG9zaXRvcnkyMzQwNDEyOA==,alephdata/aleph,JavaScript,2014-08-27,0,2527,Search and browse documents and data; find the people and companies you look for.,
 23404839,MDEwOlJlcG9zaXRvcnkyMzQwNDgzOQ==,docker-archive-public/docker.kitematic,JavaScript,2014-08-27,1,12112,Visual Docker Container Management on Mac & Windows,https://kitematic.com
 23405758,MDEwOlJlcG9zaXRvcnkyMzQwNTc1OA==,google/leveldb,C++,2014-08-27,0,39608,LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.,
 23418517,MDEwOlJlcG9zaXRvcnkyMzQxODUxNw==,apache/hadoop,Java,2014-08-28,0,15730,Apache Hadoop,https://hadoop.apache.org/
@@ -13963,7 +13963,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 30245748,MDEwOlJlcG9zaXRvcnkzMDI0NTc0OA==,gizak/termui,Go,2015-02-03,0,13593,Golang terminal dashboard,
 30255120,MDEwOlJlcG9zaXRvcnkzMDI1NTEyMA==,ring04h/wydomain,Python,2015-02-03,0,1477,to discover subdomains of your target domain,
 30257092,MDEwOlJlcG9zaXRvcnkzMDI1NzA5Mg==,webrtc/apprtc,JavaScript,2015-02-03,1,4214,appr.tc has been shutdown. Please use the Dockerfile to run your own test/dev instance.,
-30260406,MDEwOlJlcG9zaXRvcnkzMDI2MDQwNg==,BOINC/boinc,C++,2015-02-03,0,2533,Open-source software for volunteer computing and grid computing.,https://boinc.berkeley.edu
+30260406,MDEwOlJlcG9zaXRvcnkzMDI2MDQwNg==,BOINC/boinc,C++,2015-02-03,0,2534,Open-source software for volunteer computing and grid computing.,https://boinc.berkeley.edu
 30270430,MDEwOlJlcG9zaXRvcnkzMDI3MDQzMA==,BurntSushi/byteorder,Rust,2015-02-03,0,1106,Rust library for reading/writing numbers in big-endian and little-endian.,
 30291090,MDEwOlJlcG9zaXRvcnkzMDI5MTA5MA==,i3/i3,C,2015-02-04,0,10647,A tiling window manager for X11,https://i3wm.org/
 30310864,MDEwOlJlcG9zaXRvcnkzMDMxMDg2NA==,spring-attic/spring-statemachine,Java,2015-02-04,1,1660,Spring Statemachine is a framework for application developers to use state machine concepts with Spring.,http://spring-attic.github.io/spring-statemachine/
@@ -15114,7 +15114,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 34117853,MDEwOlJlcG9zaXRvcnkzNDExNzg1Mw==,zalando/spilo,Python,2015-04-17,0,1881,Highly available elephant herd: HA PostgreSQL cluster using Docker,
 34122144,MDEwOlJlcG9zaXRvcnkzNDEyMjE0NA==,emaloney/CleanroomLogger,Swift,2015-04-17,0,1312,"CleanroomLogger provides an extensible Swift-based logging API that is simple, lightweight and performant",
 34122182,MDEwOlJlcG9zaXRvcnkzNDEyMjE4Mg==,cure53/HTTPLeaks,HTML,2015-04-17,0,2136,"HTTPLeaks - All possible ways, a website can leak HTTP requests",
-34124070,MDEwOlJlcG9zaXRvcnkzNDEyNDA3MA==,ONLYOFFICE/Docker-DocumentServer,Shell,2015-04-17,0,2575,"ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and presentations, fully compatible with Office Open XML formats: .docx, .xlsx, .pptx and e…",
+34124070,MDEwOlJlcG9zaXRvcnkzNDEyNDA3MA==,ONLYOFFICE/Docker-DocumentServer,Shell,2015-04-17,0,2576,"ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and presentations, fully compatible with Office Open XML formats: .docx, .xlsx, .pptx and e…",
 34136406,MDEwOlJlcG9zaXRvcnkzNDEzNjQwNg==,broadinstitute/cromwell,Scala,2015-04-17,0,1084,Scientific workflow engine designed for simplicity & scalability. Trivially transition between one off use cases to massive scale production environments,http://cromwell.readthedocs.io/
 34136758,MDEwOlJlcG9zaXRvcnkzNDEzNjc1OA==,tsayen/dom-to-image,JavaScript,2015-04-17,0,10759,Generates an image from a DOM node using HTML5 canvas,
 34138298,MDEwOlJlcG9zaXRvcnkzNDEzODI5OA==,VisualDataWeb/WebVOWL,JavaScript,2015-04-17,0,1047,Visualizing ontologies on the Web,https://service.tib.eu/webvowl/
@@ -16510,7 +16510,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 39446330,MDEwOlJlcG9zaXRvcnkzOTQ0NjMzMA==,nfephp-org/sped-nfe,PHP,2015-07-21,0,1663,API para geração e comunicação das NFe com as SEFAZ autorizadoras,
 39452201,MDEwOlJlcG9zaXRvcnkzOTQ1MjIwMQ==,ninjaprox/NVActivityIndicatorView,Swift,2015-07-21,0,10707,A collection of awesome loading animations,
 39454666,MDEwOlJlcG9zaXRvcnkzOTQ1NDY2Ng==,hal9ai/awesome-dataviz,JavaScript,2015-07-21,0,4476,A curated list of awesome data visualization libraries and resources.,https://awesomedataviz.com
-39457144,MDEwOlJlcG9zaXRvcnkzOTQ1NzE0NA==,fython/BilibiliAPIDocs,,2015-07-21,1,2526,哔哩哔哩开放接口第三方文档（仅提供官方曾公开接口）,
+39457144,MDEwOlJlcG9zaXRvcnkzOTQ1NzE0NA==,fython/BilibiliAPIDocs,,2015-07-21,1,2527,哔哩哔哩开放接口第三方文档（仅提供官方曾公开接口）,
 39464018,MDEwOlJlcG9zaXRvcnkzOTQ2NDAxOA==,apache/superset,Python,2015-07-21,0,75893,Apache Superset is a Data Visualization and Data Exploration Platform,https://superset.apache.org/
 39465784,MDEwOlJlcG9zaXRvcnkzOTQ2NTc4NA==,agnoster/agnoster-zsh-theme,Shell,2015-07-21,0,4239,"A ZSH theme designed to disclose information contextually, with a powerline aesthetic",
 39468142,MDEwOlJlcG9zaXRvcnkzOTQ2ODE0Mg==,klauspost/compress,Go,2015-07-21,0,5749,Optimized Go Compression Packages,
@@ -18513,7 +18513,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 47069819,MDEwOlJlcG9zaXRvcnk0NzA2OTgxOQ==,OGRECave/ogre,C++,2015-11-29,0,4717,"high-performance rendering backend (C++, Python, C#, Java)",https://ogrecave.github.io/ogre/
 47071082,MDEwOlJlcG9zaXRvcnk0NzA3MTA4Mg==,kotest/kotest,Kotlin,2015-11-29,0,4796,"Powerful, elegant and flexible test framework for Kotlin with assertions, property testing and data driven tests.",https://kotest.io
 47071941,MDEwOlJlcG9zaXRvcnk0NzA3MTk0MQ==,redux-saga/redux-saga,JavaScript,2015-11-29,0,22402,An alternative side effect model for Redux apps,https://redux-saga.js.org/
-47076519,MDEwOlJlcG9zaXRvcnk0NzA3NjUxOQ==,noteflakes/awesome-music,,2015-11-29,0,2570,Awesome Music Projects,
+47076519,MDEwOlJlcG9zaXRvcnk0NzA3NjUxOQ==,noteflakes/awesome-music,,2015-11-29,0,2571,Awesome Music Projects,
 47077067,MDEwOlJlcG9zaXRvcnk0NzA3NzA2Nw==,scikit-learn-contrib/category_encoders,Python,2015-11-29,0,2513,A library of sklearn compatible categorical variable encoders,http://contrib.scikit-learn.org/category_encoders/
 47086576,MDEwOlJlcG9zaXRvcnk0NzA4NjU3Ng==,webpack-contrib/install-webpack-plugin,JavaScript,2015-11-30,1,1420,Speed up development by automatically installing & saving dependencies with Webpack.,
 47093357,MDEwOlJlcG9zaXRvcnk0NzA5MzM1Nw==,ant-design/ant-design-mobile,TypeScript,2015-11-30,0,12125,Essential UI blocks for building mobile web apps.,https://mobile.ant.design
@@ -18631,7 +18631,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 47671127,MDEwOlJlcG9zaXRvcnk0NzY3MTEyNw==,pylint-dev/pylint,Python,2015-12-09,0,5752,It's not just a linter that annoys you!,https://pylint.readthedocs.io/en/latest/
 47674448,MDEwOlJlcG9zaXRvcnk0NzY3NDQ0OA==,superpowers/superpowers-core,TypeScript,2015-12-09,1,2203,:octopus: Superpowers — Extensible HTML5 app for real-time collaborative projects,http://superpowers-html5.com/
 47674847,MDEwOlJlcG9zaXRvcnk0NzY3NDg0Nw==,jvalen/pixel-art-react,JavaScript,2015-12-09,0,6094,Pixel art animation and drawing web app powered by React,https://www.pixelartcss.com/
-47679179,MDEwOlJlcG9zaXRvcnk0NzY3OTE3OQ==,OpenLiveWriter/OpenLiveWriter,C#,2015-12-09,0,2544,An open source fork of Windows Live Writer,http://OpenLiveWriter.com
+47679179,MDEwOlJlcG9zaXRvcnk0NzY3OTE3OQ==,OpenLiveWriter/OpenLiveWriter,C#,2015-12-09,0,2545,An open source fork of Windows Live Writer,http://OpenLiveWriter.com
 47681086,MDEwOlJlcG9zaXRvcnk0NzY4MTA4Ng==,dolphin-wood/smooth-scrollbar,TypeScript,2015-12-09,0,3333,"Customizable, Extendable, and High-Performance JavaScript-Based Scrollbar Solution.",https://dolphin-wood.github.io/smooth-scrollbar/
 47681271,MDEwOlJlcG9zaXRvcnk0NzY4MTI3MQ==,rabbitmq/internals,,2015-12-09,0,1462,High level architecture overview,
 47682281,MDEwOlJlcG9zaXRvcnk0NzY4MjI4MQ==,datarhei/restreamer,HTML,2015-12-09,0,5263,"The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and no ongoing license costs. Upload your live stream to YouTube, Twitch, Facebook,…",https://docs.datarhei.com/restreamer/
@@ -20520,7 +20520,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 55407965,MDEwOlJlcG9zaXRvcnk1NTQwNzk2NQ==,Mailtrain-org/mailtrain,JavaScript,2016-04-04,0,5745,Self hosted newsletter app,
 55409392,MDEwOlJlcG9zaXRvcnk1NTQwOTM5Mg==,Ramotion/preview-transition,Swift,2016-04-04,0,2070,:octocat: PreviewTransition is a simple preview gallery UI controller with animated tranisitions. Swift UI library made by @Ramotion,https://www.ramotion.com/preview-transition/
 55413578,MDEwOlJlcG9zaXRvcnk1NTQxMzU3OA==,argotorg/solc-js,TypeScript,2016-04-04,0,1511,Javascript bindings for the Solidity compiler,https://soliditylang.org
-55413903,MDEwOlJlcG9zaXRvcnk1NTQxMzkwMw==,KhronosGroup/SPIRV-Cross,GLSL,2016-04-04,0,2570,SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.,
+55413903,MDEwOlJlcG9zaXRvcnk1NTQxMzkwMw==,KhronosGroup/SPIRV-Cross,GLSL,2016-04-04,0,2571,SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.,
 55424670,MDEwOlJlcG9zaXRvcnk1NTQyNDY3MA==,GoogleChrome/workbox,JavaScript,2016-04-04,0,13075,📦 Workbox: JavaScript libraries for Progressive Web Apps,https://developers.google.com/web/tools/workbox/
 55428169,MDEwOlJlcG9zaXRvcnk1NTQyODE2OQ==,NoDivide/astrum,JavaScript,2016-04-04,0,1527,A lightweight pattern library designed to be included with any web project.,http://astrum.nodividestudio.com
 55432924,MDEwOlJlcG9zaXRvcnk1NTQzMjkyNA==,chromium/permission.site,JavaScript,2016-04-04,0,1253,A site to test the interaction of web APIs and browser permissions.,https://permission.site/
@@ -23093,7 +23093,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 68291529,MDEwOlJlcG9zaXRvcnk2ODI5MTUyOQ==,networknt/json-schema-validator,Java,2016-09-15,0,1092,"A fast Java JSON schema validator that supports draft V4, V6, V7, V2019-09 and V2020-12",
 68291988,MDEwOlJlcG9zaXRvcnk2ODI5MTk4OA==,miloyip/json-tutorial,C,2016-09-15,0,7899,从零开始的 JSON 库教程,https://zhuanlan.zhihu.com/json-tutorial
 68292645,MDEwOlJlcG9zaXRvcnk2ODI5MjY0NQ==,dempfi/ayu,Jupyter Notebook,2016-09-15,0,4431,"🎨🖌 Modern, bright color theme for Sublime Text",https://ayutheme.com
-68294628,MDEwOlJlcG9zaXRvcnk2ODI5NDYyOA==,indexmap-rs/indexmap,Rust,2016-09-15,0,2590,A hash table with consistent order and fast iteration; access items by key or sequence index,https://docs.rs/indexmap/
+68294628,MDEwOlJlcG9zaXRvcnk2ODI5NDYyOA==,indexmap-rs/indexmap,Rust,2016-09-15,0,2593,A hash table with consistent order and fast iteration; access items by key or sequence index,https://docs.rs/indexmap/
 68298271,MDEwOlJlcG9zaXRvcnk2ODI5ODI3MQ==,fossasia/codeheat.org,Less,2016-09-15,0,1629,Codeheat Coding Contest Website https://codeheat.org,http://codeheat.org/
 68298847,MDEwOlJlcG9zaXRvcnk2ODI5ODg0Nw==,EsProgram/InkPainter,C#,2016-09-15,0,1308,Texture-Paint on Unity.,https://esprogram.github.io/InkPainterDocument/
 68303993,MDEwOlJlcG9zaXRvcnk2ODMwMzk5Mw==,mjg59/python-broadlink,Python,2016-09-15,0,1552,"Python module for controlling Broadlink RM2/3 (Pro) remote controls, A1 sensor platforms and SP2/3 smartplugs",
@@ -24551,7 +24551,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 76937227,MDEwOlJlcG9zaXRvcnk3NjkzNzIyNw==,dai-siki/vue-image-crop-upload,JavaScript,2016-12-20,0,2072,A beautiful vue component for image cropping and uploading. （vue图片剪裁上传组件）,https://dai-siki.github.io/vue-image-crop-upload/example-2/demo.html
 76937669,MDEwOlJlcG9zaXRvcnk3NjkzNzY2OQ==,akveo/react-native-ui-kitten,TypeScript,2016-12-20,0,10670,"React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and Material themes with runtime light/dark…",https://akveo.github.io/react-native-ui-kitten/
 76940065,MDEwOlJlcG9zaXRvcnk3Njk0MDA2NQ==,hui-Zz/RunAny,AutoHotkey,2016-12-20,0,1070,【RunAny】一劳永逸的快速启动软件，拥有三键启动、一键直达、规则启动、批量搜索、全局热键、短语输出、热键映射、脚本插件等功能,https://hui-zz.github.io/RunAny
-76941939,MDEwOlJlcG9zaXRvcnk3Njk0MTkzOQ==,soyaine/JavaScript30,JavaScript,2016-12-20,0,2536,有关 @wesbos 的课程 JavaScript-30 的中文练习指南,https://soyaine.github.io/JavaScript30/
+76941939,MDEwOlJlcG9zaXRvcnk3Njk0MTkzOQ==,soyaine/JavaScript30,JavaScript,2016-12-20,0,2535,有关 @wesbos 的课程 JavaScript-30 的中文练习指南,https://soyaine.github.io/JavaScript30/
 76942547,MDEwOlJlcG9zaXRvcnk3Njk0MjU0Nw==,gongwen/MarqueeViewLibrary,Java,2016-12-20,0,2380,一个帮您快速实现跑马灯效果的library,
 76945507,MDEwOlJlcG9zaXRvcnk3Njk0NTUwNw==,serjs/socks5-server,Go,2016-12-20,0,1105,,
 76951323,MDEwOlJlcG9zaXRvcnk3Njk1MTMyMw==,fnc12/sqlite_orm,C++,2016-12-20,0,2702,❤️ SQLite ORM light header only library for modern C++,
@@ -28583,7 +28583,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 101540444,MDEwOlJlcG9zaXRvcnkxMDE1NDA0NDQ=,imbushuo/mac-precision-touchpad,C,2017-08-27,0,10533,Windows Precision Touchpad Driver Implementation for Apple MacBook / Magic Trackpad,
 101542172,MDEwOlJlcG9zaXRvcnkxMDE1NDIxNzI=,TKkk-iOSer/WeChatPlugin-iOS,Objective-C,2017-08-27,0,1862,,
 101546151,MDEwOlJlcG9zaXRvcnkxMDE1NDYxNTE=,withstars/Books-Management-System,Java,2017-08-27,1,1380,图书管理系统( Spring+Spring MVC+JdbcTemplate),
-101552674,MDEwOlJlcG9zaXRvcnkxMDE1NTI2NzQ=,markusfisch/BinaryEye,Kotlin,2017-08-27,0,2539,Yet another barcode scanner for Android,https://play.google.com/store/apps/details?id=de.markusfisch.android.binaryeye
+101552674,MDEwOlJlcG9zaXRvcnkxMDE1NTI2NzQ=,markusfisch/BinaryEye,Kotlin,2017-08-27,0,2540,Yet another barcode scanner for Android,https://play.google.com/store/apps/details?id=de.markusfisch.android.binaryeye
 101552897,MDEwOlJlcG9zaXRvcnkxMDE1NTI4OTc=,the0demiurge/ShadowSocksShare,Python,2017-08-27,1,2979,(No longer maintained owing to the lack of sufficient free ss accounts)Python爬虫/Flask网站/免费ShadowSocks账号/ssr订阅/json 订阅,http://ss.pythonic.life/
 101556009,MDEwOlJlcG9zaXRvcnkxMDE1NTYwMDk=,easy-mock/easy-mock,JavaScript,2017-08-27,0,8940,A persistent service that generates mock data quickly and provids visualization view.,https://easy-mock.com
 101562026,MDEwOlJlcG9zaXRvcnkxMDE1NjIwMjY=,alibaba/kiwi,TypeScript,2017-08-27,0,2624,🐤 Kiwi-国际化翻译全流程解决方案,
@@ -28854,7 +28854,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 103577933,MDEwOlJlcG9zaXRvcnkxMDM1Nzc5MzM=,pikepdf/pikepdf,Python,2017-09-14,0,2839,"A Python library for reading and writing PDF, powered by QPDF",https://pikepdf.readthedocs.io/
 103579225,MDEwOlJlcG9zaXRvcnkxMDM1NzkyMjU=,Shopify/kubeaudit,Go,2017-09-14,1,1933,kubeaudit helps you audit your Kubernetes clusters against common security controls,
 103603776,MDEwOlJlcG9zaXRvcnkxMDM2MDM3NzY=,facebookarchive/profilo,C,2017-09-15,1,1585,A library for performance traces from production.,https://facebookincubator.github.io/profilo
-103609203,MDEwOlJlcG9zaXRvcnkxMDM2MDkyMDM=,danielqsj/kafka_exporter,Go,2017-09-15,0,2543,Kafka exporter for Prometheus,
+103609203,MDEwOlJlcG9zaXRvcnkxMDM2MDkyMDM=,danielqsj/kafka_exporter,Go,2017-09-15,0,2542,Kafka exporter for Prometheus,
 103610640,MDEwOlJlcG9zaXRvcnkxMDM2MTA2NDA=,idea4good/GuiLite,C++,2017-09-15,0,7790,✔️The smallest header-only GUI library(4 KLOC) for all platforms,https://www.youtube.com/watch?v=grqXEz3bdC0
 103616209,MDEwOlJlcG9zaXRvcnkxMDM2MTYyMDk=,theotherp/nzbhydra2,TypeScript,2017-09-15,0,1764,Usenet meta search,
 103619426,MDEwOlJlcG9zaXRvcnkxMDM2MTk0MjY=,cazala/coin-hive,JavaScript,2017-09-15,0,2017,CoinHive cryptocurrency miner for node.js,https://www.npmjs.com/package/coin-hive
@@ -29593,7 +29593,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 109212956,MDEwOlJlcG9zaXRvcnkxMDkyMTI5NTY=,AFathi/ARVideoKit,Swift,2017-11-02,0,1645,"Capture & record ARKit videos 📹, photos 🌄, Live Photos 🎇, and GIFs 🎆.",
 109230350,MDEwOlJlcG9zaXRvcnkxMDkyMzAzNTA=,HeidiSQL/HeidiSQL,Pascal,2017-11-02,0,6356,"A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interbase and Firebird, written in Delphi and Lazarus/FreePascal",https://www.heidisql.com/
 109252675,MDEwOlJlcG9zaXRvcnkxMDkyNTI2NzU=,OpenNMT/OpenNMT-tf,Python,2017-11-02,0,1481,Neural machine translation and sequence learning using TensorFlow,https://opennmt.net/
-109257440,MDEwOlJlcG9zaXRvcnkxMDkyNTc0NDA=,latex3/latex2e,TeX,2017-11-02,0,2542,The LaTeX2e kernel,https://www.latex-project.org/
+109257440,MDEwOlJlcG9zaXRvcnkxMDkyNTc0NDA=,latex3/latex2e,TeX,2017-11-02,0,2544,The LaTeX2e kernel,https://www.latex-project.org/
 109258328,MDEwOlJlcG9zaXRvcnkxMDkyNTgzMjg=,pnp/List-Formatting,TypeScript,2017-11-02,0,2188,List Formatting Samples for use in SharePoint and Microsoft Lists,https://pnp.github.io/List-Formatting/
 109258390,MDEwOlJlcG9zaXRvcnkxMDkyNTgzOTA=,ChangbaDevs/KTVHTTPCache,Objective-C,2017-11-02,0,2517,A powerful media cache framework.,
 109272361,MDEwOlJlcG9zaXRvcnkxMDkyNzIzNjE=,bolan9999/react-native-largelist,JavaScript,2017-11-02,0,2334,The best large list component for React Native.,https://bolan9999.github.io/react-native-largelist/
@@ -30282,7 +30282,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 114125096,MDEwOlJlcG9zaXRvcnkxMTQxMjUwOTY=,bentrevett/pytorch-sentiment-analysis,Jupyter Notebook,2017-12-13,0,4615,Tutorials on getting started with PyTorch and TorchText for sentiment analysis.,
 114127996,MDEwOlJlcG9zaXRvcnkxMTQxMjc5OTY=,key-networks/ztncui,JavaScript,2017-12-13,0,1861,ZeroTier network controller UI,
 114128199,MDEwOlJlcG9zaXRvcnkxMTQxMjgxOTk=,canonical/multipass,C++,2017-12-13,0,9461,Multipass orchestrates virtual Ubuntu instances,https://canonical.com/multipass
-114143182,MDEwOlJlcG9zaXRvcnkxMTQxNDMxODI=,Farama-Foundation/Minigrid,Python,2017-12-13,0,2554,Simple and easily configurable grid world environments for reinforcement learning,https://minigrid.farama.org/
+114143182,MDEwOlJlcG9zaXRvcnkxMTQxNDMxODI=,Farama-Foundation/Minigrid,Python,2017-12-13,0,2555,Simple and easily configurable grid world environments for reinforcement learning,https://minigrid.farama.org/
 114153539,MDEwOlJlcG9zaXRvcnkxMTQxNTM1Mzk=,albermax/innvestigate,Python,2017-12-13,0,1310,A toolbox to iNNvestigate neural networks' predictions!,
 114154762,MDEwOlJlcG9zaXRvcnkxMTQxNTQ3NjI=,roberthein/Ease,Swift,2017-12-13,0,1261,It's magic.,
 114159796,MDEwOlJlcG9zaXRvcnkxMTQxNTk3OTY=,vincentcox/bypass-firewalls-by-DNS-history,Shell,2017-12-13,0,1314,Firewall bypass script based on DNS history records. This script will search for DNS A history records and check if the server replies for that domain. Handy for bugbounty hunters.,
@@ -35627,7 +35627,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 163547548,MDEwOlJlcG9zaXRvcnkxNjM1NDc1NDg=,uniswap-python/uniswap-python,Python,2018-12-29,0,1015,🦄 The unofficial Python client for the Uniswap exchange.,https://uniswap-python.com
 163566389,MDEwOlJlcG9zaXRvcnkxNjM1NjYzODk=,ownthink/Jiagu,Python,2018-12-30,0,3423,Jiagu深度学习自然语言处理工具 知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类,https://www.ownthink.com/
 163571342,MDEwOlJlcG9zaXRvcnkxNjM1NzEzNDI=,birdhan/SecurityProduct,,2018-12-30,0,1199,开源安全产品源码，IDS、IPS、WAF、蜜罐等,
-163577533,MDEwOlJlcG9zaXRvcnkxNjM1Nzc1MzM=,HackerPoet/MarbleMarcher,C++,2018-12-30,0,2561,A Fractal Physics Game,
+163577533,MDEwOlJlcG9zaXRvcnkxNjM1Nzc1MzM=,HackerPoet/MarbleMarcher,C++,2018-12-30,0,2562,A Fractal Physics Game,
 163591278,MDEwOlJlcG9zaXRvcnkxNjM1OTEyNzg=,GitHubDaily/GitHubDaily,,2018-12-30,0,48675,"坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",https://githubdaily.com
 163598129,MDEwOlJlcG9zaXRvcnkxNjM1OTgxMjk=,sharkwouter/minigalaxy,Python,2018-12-30,0,1335,A simple GOG client for Linux,https://sharkwouter.github.io/minigalaxy/
 163630824,MDEwOlJlcG9zaXRvcnkxNjM2MzA4MjQ=,feature-engine/feature_engine,Python,2018-12-31,0,2301,Feature engineering and selection open-source Python library compatible with sklearn.,https://feature-engine.trainindata.com/
@@ -36244,7 +36244,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 169837628,MDEwOlJlcG9zaXRvcnkxNjk4Mzc2Mjg=,spacecloud-io/space-cloud,Go,2019-02-09,0,3996,"Open source Firebase + Heroku to develop, scale and secure serverless apps on Kubernetes",https://space-cloud.io
 169839893,MDEwOlJlcG9zaXRvcnkxNjk4Mzk4OTM=,imthenachoman/How-To-Secure-A-Linux-Server,,2019-02-09,0,32140,An evolving how-to guide for securing a Linux server.,
 169853666,MDEwOlJlcG9zaXRvcnkxNjk4NTM2NjY=,yousinix/portfolYOU,HTML,2019-02-09,0,1171,A beautiful portfolio Jekyll theme that works with GitHub Pages.,https://yousinix.github.io/portfolYOU
-169864645,MDEwOlJlcG9zaXRvcnkxNjk4NjQ2NDU=,mhutchie/vscode-git-graph,TypeScript,2019-02-09,0,2569,"View a Git Graph of your repository in Visual Studio Code, and easily perform Git actions from the graph.",https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph
+169864645,MDEwOlJlcG9zaXRvcnkxNjk4NjQ2NDU=,mhutchie/vscode-git-graph,TypeScript,2019-02-09,0,2568,"View a Git Graph of your repository in Visual Studio Code, and easily perform Git actions from the graph.",https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph
 169880381,MDEwOlJlcG9zaXRvcnkxNjk4ODAzODE=,meta/Ax,Python,2019-02-09,0,2861,Adaptive Experimentation Platform,https://ax.dev
 169890504,MDEwOlJlcG9zaXRvcnkxNjk4OTA1MDQ=,MasterDevX/Termux-ADB,Shell,2019-02-09,0,2201,Install ADB & FastBoot Tools in Termux!,
 169898471,MDEwOlJlcG9zaXRvcnkxNjk4OTg0NzE=,shr3ddersec/Shr3dKit,Shell,2019-02-09,0,1134,Red Team Tool Kit,
@@ -39598,7 +39598,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 213749542,MDEwOlJlcG9zaXRvcnkyMTM3NDk1NDI=,str4d/rage,Rust,2019-10-08,0,3789,"A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability.",https://age-encryption.org/v1
 213751251,MDEwOlJlcG9zaXRvcnkyMTM3NTEyNTE=,syxanash/awesome-web-desktops,Ruby,2019-10-08,0,2173,"Websites, web apps, portfolios that look like desktop operating systems",https://simone.computer/webdesktops
 213791587,MDEwOlJlcG9zaXRvcnkyMTM3OTE1ODc=,hugomd/ascii-live,Go,2019-10-09,0,1121,"An extension to parrot.live, with support for more animations! http://ascii.live",
-213812935,MDEwOlJlcG9zaXRvcnkyMTM4MTI5MzU=,bytedance/scene,Java,2019-10-09,0,2564,Android Single Activity Framework compatible with Fragment.,
+213812935,MDEwOlJlcG9zaXRvcnkyMTM4MTI5MzU=,bytedance/scene,Java,2019-10-09,0,2565,Android Single Activity Framework compatible with Fragment.,
 213836768,MDEwOlJlcG9zaXRvcnkyMTM4MzY3Njg=,dtolnay/thiserror,Rust,2019-10-09,0,5760,derive(Error) for struct and enum error types,
 213852395,MDEwOlJlcG9zaXRvcnkyMTM4NTIzOTU=,goccy/go-yaml,Go,2019-10-09,0,2248,YAML support for the Go language,https://goccy.github.io/go-yaml
 213915094,MDEwOlJlcG9zaXRvcnkyMTM5MTUwOTQ=,GitLiveApp/firebase-kotlin-sdk,Kotlin,2019-10-09,0,1735,Firebase Kotlin Multiplatform SDK,https://gitliveapp.github.io/firebase-kotlin-sdk/
@@ -39878,7 +39878,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 218430828,MDEwOlJlcG9zaXRvcnkyMTg0MzA4Mjg=,GanjinZero/awesome_Chinese_medical_NLP,,2019-10-30,0,2669,中文医学NLP公开资源整理：术语集/语料库/词向量/预训练模型/知识图谱/命名实体识别/QA/信息抽取/模型/论文/etc,
 218435426,MDEwOlJlcG9zaXRvcnkyMTg0MzU0MjY=,mateaix/matecloud,Java,2019-10-30,0,1713,🔥MateCloud是一款基于Spring Cloud Alibaba的微服务架构。目前已经整合Spring Boot 4.0.8、 SpringCloud 2025、Spring Cloud Alibaba 2025、Spring AI 2.0.1、Spring Security Oauth2、Feign、Dubbo、JetCache、RocketMQ等，支持多租户的低代码平台，Saas平台开…,https://mate.vip
 218470804,MDEwOlJlcG9zaXRvcnkyMTg0NzA4MDQ=,Awesome-Image-Registration-Organization/awesome-image-registration,,2019-10-30,0,1562,"image registration related books, papers, videos, and toolboxes",https://awesome-image-registration-organization.github.io/awesome-image-registration/
-218478064,MDEwOlJlcG9zaXRvcnkyMTg0NzgwNjQ=,oegedijk/explainerdashboard,Python,2019-10-30,0,2519,"Quickly build Explainable AI dashboards that show the inner workings of so-called ""blackbox"" machine learning models.",http://explainerdashboard.readthedocs.io
+218478064,MDEwOlJlcG9zaXRvcnkyMTg0NzgwNjQ=,oegedijk/explainerdashboard,Python,2019-10-30,0,2521,"Quickly build Explainable AI dashboards that show the inner workings of so-called ""blackbox"" machine learning models.",http://explainerdashboard.readthedocs.io
 218484704,MDEwOlJlcG9zaXRvcnkyMTg0ODQ3MDQ=,Coldairarrow/Colder.Admin.AntdVue,C#,2019-10-30,0,1242,Admin Fx Based On .NET 5 + Ant Design Vue,
 218499914,MDEwOlJlcG9zaXRvcnkyMTg0OTk5MTQ=,EgeBalci/sgn,Rust,2019-10-30,0,2018,SGN — polymorphic binary encoder,
 218500041,MDEwOlJlcG9zaXRvcnkyMTg1MDAwNDE=,ProsusAI/finBERT,Jupyter Notebook,2019-10-30,0,2306,Financial Sentiment Analysis with BERT,
@@ -40989,7 +40989,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 237139329,MDEwOlJlcG9zaXRvcnkyMzcxMzkzMjk=,charles-lunarg/vk-bootstrap,C++,2020-01-30,0,1309,Vulkan Bootstrapping Iibrary,
 237140949,MDEwOlJlcG9zaXRvcnkyMzcxNDA5NDk=,BrasilAPI/BrasilAPI,JavaScript,2020-01-30,0,11732,Vamos transformar o Brasil em uma API?,https://brasilapi.com.br
 237143671,MDEwOlJlcG9zaXRvcnkyMzcxNDM2NzE=,GeekAlexis/FastMOT,Python,2020-01-30,0,1218,"High-performance multiple object tracking based on YOLO, Deep SORT, and KLT 🚀",
-237152513,MDEwOlJlcG9zaXRvcnkyMzcxNTI1MTM=,Helpsoftware/fanqiang,,2020-01-30,0,2557,SS & SSR & V2ray & Clash & Surge 等免费节点及订阅地址分享和推荐，各种实用网站和软件分享。 此页面仅作学习交流用，请用于查找资料，不要做任何违法行为。所有资源均来自互联网，非盈利目的，仅供大家交流学习使用，出现一切问题概不负责。,
+237152513,MDEwOlJlcG9zaXRvcnkyMzcxNTI1MTM=,Helpsoftware/fanqiang,,2020-01-30,0,2556,SS & SSR & V2ray & Clash & Surge 等免费节点及订阅地址分享和推荐，各种实用网站和软件分享。 此页面仅作学习交流用，请用于查找资料，不要做任何违法行为。所有资源均来自互联网，非盈利目的，仅供大家交流学习使用，出现一切问题概不负责。,
 237155370,MDEwOlJlcG9zaXRvcnkyMzcxNTUzNzA=,vx3r/wg-gen-web,Go,2020-01-30,0,1696,Simple Web based configuration generator for WireGuard,https://wg-gen-web-demo.127-0-0-1.fr
 237171008,MDEwOlJlcG9zaXRvcnkyMzcxNzEwMDg=,tesseract-ocr/tessdoc,HTML,2020-01-30,0,2464,Tesseract documentation,https://tesseract-ocr.github.io/tessdoc/
 237183434,MDEwOlJlcG9zaXRvcnkyMzcxODM0MzQ=,iommirocks/iommi,Python,2020-01-30,0,1086,Your first pick for a django power cord,http://iommi.rocks
@@ -41002,7 +41002,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 237223760,MDEwOlJlcG9zaXRvcnkyMzcyMjM3NjA=,pyppeteer/pyppeteer,Python,2020-01-30,0,3931,Headless chrome/chromium automation library (unofficial port of puppeteer),
 237227480,MDEwOlJlcG9zaXRvcnkyMzcyMjc0ODA=,playcanvas/editor,TypeScript,2020-01-30,0,1392,"Browser-based visual editor for building WebGL, WebGPU, WebXR apps",https://playcanvas.com/editor
 237253402,MDEwOlJlcG9zaXRvcnkyMzcyNTM0MDI=,rzane/docker2exe,Go,2020-01-30,0,2288,Convert a Docker image to an executable,
-237272544,MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=,NASA-AMMOS/3DTilesRendererJS,JavaScript,2020-01-30,0,2560,"Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",https://nasa-ammos.github.io/3DTilesRendererJS/three/mars.html
+237272544,MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=,NASA-AMMOS/3DTilesRendererJS,JavaScript,2020-01-30,0,2561,"Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",https://nasa-ammos.github.io/3DTilesRendererJS/three/mars.html
 237274794,MDEwOlJlcG9zaXRvcnkyMzcyNzQ3OTQ=,KotatsuApp/Kotatsu,Kotlin,2020-01-30,1,9005,Manga reader for Android,https://kotatsu.app
 237292237,MDEwOlJlcG9zaXRvcnkyMzcyOTIyMzc=,LimerBoy/Impulse,Python,2020-01-30,0,2891,:bomb: Impulse Denial-of-service ToolKit,
 237297299,MDEwOlJlcG9zaXRvcnkyMzcyOTcyOTk=,x74353/Amphetamine-Enhancer,Objective-C,2020-01-30,0,1164,"Add new abilities to the macOS keep-awake utility, Amphetamine.",
@@ -41691,7 +41691,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 248998145,MDEwOlJlcG9zaXRvcnkyNDg5OTgxNDU=,alitto/pond,Go,2020-03-21,0,2204,🔘 Minimalistic and High-performance goroutine worker pool written in Go,
 249026032,MDEwOlJlcG9zaXRvcnkyNDkwMjYwMzI=,Ne0nd0g/go-shellcode,Go,2020-03-21,0,1198,A repository of Windows Shellcode runners and supporting utilities. The applications load and execute Shellcode using various API calls or techniques.,
 249044831,MDEwOlJlcG9zaXRvcnkyNDkwNDQ4MzE=,adminkit/adminkit,HTML,2020-03-21,0,1663,AdminKit is a free & open-source HTML dashboard & admin template based on Bootstrap 5,https://demo.adminkit.io/
-249049296,MDEwOlJlcG9zaXRvcnkyNDkwNDkyOTY=,Buuntu/fastapi-react,Python,2020-03-21,0,2587,"🚀 Cookiecutter Template for FastAPI + React Projects. Using PostgreSQL, SQLAlchemy, and Docker",
+249049296,MDEwOlJlcG9zaXRvcnkyNDkwNDkyOTY=,Buuntu/fastapi-react,Python,2020-03-21,0,2586,"🚀 Cookiecutter Template for FastAPI + React Projects. Using PostgreSQL, SQLAlchemy, and Docker",
 249055956,MDEwOlJlcG9zaXRvcnkyNDkwNTU5NTY=,caddyserver/xcaddy,Go,2020-03-21,0,1589,Build Caddy with plugins,
 249059219,MDEwOlJlcG9zaXRvcnkyNDkwNTkyMTk=,nonunknown/godot-powerful,,2020-03-21,0,1024,List of plugins to turn godot into a most powerful engine that already is.,
 249063259,MDEwOlJlcG9zaXRvcnkyNDkwNjMyNTk=,ianramzy/decentralized-video-chat,,2020-03-21,0,3308,🚀 Zipcall- Acquired @ 250k users 🚀 Peer to peer browser video calling platform with unmatched video quality and latency.,https://zipcall.io
@@ -42553,7 +42553,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 262700038,MDEwOlJlcG9zaXRvcnkyNjI3MDAwMzg=,ThePrimeagen/vim-be-good,Lua,2020-05-10,0,4590,vim-be-good is a nvim plugin designed to make you better at Vim Movements.,
 262708931,MDEwOlJlcG9zaXRvcnkyNjI3MDg5MzE=,quran/quran.com-frontend-next,TypeScript,2020-05-10,1,1937,"ARCHIVED: Legacy Quran.com Next.js frontend snapshot. For Quran APIs, use Quran Foundation APIs (https://apis.quran.foundation) — docs at https://api-docs.quran.foundation/docs/quickstart/",https://quran.com
 262714686,MDEwOlJlcG9zaXRvcnkyNjI3MTQ2ODY=,ExpertAnonymous/PhoneInfoga,Shell,2020-05-10,0,1649,PhoneInfoga is one of the most advanced tools to scan phone numbers using only free resources.,https://github.com/ExpertAnonymous
-262716319,MDEwOlJlcG9zaXRvcnkyNjI3MTYzMTk=,4ndersonLin/awesome-cloud-security,,2020-05-10,0,2534,🛡️ Awesome Cloud Security Resources ⚔️,
+262716319,MDEwOlJlcG9zaXRvcnkyNjI3MTYzMTk=,4ndersonLin/awesome-cloud-security,,2020-05-10,0,2535,🛡️ Awesome Cloud Security Resources ⚔️,
 262742958,MDEwOlJlcG9zaXRvcnkyNjI3NDI5NTg=,ZJU-FAST-Lab/ego-planner,C++,2020-05-10,0,2781,,
 262751629,MDEwOlJlcG9zaXRvcnkyNjI3NTE2Mjk=,OmGodse/Notally,Kotlin,2020-05-10,0,2228,A beautiful notes app,
 262760847,MDEwOlJlcG9zaXRvcnkyNjI3NjA4NDc=,yolossn/Prometheus-Basics,Go,2020-05-10,1,1557,"Prometheus-Basics is part of Prometheus Docs now, checkout 👇",https://prometheus.io/docs/tutorials/getting_started/
@@ -45421,7 +45421,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 322593860,MDEwOlJlcG9zaXRvcnkzMjI1OTM4NjA=,LedFx/LedFx,Python,2020-12-18,0,2126,LedFx is a network based LED effect engine designed to deliver advanced real-time audio effects to a wide variety of devices.,https://docs.ledfx.app/en/stable
 322608016,MDEwOlJlcG9zaXRvcnkzMjI2MDgwMTY=,tc39/proposal-type-annotations,JavaScript,2020-12-18,0,4381,ECMAScript proposal for type syntax that is erased - Stage 1,https://tc39.es/proposal-type-annotations/
 322654439,MDEwOlJlcG9zaXRvcnkzMjI2NTQ0Mzk=,heysem-useinsider/Stringz,Swift,2020-12-18,0,1018,"A lightweight and powerful editor for localizing iOS, macOS, tvOS, and watchOS applications.",https://github.com/mohakapt/Stringz
-322676219,MDEwOlJlcG9zaXRvcnkzMjI2NzYyMTk=,aditya-shri/VPN,Shell,2020-12-18,0,2530,Personal VPN using Shadowsocks and v2ray,
+322676219,MDEwOlJlcG9zaXRvcnkzMjI2NzYyMTk=,aditya-shri/VPN,Shell,2020-12-18,0,2532,Personal VPN using Shadowsocks and v2ray,
 322753538,MDEwOlJlcG9zaXRvcnkzMjI3NTM1Mzg=,BlueSkyXN/AdGuardHomeRules,Python,2020-12-19,0,2165,高达百万级规则！由我原创&整理的 AdGuardHomeRules ADH广告拦截过滤规则！打造全网最强最全规则集,https://www.blueskyxn.com/202012/2940.html
 322759957,MDEwOlJlcG9zaXRvcnkzMjI3NTk5NTc=,superedge/superedge,Go,2020-12-19,0,1069,An edge-native container management system for edge computing,https://superedge.io
 322792988,MDEwOlJlcG9zaXRvcnkzMjI3OTI5ODg=,graspnet/graspnet-baseline,Python,2020-12-19,0,1056,"Baseline model for ""GraspNet-1Billion: A Large-Scale Benchmark for General Object Grasping"" (CVPR 2020)",https://graspnet.net/
@@ -46241,7 +46241,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 343221881,MDEwOlJlcG9zaXRvcnkzNDMyMjE4ODE=,reconmap/reconmap,TypeScript,2021-02-28,0,1010,"Reconmap is a collaboration-first security operations platform for infosec teams and MSSPs, enabling end‑to‑end engagement management, from reconnaissance through execution and reporting. With built-…",http://reconmap.com/
 343261217,MDEwOlJlcG9zaXRvcnkzNDMyNjEyMTc=,tone-row/flowchart-fun,TypeScript,2021-03-01,0,3410,Easily generate flowcharts and diagrams from text ⿻,https://flowchart.fun/
 343268021,MDEwOlJlcG9zaXRvcnkzNDMyNjgwMjE=,abuanwar072/Chat-Messaging-App-Light-and-Dark-Theme,Objective-C,2021-03-01,0,1529,,https://youtu.be/uiJF-ShOLyo
-343316910,MDEwOlJlcG9zaXRvcnkzNDMzMTY5MTA=,natesales/q,Go,2021-03-01,0,2568,"A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH.",
+343316910,MDEwOlJlcG9zaXRvcnkzNDMzMTY5MTA=,natesales/q,Go,2021-03-01,0,2570,"A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH.",
 343429224,MDEwOlJlcG9zaXRvcnkzNDM0MjkyMjQ=,dorarad/gansformer,Python,2021-03-01,0,1345,Generative Adversarial Transformers,
 343443888,MDEwOlJlcG9zaXRvcnkzNDM0NDM4ODg=,ga642381/ML2021-Spring,Jupyter Notebook,2021-03-01,0,1049,**Official** 李宏毅 (Hung-yi Lee) 機器學習 Machine Learning 2021 Spring,https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html
 343503556,MDEwOlJlcG9zaXRvcnkzNDM1MDM1NTY=,elixir-desktop/desktop,Elixir,2021-03-01,0,1815,"Building Local-First apps for Windows, MacOS, Linux, iOS and Android using Phoenix LiveView & Elixir!",https://hexdocs.pm/desktop/
@@ -46714,7 +46714,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 356881804,MDEwOlJlcG9zaXRvcnkzNTY4ODE4MDQ=,boost-devs/ai-tech-interview,,2021-04-11,0,2397,👩‍💻👨‍💻 AI 엔지니어 기술 면접 스터디 (⭐️ 2k+),https://boostdevs.gitbook.io/ai-tech-interview/
 356890543,MDEwOlJlcG9zaXRvcnkzNTY4OTA1NDM=,datawhalechina/learn-nlp-with-transformers,Shell,2021-04-11,0,3439,we want to create a repo to illustrate usage of transformers in chinese,https://datawhalechina.github.io/learn-nlp-with-transformers
 356906833,MDEwOlJlcG9zaXRvcnkzNTY5MDY4MzM=,ServenScorpion/VirtualApp,Java,2021-04-11,0,1587,support android 12 应用分身、模拟设备、模拟wifi、虚拟多开、钉钉打卡、企微打卡、插件开发、XP插件、模拟用户操作、java hook、c++ hook,
-356924430,MDEwOlJlcG9zaXRvcnkzNTY5MjQ0MzA=,KieronQuinn/AmbientMusicMod,Kotlin,2021-04-11,0,2553,Port of Now Playing from Pixels to other Android devices,
+356924430,MDEwOlJlcG9zaXRvcnkzNTY5MjQ0MzA=,KieronQuinn/AmbientMusicMod,Kotlin,2021-04-11,0,2554,Port of Now Playing from Pixels to other Android devices,
 356934001,MDEwOlJlcG9zaXRvcnkzNTY5MzQwMDE=,friendlyanon/cmake-init,CMake,2021-04-11,0,2564,The missing CMake project initializer,
 356935454,MDEwOlJlcG9zaXRvcnkzNTY5MzU0NTQ=,nvim-neorg/neorg,Lua,2021-04-11,0,7521,Modernity meets insane extensibility. The future of organizing your life in Neovim.,
 357011329,MDEwOlJlcG9zaXRvcnkzNTcwMTEzMjk=,WongKinYiu/yolor,Python,2021-04-12,0,2008,implementation of paper - You Only Learn One Representation: Unified Network for Multiple Tasks (https://arxiv.org/abs/2105.04206),
@@ -47492,7 +47492,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 381741497,MDEwOlJlcG9zaXRvcnkzODE3NDE0OTc=,Zeal-Operating-System/ZealOS,HolyC,2021-06-30,0,2459,"The Zeal Operating System is a modernized fork of the 64-bit Temple Operating System, TempleOS.",https://zealos.net
 381843949,MDEwOlJlcG9zaXRvcnkzODE4NDM5NDk=,nickboucher/trojan-source,SCSS,2021-06-30,0,1289,Trojan Source: Invisible Vulnerabilities,https://trojansource.codes
 381857226,MDEwOlJlcG9zaXRvcnkzODE4NTcyMjY=,microsoft/typespec,Java,2021-06-30,0,5978,,https://typespec.io/
-381874135,MDEwOlJlcG9zaXRvcnkzODE4NzQxMzU=,91270/MeiamSubtitles,C#,2021-07-01,0,2580,Emby Server / Jellyfin Server 端字幕插件 ，使用 迅雷影音、 射手网 接口精准匹配视频字幕,
+381874135,MDEwOlJlcG9zaXRvcnkzODE4NzQxMzU=,91270/MeiamSubtitles,C#,2021-07-01,0,2579,Emby Server / Jellyfin Server 端字幕插件 ，使用 迅雷影音、 射手网 接口精准匹配视频字幕,
 381907715,MDEwOlJlcG9zaXRvcnkzODE5MDc3MTU=,vuejs/petite-vue,TypeScript,2021-07-01,0,9674,6kb subset of Vue optimized for progressive enhancement,
 381930507,MDEwOlJlcG9zaXRvcnkzODE5MzA1MDc=,superpung/TJU-CourseSharing,Tcl,2021-07-01,0,1080,天津大学课程共享计划,https://cs.tjuse.com
 381952060,MDEwOlJlcG9zaXRvcnkzODE5NTIwNjA=,kubeshop/testkube,Go,2021-07-01,0,1692,☸️ The Testing Platform for the agentic SDLC,https://testkube.io
@@ -48738,7 +48738,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 424562309,R_kgDOGU5OhQ,arco-design/arco-design-pro-vue,Vue,2021-11-04,0,1822,An out-of-the-box solution to quickly build enterprise-level applications based on Arco Design.,https://pro.arco.design
 424565409,R_kgDOGU5aoQ,anaer/Sub,,2021-11-04,0,3705,自用clash订阅链接,https://anaer.github.io/Sub/
 424577444,R_kgDOGU6JpA,solo-io/bumblebee,C,2021-11-04,0,1304,Get eBPF programs running from the cloud to the kernel in 1 line of bash,
-424697566,R_kgDOGVBe3g,Uniswap/v4-core,Solidity,2021-11-04,0,2561,🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4,https://blog.uniswap.org/uniswap-v4
+424697566,R_kgDOGVBe3g,Uniswap/v4-core,Solidity,2021-11-04,0,2562,🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4,https://blog.uniswap.org/uniswap-v4
 424726746,R_kgDOGVDQ2g,isanchop/stuhack,JavaScript,2021-11-04,1,1499,Chrome extension for studocu premium free,
 424736444,R_kgDOGVD2vA,Shopify/hydrogen-v1,TypeScript,2021-11-04,1,3714,"React-based framework for building dynamic, Shopify-powered custom storefronts.",https://shopify.github.io/hydrogen-v1/
 424947551,R_kgDOGVQvXw,alibaba/xquic,C,2021-11-05,0,1940,XQUIC Library released by Alibaba is a cross-platform implementation of QUIC and HTTP/3 protocol.,https://doc.xquic.org.cn/
@@ -48805,7 +48805,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 427439360,R_kgDOGXo1AA,markmead/hyperui,TypeScript,2021-11-12,0,12292,"Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",https://hyperui.dev
 427465920,R_kgDOGXqcwA,krzysztofzablocki/Inject,Swift,2021-11-12,0,3501,Hot Reloading for Swift applications!,
 427490867,R_kgDOGXr-Mw,cloudflare/production-saas,TypeScript,2021-11-12,1,1143,(WIP) Example SaaS application built in public on the Cloudflare stack!,https://blog.cloudflare.com/production-saas-intro
-427532379,R_kgDOGXugWw,ming1016/SwiftPamphletApp,Swift,2021-11-13,0,2554,戴铭的小册子，一本活的知识手册。使用 SwiftUI + SwiftData + Swift Concurrency Aysnc/Await Actor + GitHub API 开发的 macOS 应用,
+427532379,R_kgDOGXugWw,ming1016/SwiftPamphletApp,Swift,2021-11-13,0,2553,戴铭的小册子，一本活的知识手册。使用 SwiftUI + SwiftData + Swift Concurrency Aysnc/Await Actor + GitHub API 开发的 macOS 应用,
 427532950,R_kgDOGXuilg,zoontek/react-native-edge-to-edge,TypeScript,2021-11-13,0,1032,Effortlessly enable edge-to-edge display in React Native (formerly known as react-native-bars).,
 427550114,R_kgDOGXvlog,MikeCreken/lanlanInterview,HTML,2021-11-13,0,1240,此仓库将包含各大银行的基本介绍，笔试面试特点，发现这个宝库就离上岸不远了，哼,
 427569036,R_kgDOGXwvjA,karpathy/arxiv-sanity-lite,Python,2021-11-13,0,1734,arxiv-sanity lite: tag arxiv papers of interest get recommendations of similar papers in a nice UI using SVMs over tfidf feature vectors based on paper abstracts.,https://arxiv-sanity-lite.com
@@ -49690,7 +49690,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 456857425,R_kgDOGzsXUQ,open-mmlab/mmengine,Python,2022-02-08,0,1504,OpenMMLab Foundational Library for Training Deep Learning Models,https://mmengine.readthedocs.io/
 456878057,R_kgDOGztn6Q,wjakob/nanobind,C++,2022-02-08,0,3824,nanobind: tiny and efficient C++/Python bindings,
 456895013,R_kgDOGzuqJQ,vinceliuice/Colloid-icon-theme,Shell,2022-02-08,0,1235,Colloid icon theme for linux desktops,
-456918602,R_kgDOGzwGSg,schultek/jaspr,Dart,2022-02-08,0,2535,"Modern web framework for building websites in Dart. Supports SPAs, SSR and SSG.",https://jaspr.site
+456918602,R_kgDOGzwGSg,schultek/jaspr,Dart,2022-02-08,0,2536,"Modern web framework for building websites in Dart. Supports SPAs, SSR and SSG.",https://jaspr.site
 456956890,R_kgDOGzyb2g,reactwg/react-native-new-architecture,,2022-02-08,0,1589,Workgroup for the New React Native Architecture,
 456963513,R_kgDOGzy1uQ,codewithsadee/anon-ecommerce-website,HTML,2022-02-08,0,1638,"Fully responsive ecommerce website, built using HTML CSS and JavaScript.",https://codewithsadee.github.io/anon-ecommerce-website/
 456976524,R_kgDOGzzojA,forthespada/Awsome-Courses,,2022-02-08,0,1934,😏国内外计算机的优秀课程，包含MIT、CMU等世界CS名校，🔥🔥其中包含计算机基础学科（操作系统、计算机网络、编译器、数据库、数据结构与算法等）以及人工智能&AI等高级科目，欢迎通过PR形式贡献！,
@@ -50615,7 +50615,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 490816086,R_kgDOHUFCVg,danielsaidi/RichTextKit,Swift,2022-05-10,0,1279,View and edit rich text in SwiftUI.,https://danielsaidi.com
 490836894,R_kgDOHUGTng,wooorm/starry-night,JavaScript,2022-05-10,0,1819,"Syntax highlighting, like GitHub",
 490848684,R_kgDOHUHBrA,brickbots/framedeck,,2022-05-10,0,1108,A Framework mainboard based Cyberdeck,
-490861517,R_kgDOHUHzzQ,learnhouse/learnhouse,Python,2022-05-10,0,2543,The Next-gen Open Source learning platform for everyone ✨,https://learnhouse.app
+490861517,R_kgDOHUHzzQ,learnhouse/learnhouse,Python,2022-05-10,0,2544,The Next-gen Open Source learning platform for everyone ✨,https://learnhouse.app
 490984887,R_kgDOHUPVtw,InfinityLoop1308/PipePipe,Shell,2022-05-11,0,7435,An open-source Android app to let you browse YouTube and other services freely.,https://pipepipe.dev
 490985210,R_kgDOHUPW-g,marcelscruz/public-apis,JavaScript,2022-05-11,0,9833,A collaborative list of public APIs for developers,https://publicapis.dev
 491005227,R_kgDOHUQlKw,Peng-YM/Loon-Gallery,JavaScript,2022-05-11,1,1382,Loon Plugin Gallery / Loon 插件仓库,https://loon-gallery.vercel.app/
@@ -50708,7 +50708,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 493932628,R_kgDOHXDQVA,cseroad/Webshell_Generate,,2022-05-19,0,1325,用于生成各类免杀webshell,
 493934907,R_kgDOHXDZOw,InterviewReady/system-design-resources,,2022-05-19,0,18578,These are the best resources for System Design on the Internet,https://interviewready.io
 493956560,R_kgDOHXEt0A,217heidai/adblockfilters,Python,2022-05-19,0,7950,去广告合并规则，每8个小时更新一次。,
-493957253,R_kgDOHXEwhQ,alexbatalov/fallout2-ce,C++,2022-05-19,0,2545,Fallout 2 for modern operating systems,
+493957253,R_kgDOHXEwhQ,alexbatalov/fallout2-ce,C++,2022-05-19,0,2546,Fallout 2 for modern operating systems,
 493983800,R_kgDOHXGYOA,vmayoral/ros-robotics-companies,Shell,2022-05-19,0,1898,A list of robotics companies using the Robot Operating System (ROS and ROS 2).,
 494005470,R_kgDOHXHs3g,hezarai/hezar,Python,2022-05-19,0,1021,"The all-in-one AI library for Persian, supporting a wide variety of tasks and modalities!",https://hezarai.github.io/hezar/
 494014308,R_kgDOHXIPZA,JHRobotics/patcher9x,C,2022-05-19,0,1254,Patch for Windows 9x to fix CPU issues,
@@ -51851,7 +51851,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 540976791,R_kgDOID6mlw,1Password/typeshare,Rust,2022-09-24,0,3000,Typeshare is the ultimate tool for synchronizing your type definitions between Rust and other languages for seamless FFI.,
 541035865,R_kgDOID-NWQ,YukiCoco/ToMoon,Rust,2022-09-25,0,1387,基于 SteamOS 定制的网络工具，自动配置 TUN 模式加速游戏，网络代理。,
 541135881,R_kgDOIEEUCQ,evoluhq/evolu,TypeScript,2022-09-25,0,1928,Local-first platform and TypeScript library,https://evolu.dev
-541144641,R_kgDOIEE2QQ,strongtz/i915-sriov-dkms,C,2022-09-25,0,2594,dkms module of Linux i915 driver with SR-IOV support,
+541144641,R_kgDOIEE2QQ,strongtz/i915-sriov-dkms,C,2022-09-25,0,2595,dkms module of Linux i915 driver with SR-IOV support,
 541147441,R_kgDOIEFBMQ,lich0821/BotFlow,,2022-09-25,0,1942,机器人框架，可接入Gemini、ChatGPT、ChatGLM、讯飞星火、Tigerbot；成语接龙、天气预报、新闻摘要、定时任务。,
 541188877,R_kgDOIEHjDQ,bin456789/reinstall,Shell,2022-09-25,0,14452,一键DD/重装脚本 (One-click reinstall OS on VPS),
 541269386,R_kgDOIEMdig,ggml-org/whisper.cpp,C++,2022-09-25,0,56097,Port of OpenAI's Whisper model in C/C++,
@@ -51963,7 +51963,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 546421604,R_kgDOIJG7ZA,toss/slash,JavaScript,2022-10-06,1,2952,A collection of TypeScript/JavaScript packages to build high-quality web services.,https://slash.page
 546466467,R_kgDOIJJqow,koishijs/novelai-bot,TypeScript,2022-10-06,0,2553,Generate images by NovelAI | 基于 NovelAI 的画图机器人,https://bot.novelai.dev
 546476703,R_kgDOIJKSnw,ashawkey/stable-dreamfusion,Python,2022-10-06,0,8888,Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion.,
-546522002,R_kgDOIJNDkg,element-hq/element-x-android,Kotlin,2022-10-06,0,2558,Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose,
+546522002,R_kgDOIJNDkg,element-hq/element-x-android,Kotlin,2022-10-06,0,2560,Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose,
 546538918,R_kgDOIJOFpg,iranee/qnap-openlist-webdav,Shell,2022-10-06,0,1257,一款挂载多个云盘的工具,https://cheen.cn/1210
 546661682,R_kgDOIJVlMg,hiddify/awesome-freedom,,2022-10-06,0,1213,In this repository we have collected all awesome tools for iranian people,
 546684767,R_kgDOIJW_Xw,yamada-ui/yamada-ui,TypeScript,2022-10-06,0,1032,"React UI components of the Yamada, by the Yamada, for the Yamada built with React and Emotion.",https://yamada-ui.com
@@ -52024,7 +52024,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 550981146,R_kgDOINdOGg,wfjsw/danbooru-diffusion-prompt-builder,TypeScript,2022-10-13,0,1265,Danbooru / NovelAI 标签超市,https://tags.novelai.dev
 551002687,R_kgDOINeiPw,genaray/Arch,C#,2022-10-13,0,1890,A high-performance C# ECS (Entity Component System) based on Archetypes and Chunks with optional multithreading.,https://arch-ecs.gitbook.io/arch
 551088529,R_kgDOINjxkQ,axodotdev/cargo-dist,Rust,2022-10-13,0,2168,📦 shippable application packaging,https://axodotdev.github.io/cargo-dist/
-551216500,R_kgDOINrldA,Akifyss/obsidian-border,CSS,2022-10-14,0,2537,A theme for obsidian.md,
+551216500,R_kgDOINrldA,Akifyss/obsidian-border,CSS,2022-10-14,0,2538,A theme for obsidian.md,
 551235468,R_kgDOINsvjA,Akegarasu/stable-diffusion-inspector,Vue,2022-10-14,0,1669,read pnginfo in stable diffusion generated images / inspect models,http://spell.novelai.dev
 551312158,R_kgDOINxbHg,hellof2e/quark-design,TypeScript,2022-10-14,0,1917,"Browser-native component library, framework-agnostic, base on web components.(企业级 H5 UI 组件库，无框架，即插即用。)",https://quark-ecosystem.github.io/quarkd-docs
 551348093,R_kgDOINznfQ,VirusTotal/yara-x,Rust,2022-10-14,0,1419,A rewrite of YARA in Rust.,https://virustotal.github.io/yara-x/
@@ -52214,7 +52214,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 561730219,R_kgDOIXtSqw,krahets/hello-algo,Python,2022-11-04,0,133239,"《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",https://www.hello-algo.com
 561788386,R_kgDOIXw14g,irihitech/Semi.Avalonia,C#,2022-11-04,0,1997,Avalonia theme inspired by Semi Design,https://irihitech.github.io/Semi.Avalonia/
 561809378,R_kgDOIXyH4g,bitzhangcy/Neural-PDE-Solver,,2022-11-04,0,1132,,
-561890229,R_kgDOIX3DtQ,taamarin/box_for_magisk,Shell,2022-11-04,0,2545,Transparent Proxy for Android(root),https://t.me/nothing_taamarin
+561890229,R_kgDOIX3DtQ,taamarin/box_for_magisk,Shell,2022-11-04,0,2546,Transparent Proxy for Android(root),https://t.me/nothing_taamarin
 562004417,R_kgDOIX-BwQ,exorde-labs/exorde-client,Python,2022-11-05,0,1074,Exorde participation module (Testnet 2022-2023) - CLI,
 562007145,R_kgDOIX-MaQ,nomi-san/parsec-vdd,C#,2022-11-05,0,5811,✨ Perfect virtual display for game streaming,
 562011743,R_kgDOIX-eXw,trinib/Linux-Bash-Commands,,2022-11-05,0,4193,":godmode: Ultimate list of Linux bash commands, cheatsheets and resources",
@@ -52851,12 +52851,12 @@ id,node_id,name,language,created,archived,stars,description,homepage
 588602746,R_kgDOIxVdeg,steven-tey/precedent,TypeScript,2023-01-13,0,5116,"An opinionated collection of components, hooks, and utilities for your Next.js project.",https://precedent.dev
 588617710,R_kgDOIxWX7g,zserge/fenster,C++,2023-01-13,0,1601,The most minimal cross-platform GUI library,
 588732058,R_kgDOIxdWmg,zurawiki/gptcommit,Rust,2023-01-13,0,2410,A git prepare-commit-msg hook for authoring commit messages with LLMs.,
-588734673,R_kgDOIxdg0Q,greghesp/ha-bambulab,Python,2023-01-13,0,2521,A Home Assistant Integration for Bambu Lab Printers,
+588734673,R_kgDOIxdg0Q,greghesp/ha-bambulab,Python,2023-01-13,0,2522,A Home Assistant Integration for Bambu Lab Printers,
 588898844,R_kgDOIxniHA,danijar/dreamerv3,Python,2023-01-14,0,4064,Mastering Diverse Domains through World Models,https://danijar.com/dreamerv3
 588934663,R_kgDOIxpuBw,Yakitrak/notesmd-cli,Go,2023-01-14,0,1617,Obsidian CLI (Community) - Interact with Obsidian in the terminal!,
 588992876,R_kgDOIxtRbA,griptape-ai/griptape,Python,2023-01-14,0,2596,"Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory.",https://www.griptape.ai
 589013057,R_kgDOIxugQQ,mattnigh/ChatGPT-Free-Prompt-List,TypeScript,2023-01-14,0,2305,A free guide for learning to create ChatGPT3 Prompts,https://www.prompt-bin.com/
-589014131,R_kgDOIxukcw,davidgasquez/awesome-duckdb,,2023-01-14,0,2567,🦆 A curated list of awesome DuckDB resources,https://davidgasquez.github.io/awesome-duckdb/
+589014131,R_kgDOIxukcw,davidgasquez/awesome-duckdb,,2023-01-14,0,2568,🦆 A curated list of awesome DuckDB resources,https://davidgasquez.github.io/awesome-duckdb/
 589074509,R_kgDOIxyQTQ,Zeal-L/BiliBili-Manga-Downloader,Python,2023-01-15,0,1233,一个好用的哔哩哔哩漫画下载器，拥有图形界面，支持关键词搜索漫画和二维码登入，黑科技下载未解锁章节，多线程下载，多种保存格式，本地漫画管理，一键检查更新！,
 589201403,R_kgDOIx5_-w,tgnav/tgnav.github.io,HTML,2023-01-15,0,1125,TGNAV (Telegram Navigation) - Telegram频道群组机器人导航。收录Telegram上的优质公开频道、群组、机器人，打造高质量的Telegram导航平台。,https://www.tgnav.org
 589241682,R_kgDOIx8dUg,darkmoonight/Rain,Dart,2023-01-15,0,1101,🌦️ Weather application,
@@ -52976,7 +52976,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 594679568,R_kgDOI3IXEA,archinetai/audio-ai-timeline,,2023-01-29,0,1898,"A timeline of the latest AI models for audio generation, starting in 2023!",
 594749373,R_kgDOI3MnvQ,XTLS/REALITY,Go,2023-01-29,0,5661,THE NEXT FUTURE,https://opensea.io/collection/xtls
 594756461,R_kgDOI3NDbQ,Renumics/spotlight,TypeScript,2023-01-29,0,1292,Interactively explore unstructured datasets from your dataframe.,https://renumics.com
-594784624,R_kgDOI3OxcA,adileo/squirreldisk,Rust,2023-01-29,0,2566,"Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk,…",https://www.squirreldisk.com
+594784624,R_kgDOI3OxcA,adileo/squirreldisk,Rust,2023-01-29,0,2569,"Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk,…",https://www.squirreldisk.com
 594786963,R_kgDOI3O6kw,hako-mikan/sd-webui-lora-block-weight,Python,2023-01-29,0,1166,,
 594833152,R_kgDOI3RvAA,okibcn/wslcompact,PowerShell,2023-01-29,0,1211,Compacts the size of the ever-growing WSL vhdx images.,https://github.com/okibcn/wslcompact
 594869373,R_kgDOI3T8fQ,omerbt/MultiDiffusion,Jupyter Notebook,2023-01-29,0,1071,"Official Pytorch Implementation for ""MultiDiffusion: Fusing Diffusion Paths for Controlled Image Generation"" presenting ""MultiDiffusion"" (ICML 2023)",https://multidiffusion.github.io/
@@ -53090,7 +53090,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 599338659,R_kgDOI7kuow,cheshire-cat-ai/core,Python,2023-02-08,0,3096,AI agent microservice,https://cheshirecat.ai
 599349061,R_kgDOI7lXRQ,Bambu-Research-Group/RFID-Tag-Guide,Python,2023-02-09,0,1772,Instructions on how to read out the bambulab nfc tags,
 599360014,R_kgDOI7mCDg,TNTwise/REAL-Video-Enhancer,Python,2023-02-09,0,2495,"Interpolate, Upscale, Decompress, and Denoise videos easily on Linux/Windows/MacOS.",https://discord.gg/mRReVBMQtN
-599387518,R_kgDOI7ntfg,Thinkmill/keystatic,TypeScript,2023-02-09,0,2560,"First class CMS experience, TypeScript API, Markdown & YAML/JSON based, no DB",https://keystatic.com
+599387518,R_kgDOI7ntfg,Thinkmill/keystatic,TypeScript,2023-02-09,0,2561,"First class CMS experience, TypeScript API, Markdown & YAML/JSON based, no DB",https://keystatic.com
 599394820,R_kgDOI7oKBA,Chanzhaoyu/chatgpt-web,Vue,2023-02-09,1,31267,用 Express 和 Vue3 搭建的 ChatGPT 演示网页,
 599400711,R_kgDOI7ohBw,guaguaguaxia/weekly_report,TypeScript,2023-02-09,0,3226,简单描述工作内容，帮你生成完整周报,https://weeklyreport.avemaria.fun
 599414918,R_kgDOI7pYhg,rocicorp/mono,TypeScript,2023-02-09,0,3463,99% of Queries in Zero Milliseconds,https://zero.rocicorp.dev/
@@ -53426,7 +53426,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 610065886,R_kgDOJFzd3g,XTLS/RealiTLScanner,Go,2023-03-06,0,4763,A TLS server scanner for Reality,
 610083236,R_kgDOJF0hpA,jocmp/capyreader,Kotlin,2023-03-06,0,1509,A smallish Android RSS reader,http://capyreader.com/
 610089108,R_kgDOJF04lA,modelscope/3D-Speaker,Python,2023-03-06,0,3242,"A Repository for Single- and Multi-modal Speaker Verification, Speaker Recognition and Speaker Diarization",
-610110374,R_kgDOJF2Lpg,Ice-Hazymoon/openai-scf-proxy,JavaScript,2023-03-06,0,2535,使用腾讯云函数一分钟搭建 OpenAI 免翻墙代理,
+610110374,R_kgDOJF2Lpg,Ice-Hazymoon/openai-scf-proxy,JavaScript,2023-03-06,0,2534,使用腾讯云函数一分钟搭建 OpenAI 免翻墙代理,
 610197072,R_kgDOJF7eUA,thinkingjimmy/Learning-Prompt,CSS,2023-03-06,0,5300,Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!,
 610217037,R_kgDOJF8sTQ,di-sukharev/opencommit,JavaScript,2023-03-06,0,7557,"top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too",https://www.npmjs.com/package/opencommit
 610260322,R_kgDOJF_VYg,chatboxai/chatbox,TypeScript,2023-03-06,0,42720,Powerful AI Client,https://chatboxai.app?utm_medium=github
@@ -53809,7 +53809,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 621570166,R_kgDOJQxodg,yuhonas/free-exercise-db,Vue,2023-03-30,0,2242,"Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend",https://yuhonas.github.io/free-exercise-db/
 621575252,R_kgDOJQx8VA,logancyang/obsidian-copilot,TypeScript,2023-03-31,0,8112,"Run agents in Obsidian - OpenCode, Codex, Claude Code etc.",https://www.obsidiancopilot.com
 621582039,R_kgDOJQyW1w,LC1332/Chinese-alpaca-lora,Jupyter Notebook,2023-03-31,0,712,骆驼:A Chinese finetuned instruction LLaMA. Developed by 陈启源 @ 华中师范大学 & 李鲁鲁 @ 商汤科技 & 冷子昂 @ 商汤科技,
-621593095,R_kgDOJQzCBw,anzhiyu-c/hexo-theme-anzhiyu,Stylus,2023-03-31,0,2558,安知鱼主题，这是一个简洁美丽的hexo主题。,
+621593095,R_kgDOJQzCBw,anzhiyu-c/hexo-theme-anzhiyu,Stylus,2023-03-31,0,2559,安知鱼主题，这是一个简洁美丽的hexo主题。,
 621614524,R_kgDOJQ0VvA,paralleldrive/sudolang,TypeScript,2023-03-31,0,1364,SudoLang LLM Support for VSCode,
 621621548,R_kgDOJQ0xLA,mckaywrigley/ai-code-translator,TypeScript,2023-03-31,0,4158,Use AI to translate code from one language to another.,https://JoinTakeoff.com
 621623041,R_kgDOJQ03AQ,freedmand/semantra-python,Python,2023-03-31,0,2710,Multi-tool for semantic search,
@@ -55745,7 +55745,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 694510132,R_kgDOKWViNA,jackaduma/awesome_LLMs_interview_notes,,2023-09-21,0,1318,LLMs interview notes and answers:该仓库主要记录大模型（LLMs）算法工程师相关的面试题和参考答案,
 694517360,R_kgDOKWV-cA,codefuse-ai/Awesome-Code-LLM,,2023-09-21,0,3458,"[TMLR] A curated list of language modeling researches for code (and other software engineering activities), plus related datasets.",https://arxiv.org/abs/2311.07989
 694565231,R_kgDOKWY5bw,fcakyon/autollm,Python,2023-09-21,1,1001,Ship RAG based LLM web apps in seconds.,
-694624830,R_kgDOKWciPg,Satty-org/Satty,Rust,2023-09-21,0,2546,Satty - Modern Screenshot Annotation.,https://satty-org.github.io/Satty/
+694624830,R_kgDOKWciPg,Satty-org/Satty,Rust,2023-09-21,0,2547,Satty - Modern Screenshot Annotation.,https://satty-org.github.io/Satty/
 694647206,R_kgDOKWd5pg,noamgat/lm-format-enforcer,Python,2023-09-21,0,2045,"Enforce the output format (JSON Schema, Regex etc) of a language model",
 694651719,R_kgDOKWeLRw,unixzii/ibackupextractor,Rust,2023-09-21,0,1328,A simple tool for extracting files from iOS backup archive.,
 694670164,R_kgDOKWfTVA,JIA-Lab-research/LongLoRA,Python,2023-09-21,0,2684,Code and documents of LongLoRA and LongAlpaca (ICLR 2024 Oral),http://arxiv.org/abs/2309.12307
@@ -55758,7 +55758,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 694939378,R_kgDOKWvu8g,QwenLM/Qwen-Agent,Python,2023-09-22,0,17330,"Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.",https://pypi.org/project/qwen-agent/
 694958306,R_kgDOKWw44g,WisdomShell/codeshell,Python,2023-09-22,0,1617,A series of code large language models developed by PKU-KCL,http://se.pku.edu.cn/kcl
 695166275,R_kgDOKW9lQw,unitreerobotics/unitree_sdk2,C++,2023-09-22,0,1486,Unitree robot sdk version 2. https://support.unitree.com/home/zh/developer,
-695183233,R_kgDOKW-ngQ,JaKooLit/Fedora-Hyprland,Shell,2023-09-22,0,2568,For automated installation of Hyprland on Fedora (latest release) or any Fedora based distros,
+695183233,R_kgDOKW-ngQ,JaKooLit/Fedora-Hyprland,Shell,2023-09-22,0,2569,For automated installation of Hyprland on Fedora (latest release) or any Fedora based distros,
 695183449,R_kgDOKW-oWQ,datalens-tech/datalens,PLpgSQL,2023-09-22,0,1716,"A modern, scalable analytics system",https://datalens.tech/docs
 695191696,R_kgDOKW_IkA,penxio/penx,TypeScript,2023-09-22,0,1168,AI Powered Personal Data Hub,https://penx.io
 695203140,R_kgDOKW_1RA,FoxIO-LLC/ja4,C,2023-09-22,0,2201,JA4+ is a suite of network fingerprinting standards,https://foxio.io
@@ -55867,7 +55867,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 700106457,R_kgDOKbrG2Q,GFW4Fun/x-ui-pro,Shell,2023-10-04,0,1334,"XUI-PRO nginx reverse proxy with ws/grpc/httpupgrade/splithttp,xray protocol support: vless,vmess,trojan,shadowsocks panel cloudflare ssl,xtls,ssr,v2fly,v2ray installer bypass restrictions sing-box,s…",
 700109739,R_kgDOKbrTqw,s2underground/GhostNet,,2023-10-04,0,1481,GhostNet,
 700117650,R_kgDOKbrykg,SWE-bench/SWE-bench,Python,2023-10-04,0,6326,SWE-bench: Can Language Models Resolve Real-world Github Issues?,https://www.swebench.com
-700183290,R_kgDOKbvy-g,synctv-org/synctv,Rust,2023-10-04,0,2546,"Synchronized viewing, theater, live streaming, video",https://docs.syncs.tv
+700183290,R_kgDOKbvy-g,synctv-org/synctv,Rust,2023-10-04,0,2547,"Synchronized viewing, theater, live streaming, video",https://docs.syncs.tv
 700333533,R_kgDOKb493Q,janreges/siteone-crawler,Rust,2023-10-04,0,1047,"SiteOne Crawler is a cross-platform website crawler and analyzer for SEO, security, accessibility, and performance optimization—ideal for developers, DevOps, QA engineers, and consultants. Supports W…",https://crawler.siteone.io/
 700378752,R_kgDOKb7ugA,THU-LYJ-Lab/T3Bench,Python,2023-10-04,0,1100,T3Bench: Benchmarking Current Progress in Text-to-3D Generation,https://t3bench.com/
 700471558,R_kgDOKcBZBg,google/dawn,C++,2023-10-04,0,1238,Native WebGPU implementation. Mirror of https://dawn.googlesource.com/dawn. File bugs here: https://crbug.com/dawn/new,
@@ -56002,7 +56002,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 706838836,R_kgDOKiGBNA,flutter/games,Dart,2023-10-18,0,1056,Home of the Flutter Casual Games Toolkit and other Flutter gaming templates,
 706842035,R_kgDOKiGNsw,THUDM/AgentTuning,Python,2023-10-18,0,1508,AgentTuning: Enabling Generalized Agent Abilities for LLMs,https://thudm.github.io/AgentTuning/
 706876279,R_kgDOKiITdw,Dominux/Pentaract,Rust,2023-10-18,0,1873,Unlimited file cloud storage based on using Telegram API,
-706895820,R_kgDOKiJfzA,meizhong986/WhisperJAV,Python,2023-10-18,0,2557,"ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV",https://github.com/meizhong986/WhisperJAV/releases/latest
+706895820,R_kgDOKiJfzA,meizhong986/WhisperJAV,Python,2023-10-18,0,2561,"ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV",https://github.com/meizhong986/WhisperJAV/releases/latest
 706944893,R_kgDOKiMffQ,dotnet/eShop,C#,2023-10-18,0,11068,A reference .NET application implementing an eCommerce site,
 707007021,R_kgDOKiQSLQ,Tencent/tgfx,C++,2023-10-19,0,1627,"A lightweight 2D graphics library for modern GPUs, delivering high-performance text, image, and vector rendering across major platforms.",https://tgfx.org
 707007525,R_kgDOKiQUJQ,thuml/iTransformer,Python,2023-10-19,0,2257,"Official implementation for ""iTransformer: Inverted Transformers Are Effective for Time Series Forecasting"" (ICLR 2024 Spotlight)",https://arxiv.org/abs/2310.06625
@@ -56020,7 +56020,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 707547956,R_kgDOKixTNA,google-deepmind/open_x_embodiment,Jupyter Notebook,2023-10-20,0,2120,,
 707551301,R_kgDOKixgRQ,deepseek-ai/DeepSeek-Coder,Python,2023-10-20,0,24425,DeepSeek Coder: Let the Code Write Itself,https://chat.deepseek.com/
 707667804,R_kgDOKi4nXA,simondankelmann/Bluetooth-LE-Spam,Kotlin,2023-10-20,0,5031,,
-707764474,R_kgDOKi-g-g,tphakala/birdnet-go,Go,2023-10-20,0,2527,"Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi.",
+707764474,R_kgDOKi-g-g,tphakala/birdnet-go,Go,2023-10-20,0,2528,"Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi.",
 707771473,R_kgDOKi-8UQ,ndif-team/nnsight,Python,2023-10-20,0,1180,The nnsight package enables interpreting and manipulating the internals of deep learned models.,https://nnsight.net/
 707818217,R_kgDOKjBy6Q,predibase/lorax,Python,2023-10-20,1,3829,Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs,
 707869465,R_kgDOKjE7GQ,meta-pytorch/torchtune,Python,2023-10-20,0,5832,PyTorch native post-training library,https://pytorch.org/torchtune/main/
@@ -57255,7 +57255,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 763058873,R_kgDOLXtauQ,Ocyss/boss-helper,TypeScript,2024-02-25,0,2724,"Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理...",
 763068884,R_kgDOLXuB1A,mikavilpas/yazi.nvim,Lua,2024-02-25,0,1910,A Neovim Plugin for the yazi terminal file manager,
 763157777,R_kgDOLXzdEQ,typicode/mistcss,JavaScript,2024-02-25,0,1649,Create visual components for React without JavaScript or TypeScript. Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules.,
-763201818,R_kgDOLX2JGg,neurocyte/flow,Zig,2024-02-25,0,2580,Flow Control: a programmer's text editor,https://flow-control.dev
+763201818,R_kgDOLX2JGg,neurocyte/flow,Zig,2024-02-25,0,2582,Flow Control: a programmer's text editor,https://flow-control.dev
 763325829,R_kgDOLX9thQ,konsheng/Sensitive-lexicon,,2024-02-26,0,4455,一个持续更新的中文敏感词库，帮助开发者和内容审核者快速识别并过滤不当文本，即将迎来重大更新,https://github.com/konsheng/Sensitive-lexicon
 763348154,R_kgDOLX_Eug,kevinzakka/mink,Python,2024-02-26,0,1640,Python inverse kinematics based on MuJoCo.,https://kevinzakka.github.io/mink/
 763428598,R_kgDOLYD-9g,zuoyebang/bitalostored,Go,2024-02-26,0,2169,"Bitalostored is a high-performance distributed storage system, core engine based on bitalosdb(self-developed), compatible with Redis protocol.",https://bitalos.zuoyebang.com
@@ -58043,7 +58043,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 805332779,R_kgDOMABnKw,0xMarcio/pocindex,Python,2024-05-24,0,1614,"Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context.",https://pocindex.io/
 805456379,R_kgDOMAJJ-w,playwora/wora,TypeScript,2024-05-24,0,1155,🎧 A beautiful player for audiophiles.,https://wora.app
 805468990,R_kgDOMAJ7Pg,yeates/PromptFix,Python,2024-05-24,0,1068,[NeurIPS 24] PromptFix: You Prompt and We Fix the Photo,
-805480923,R_kgDOMAKp2w,natolambert/rlhf-book,Python,2024-05-24,0,2595,Textbook on reinforcement learning from human feedback,https://rlhfbook.com/
+805480923,R_kgDOMAKp2w,natolambert/rlhf-book,Python,2024-05-24,0,2596,Textbook on reinforcement learning from human feedback,https://rlhfbook.com/
 805507107,R_kgDOMAMQIw,mistralai/mistral-finetune,Python,2024-05-24,1,3088,,
 805634264,R_kgDOMAUA2A,Olshansk/postgres_for_everything,,2024-05-25,0,2325,How to reduce complexity and move faster? Just Postgres for everything.,
 805652419,R_kgDOMAVHww,bluzky/salad_ui,Elixir,2024-05-25,0,1057,Phoenix Liveview component library inspired by shadcn UI,https://salad-storybook.fly.dev/welcome
@@ -58300,7 +58300,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 819733173,R_kgDOMNwitQ,kvcache-ai/Mooncake,C++,2024-06-25,0,7262,"Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",https://kvcache-ai.github.io/Mooncake/
 819744154,R_kgDOMNxNmg,hinthornw/trustcall,Python,2024-06-25,0,1095,Tenacious tool calling built on LangGraph,
 819771555,R_kgDOMNy4ow,Biohub/esm,Jupyter Notebook,2024-06-25,0,3051,,
-819808844,R_kgDOMN1KTA,oneclickvirt/ecs,Go,2024-06-25,0,2575,"VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies. VPS 融合怪服务器测评项目 · Go 版本 致力于成为…",https://t.me/+UHVoo2U4VyA5NTQ1
+819808844,R_kgDOMN1KTA,oneclickvirt/ecs,Go,2024-06-25,0,2577,"VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies. VPS 融合怪服务器测评项目 · Go 版本 致力于成为…",https://t.me/+UHVoo2U4VyA5NTQ1
 819864674,R_kgDOMN4kYg,suitenumerique/meet,Python,2024-06-25,0,2537,Open source video conferencing app powered by LiveKit. Built with Django and React.,https://visio.numerique.gouv.fr
 819961167,R_kgDOMN-dTw,OXY2DEV/markview.nvim,Lua,2024-06-25,0,3722,"A hackable markdown, Typst, latex, html(inline) & Asciidoc previewer for Neovim",
 820087727,R_kgDOMOGLrw,onlook-dev/onlook,TypeScript,2024-06-25,0,28279,"The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers a…",https://onlook.com
@@ -58955,7 +58955,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 862090368,R_kgDOM2J0gA,huggingface/chat-macOS,Swift,2024-09-24,1,1951,Making the community's best AI chat models available to everyone.,
 862104721,R_kgDOM2KskQ,LOWERTOP/Shadowrocket-First,,2024-09-24,0,5883,小火箭配色与配置,https://LOWERTOP.dpdns.org
 862132238,R_kgDOM2MYDg,LOWERTOP/Shadowrocket,HTML,2024-09-24,0,5679,Shadowrocket 使用手册 补完计划,https://Shadowrocket.dpdns.org
-862223185,R_kgDOM2R7UQ,NVlabs/ProtoMotions,Python,2024-09-24,0,2527,ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots.,https://nvlabs.github.io/ProtoMotions/
+862223185,R_kgDOM2R7UQ,NVlabs/ProtoMotions,Python,2024-09-24,0,2528,ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots.,https://nvlabs.github.io/ProtoMotions/
 862289957,R_kgDOM2WAJQ,shadcn-labs/form-builder,TypeScript,2024-09-24,0,2704,"A dynamic form-building tool that allows users to create, customize, and validate forms seamlessly within web applications.",https://www.shadcn-form.com/
 862412685,R_kgDOM2dfjQ,GhostenEditor/Ghosten-Player,Dart,2024-09-24,0,3516,"一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 / A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc.",https://ghosteneditor.github.io/Ghosten-Player
 862421352,R_kgDOM2eBaA,menyifang/MIMO,Python,2024-09-24,0,1584,"Official implementation of ""MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling""",
@@ -59933,7 +59933,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 920401696,R_kgDONtw3IA,krishnaik06/Roadmap-To-Learn-Agentic-AI,,2025-01-22,0,1038,,
 920477562,R_kgDONt1feg,7ritn/VaulTLS,Rust,2025-01-22,0,1212,Selfhostable web app to make managing mTLS certificates a breeze,
 920576726,R_kgDONt7i1g,metatool-ai/metamcp,TypeScript,2025-01-22,1,2760,"MCP Aggregator, Orchestrator, Middleware, Gateway in one docker",https://docs.metamcp.com
-920598633,R_kgDONt84aQ,rclone/rclone-ui,Go,2025-01-22,0,2545,The cross-platform GUI for rclone & S3.,https://rcloneui.com
+920598633,R_kgDONt84aQ,rclone/rclone-ui,Go,2025-01-22,0,2547,The cross-platform GUI for rclone & S3.,https://rcloneui.com
 920603619,R_kgDONt9L4w,PrimeIntellect-ai/verifiers,Python,2025-01-22,0,4858,Our library for RL environments + evals,
 920651311,R_kgDONuAGLw,ekmas/cs16.css,CSS,2025-01-22,0,2033,CSS library based on Counter Strike 1.6 UI.,https://cs16.samke.me/
 920759233,R_kgDONuGrwQ,TengerTechnologies/Bricklayers,Python,2025-01-22,0,2209,A processing script for Bricklayers in Prusaslicer and Orcaslicer,
@@ -60015,7 +60015,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 925273833,R_kgDONyaO6Q,flowsint/flowsint,TypeScript,2025-01-31,0,10339,"A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",https://flowsint.io
 925298844,R_kgDONybwnA,GoogleCloudPlatform/agent-starter-pack,,2025-01-31,1,6598,"Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",http://goo.gle/agents-cli
 925434317,R_kgDONykBzQ,xberg-io/xberg,Rust,2025-01-31,0,9693,"The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.",https://docs.xberg.io
-925448611,R_kgDONyk5ow,GBALATRO/balatro-gba,C,2025-01-31,0,2537,A demake of Balatro for the GBA,
+925448611,R_kgDONyk5ow,GBALATRO/balatro-gba,C,2025-01-31,0,2538,A demake of Balatro for the GBA,
 925457982,R_kgDONylePg,cognizant-ai-lab/neuro-san-studio,Python,2025-01-31,0,1219,A playground for neuro-san,https://decisionai.ml/neuro-san
 925501141,R_kgDONyoG1Q,simplescaling/s1,Python,2025-02-01,0,6671,s1: Simple test-time scaling,https://arxiv.org/abs/2501.19393
 925501678,R_kgDONyoI7g,supreme-gg-gg/instagram-cli,TypeScript,2025-02-01,0,2228,Instagram's CLI and TUI client -- The ultimate weapon against brainrot,https://www.npmjs.com/package/@i7m/instagram-cli
@@ -60193,7 +60193,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 934753959,R_kgDON7c2pw,modelcontextprotocol/rust-sdk,Rust,2025-02-18,0,4219,The official Rust SDK for the Model Context Protocol,https://docs.rs/rmcp
 934764351,R_kgDON7dfPw,garvk/mcp-postgresql-agent-hack,Python,2025-02-18,0,1,,
 934882800,R_kgDON7kt8A,LTH14/fractalgen,Python,2025-02-18,0,1248,PyTorch implementation of FractalGen https://arxiv.org/abs/2502.17437,
-934926726,R_kgDON7nZhg,ArgeliusLabs/Chasing-Your-Tail-NG,Python,2025-02-18,0,2554,MUCH Improved version of the Python Chasing Your Tail Tool to help you determine if you're being followed,
+934926726,R_kgDON7nZhg,ArgeliusLabs/Chasing-Your-Tail-NG,Python,2025-02-18,0,2555,MUCH Improved version of the Python Chasing Your Tail Tool to help you determine if you're being followed,
 934959044,R_kgDON7pXxA,Dispatcharr/Dispatcharr,Python,2025-02-18,0,4636,Your Ultimate IPTV & Stream Management Companion,https://dispatcharr.tv/
 934963130,R_kgDON7pnug,openai/SWELancer-Benchmark,,2025-02-18,1,1429,"This repo contains the dataset and code for the paper ""SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?""",
 934997412,R_kgDON7rtpA,facebookresearch/vggt,Python,2025-02-18,0,14758,[CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer,
@@ -60847,7 +60847,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 962187016,R_kgDOOVnPCA,sokart/adk-walkthrough,Python,2025-04-07,0,88,Learn to build multi-agent systems with Google's Agent Development Kit (ADK). This repository offers step-by-step guides and examples using the open-source Python ADK framework,
 962368474,R_kgDOOVyT2g,policy-gradient/GRPO-Zero,Python,2025-04-08,0,1927,Implementing DeepSeek R1's GRPO algorithm from scratch,
 962431643,R_kgDOOV2Kmw,SakanaAI/AI-Scientist-v2,Python,2025-04-08,0,7619,The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,
-962634954,R_kgDOOWCkyg,VAST-AI-Research/UniRig,Python,2025-04-08,0,2555,[SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig,https://zjp-shadow.github.io/works/UniRig/
+962634954,R_kgDOOWCkyg,VAST-AI-Research/UniRig,Python,2025-04-08,0,2557,[SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig,https://zjp-shadow.github.io/works/UniRig/
 962638655,R_kgDOOWCzPw,akdeb/ElatoAI,TypeScript,2025-04-08,0,2139,"Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets & Edge Functions for AI Toys, Desk Companions and Devices",https://www.elatoai.com
 962685387,R_kgDOOWFpyw,mizakaHK/mcp-gomamayo,Go,2025-04-08,0,3,MCP server for ”ゴママヨ”,
 962685604,R_kgDOOWFqpA,apurvsinghgautam/robin,Python,2025-04-08,0,8327,AI-Powered Dark Web OSINT Tool,
@@ -61171,7 +61171,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 980008138,R_kgDOOmm8yg,gradio-app/trackio,Python,2025-05-08,0,1823,"A lightweight, local-first, and free experiment tracking library from Hugging Face 🤗",
 980033758,R_kgDOOmog3g,yifan123/flow_grpo,Python,2025-05-08,0,2615,[NeurIPS 2025] An official implementation of Flow-GRPO: Training Flow Matching Models via Online RL,https://arxiv.org/pdf/2505.05470
 980054452,R_kgDOOmpxtA,SammanSarkar/GSoC_archive_2025,,2025-05-08,0,1055,Accepted GSoC 2025 proposals archive for reference and inspiration from the community.,https://gsocguide.vercel.app
-980086077,R_kgDOOmrtPQ,ANative-Lab/Awesome-Self-Evolving-Agents,,2025-05-08,0,2539,📖 A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems,https://arxiv.org/pdf/2508.07407
+980086077,R_kgDOOmrtPQ,ANative-Lab/Awesome-Self-Evolving-Agents,,2025-05-08,0,2540,📖 A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems,https://arxiv.org/pdf/2508.07407
 980107570,R_kgDOOmtBMg,spaansba/ForesightJS,TypeScript,2025-05-08,0,2066,Lightweight JavaScript library that predicts user intent based on mouse movements and keyboard navigation. Perfect for smart prefetching. Also works for mobile!,https://foresightjs.com/
 980125265,R_kgDOOmuGUQ,glebkudr/shotgun_code,Go,2025-05-08,0,1998,One‑click codebase “blast” for Large‑Language‑Model workflows.,
 980136760,R_kgDOOmuzOA,Osmosis-AI/Osmosis-MCP-4B-demo,Python,2025-05-08,0,23,An Open Source SLM Trained for MCP,
@@ -61724,7 +61724,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1015324976,R_kgDOPIShMA,mostafa-wahied/portracker,JavaScript,2025-07-07,0,2544,"An open source, self-hosted, real-time port monitoring and discovery tool.",
 1015340186,R_kgDOPITcmg,LifeArchiveProject/WeChatDataAnalysis,Python,2025-07-07,0,4608,微信 4.x 数据库解密与分析，支持实时更新、聊天记录与朋友圈导出、年度总结。,
 1015469251,R_kgDOPIbUww,knemik97/Manifesto-against-the-Plagiarist-Yunhe-Wang,,2025-07-07,0,1102,讨贼王云鹤檄文,
-1015508367,R_kgDOPIdtjw,fastino-ai/GLiNER2,Python,2025-07-07,0,2530,Unified Schema-Based Information Extraction,
+1015508367,R_kgDOPIdtjw,fastino-ai/GLiNER2,Python,2025-07-07,0,2531,Unified Schema-Based Information Extraction,
 1015565163,R_kgDOPIhLaw,Jstudner/jcorp-nomad,JavaScript,2025-07-07,0,1499,"An extremely compact offline media server for Movies, Shows, Books, and Music.",http://nomad.jcorptech.net
 1015602239,R_kgDOPIjcPw,DavidHDev/vue-bits,Vue,2025-07-07,0,4709,"An open source collection of animated, interactive & fully customizable Vue components for building stunning, memorable websites.",https://vue-bits.dev/
 1015617976,R_kgDOPIkZuA,hetpatel-11/Adobe_Premiere_Pro_MCP,TypeScript,2025-07-07,0,1039,"Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",https://premiere-mcp.com/
@@ -61749,7 +61749,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1017076804,R_kgDOPJ9cRA,LuckyOne7777/LLM-Trading-Lab,Python,2025-07-10,0,7569,This repo powers my experiment where ChatGPT manages a real-money micro-cap stock portfolio.,
 1017081114,R_kgDOPJ9tGg,dohsimpson/TaskTrove,TypeScript,2025-07-10,0,1104,TaskTrove is a modern Todo Manager that is fully self-hostable.,https://tasktrove.io
 1017133613,R_kgDOPKA6LQ,kitlangton/visual-effect,TypeScript,2025-07-10,0,1181,Interactive Effect Visualizations,https://effect.kitlangton.com
-1017144196,R_kgDOPKBjhA,mouredev/hello-bash-shell,Shell,2025-07-10,0,2590,"Curso para aprender a trabajar con Bash (Bourne-again shell), línea de comandos, terminal y scripting desde cero utilizando Warp (la terminal y entorno de desarrollo con IA).",https://mouredev.link/bash
+1017144196,R_kgDOPKBjhA,mouredev/hello-bash-shell,Shell,2025-07-10,0,2591,"Curso para aprender a trabajar con Bash (Bourne-again shell), línea de comandos, terminal y scripting desde cero utilizando Warp (la terminal y entorno de desarrollo con IA).",https://mouredev.link/bash
 1017201879,R_kgDOPKFE1w,fish2018/pansou,Go,2025-07-10,0,15561,PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv,https://so.252035.xyz/
 1017209141,R_kgDOPKFhNQ,WordPress/mcp-adapter,PHP,2025-07-10,0,1966,"An MCP adapter that bridges the Abilities API to the Model Context Protocol, enabling MCP clients to discover and invoke WordPress plugin, theme, and core abilities programmatically.",https://wordpress.org/plugins/mcp-adapter/
 1017236392,R_kgDOPKHLqA,hatasaki/azure-mcp-cli-client,Python,2025-07-10,0,3,MCP Client CLI tool work with Azure OpenAI,
@@ -61865,7 +61865,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1023522611,R_kgDOPQG3Mw,anomalyco/opentui,TypeScript,2025-07-21,0,14071,OpenTUI is a library to build terminal user interfaces (TUI),https://opentui.com/
 1023676826,R_kgDOPQQRmg,sector07-dev/RPI_DEV,Python,2025-07-21,0,1761,"Files and resources for the cyberdeck RPI DEV (Raspberry Pi Development Platform). This includes .stl files, kicad files, BOM, instructions, and sample code.",
 1023746314,R_kgDOPQUhCg,jenissimo/unfake.js,JavaScript,2025-07-21,0,1012,Fix AI pixel art and vector images right in your browser,https://jenissimo.itch.io/unfaker
-1023788092,R_kgDOPQXEPA,tidwall/pogocache,C,2025-07-21,0,2527,Fast caching software with a focus on low latency and cpu efficiency.,https://pogocache.com
+1023788092,R_kgDOPQXEPA,tidwall/pogocache,C,2025-07-21,0,2528,Fast caching software with a focus on low latency and cpu efficiency.,https://pogocache.com
 1023801737,R_kgDOPQX5iQ,0xarchit/github-profile-analyzer,TypeScript,2025-07-21,0,1052,Github Profile analyzer or analyser and reviewer tool. Gives review based on first 100 repos and only includes those forks in which user has contributions to avoid fake results | #1 profile analyzer…,https://github.0xarchit.is-a.dev
 1023959202,R_kgDOPQhgog,RunanywhereAI/runanywhere-sdks,C++,2025-07-22,0,10355,Production ready toolkit to run AI locally,https://www.runanywhere.ai
 1023972796,R_kgDOPQiVvA,CharlesQ9/Self-Evolving-Agents,,2025-07-22,0,1360,,
@@ -62078,7 +62078,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1038544352,R_kgDOPebt4A,inclusionAI/UI-Venus,HTML,2025-08-15,0,1084,"UI-Venus is a general-purpose foundation GUI agent for mobile apps, web platforms, and desktop operating systems using only screenshots as input.",
 1038596335,R_kgDOPee47w,charmbracelet/fantasy,Go,2025-08-15,0,1092,"Build AI agents with Go. Multiple providers, multiple models, one API. 🧙",
 1038686658,R_kgDOPekZwg,MemMachine/MemMachine,Python,2025-08-15,0,3103,"Universal memory layer for AI Agents. It provides scalable, extensible, and interoperable memory storage and retrieval to streamline AI agent state management for next-generation autonomous systems.",https://memmachine.ai
-1038771433,R_kgDOPepk6Q,vercel/ai-elements,TypeScript,2025-08-15,0,2546,AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.,https://elements.ai-sdk.dev
+1038771433,R_kgDOPepk6Q,vercel/ai-elements,TypeScript,2025-08-15,0,2547,AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.,https://elements.ai-sdk.dev
 1039062676,R_kgDOPe7WlA,iamsrikanthnani/pluely,TypeScript,2025-08-16,0,2821,"Pluely is the AI assistant that stays on top of everything you do. Live transcription, instant answers, meeting recaps and screen understanding in one lightweight overlay for meetings, calls, coding…",https://pluely.com
 1039146011,R_kgDOPfAcGw,MayDay-wpf/snow-cli,TypeScript,2025-08-16,0,1074,"Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.运行在终端的 AI 编程智能体，同时兼容 Deepseek、OpenAI、Gemini和Claude。",
 1039227029,R_kgDOPfFYlQ,bgreenwell/doxx,Rust,2025-08-16,0,3801,"Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office required!",https://bgreenwell.github.io/doxx/
@@ -62421,7 +62421,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1065936302,R_kgDOP4jlrg,Open-Dev-Society/OpenStock,TypeScript,2025-09-28,0,22506,"OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever fre…",https://openstock-ods.vercel.app
 1066112337,R_kgDOP4uVUQ,deepseek-ai/DeepSeek-V3.2-Exp,Python,2025-09-29,0,1686,,
 1066127724,R_kgDOP4vRbA,agentic-commerce-protocol/agentic-commerce-protocol,JavaScript,2025-09-29,0,1617,"The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connecting buyers, their AI agents, and businesses to complete purchases seamlessly. The specification is currently m…",https://agenticcommerce.dev
-1066243512,R_kgDOP42VuA,showlab/Code2Video,Python,2025-09-29,0,2528,[ICML 2026] Video generation via code,https://showlab.github.io/Code2Video/
+1066243512,R_kgDOP42VuA,showlab/Code2Video,Python,2025-09-29,0,2530,[ICML 2026] Video generation via code,https://showlab.github.io/Code2Video/
 1066332959,R_kgDOP47zHw,juxtopposed/Mystical-Blue-Theme,Shell,2025-09-29,0,1263,KDE Plasma 6 Blue Theme,
 1066471156,R_kgDOP5EO9A,RUC-NLPIR/DeepAgent,Python,2025-09-29,0,1149,[WWW‘26 Oral🔥] DeepAgent: A General Reasoning Agent with Scalable Toolsets,
 1066509034,R_kgDOP5Gi6g,deepnote/deepnote,TypeScript,2025-09-29,0,3041,"Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL locally in your favorite IDE, then scale to Deepnote…",https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main
@@ -62938,7 +62938,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1103927253,R_kgDOQcyX1Q,kenforthewin/atomic,Rust,2025-11-25,0,2023,"Self-hosted, semantically-connected personal knowledge base",https://atomicapp.ai
 1103940055,R_kgDOQczJ1w,GVCLab/PersonaLive,Python,2025-11-25,0,4326,[CVPR 2026] PersonaLive! : Expressive Portrait Image Animation for Live Streaming,https://arxiv.org/abs/2512.11253
 1104019361,R_kgDOQc3_oQ,amilich/isometric-city,TypeScript,2025-11-25,0,2360,IsoCity: City building simulation game.,https://iso-city.com
-1104120047,R_kgDOQc-I7w,eugr/spark-vllm-docker,Python,2025-11-25,0,2563,Docker configuration for running VLLM on dual DGX Sparks,
+1104120047,R_kgDOQc-I7w,eugr/spark-vllm-docker,Python,2025-11-25,0,2564,Docker configuration for running VLLM on dual DGX Sparks,
 1104312115,R_kgDOQdJ3Mw,AutoArk/EVA-OS,,2025-11-26,0,1874,"EVA OS — A real-time multimodal AIOS for next-generation hardware, enabling your devices being “alive” and as intelligent as a real brain.",https://eva.autoarkai.com/en
 1104332987,R_kgDOQdLIuw,666ghj/MiroFish,Python,2025-11-26,0,88110,"A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",https://mirofish.ai
 1104341840,R_kgDOQdLrUA,shiaho777/web-to-app,Kotlin,2025-11-26,0,7497,"The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",https://shiaho777.github.io/web-to-app/
@@ -63017,7 +63017,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1109510791,R_kgDOQiHKhw,Fast-Editor/Lynkr,JavaScript,2025-12-03,0,645,"Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",http://lynkrhq.com/
 1109700440,R_kgDOQiSvWA,assetnote/react2shell-scanner,Python,2025-12-04,0,2451,High Fidelity Detection Mechanism for RSC/Next.js RCE (CVE-2025-55182 & CVE-2025-66478),
 1109834595,R_kgDOQia7Yw,sameerasw/essentials,Kotlin,2025-12-04,0,4205,Essential tools and mods for Android nerds,https://sameerasw.com/essentials
-1109843084,R_kgDOQibcjA,Alibaba-Quark/LiveAvatar,Python,2025-12-04,0,2576,"[ECCV 2026 Spotlight] Implementation of ""Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length""",
+1109843084,R_kgDOQibcjA,Alibaba-Quark/LiveAvatar,Python,2025-12-04,0,2577,"[ECCV 2026 Spotlight] Implementation of ""Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length""",
 1109867793,R_kgDOQic9EQ,msanft/CVE-2025-55182,Python,2025-12-04,0,1437,Explanation and full RCE PoC for CVE-2025-55182,
 1109901849,R_kgDOQifCGQ,guhcostan/mac-cleaner-cli,TypeScript,2025-12-04,0,2062,"Free macOS CLI to clean disk space — caches, logs, Homebrew, Xcode. Open-source alternative to CleanMyMac",https://www.npmjs.com/package/mac-cleaner-cli
 1110046254,R_kgDOQin2Lg,SanMuzZzZz/LuaN1aoAgent,TypeScript,2025-12-04,0,1517,LuaN1aoAgent is a fully autonomous AI-driven penetration testing agent powered by graph-based cognitive reasoning.,
@@ -63054,7 +63054,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1111916436,R_kgDOQkZ_lA,AutoMaker-Org/automaker,TypeScript,2025-12-07,0,3223,,https://automaker.app/
 1111937658,R_kgDOQkbSeg,boxlite-ai/boxlite,TypeScript,2025-12-07,0,2760,"The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud.",https://boxlite.ai/
 1111960298,R_kgDOQkcq6g,open-flight/openflight,Python,2025-12-08,0,1221,,https://open-flight.github.io/openflight/
-1111978380,R_kgDOQkdxjA,dongdongbh/Mindwtr,TypeScript,2025-12-08,0,2576,"Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",https://mindwtr.app
+1111978380,R_kgDOQkdxjA,dongdongbh/Mindwtr,TypeScript,2025-12-08,0,2577,"Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",https://mindwtr.app
 1112002090,R_kgDOQkfOKg,jlcodes99/vscode-antigravity-cockpit,TypeScript,2025-12-08,0,4885,"VS Code extension for monitoring Google Antigravity AI quotas. Features Webview dashboard, QuickPick mode, and quota grouping.",
 1112189620,R_kgDOQkqqtA,zai-org/Open-AutoGLM,Python,2025-12-08,0,26756,An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone,https://autoglm.z.ai/blog
 1112238599,R_kgDOQktqBw,djiangtw/data-structures-in-practice-public,,2025-12-08,0,1410,A hardware-aware guide to data structures for system software engineers.,
@@ -63509,7 +63509,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1135074421,R_kgDOQ6fcdQ,tobilg/polyglot,Rust,2026-01-15,0,1032,Rust/Wasm-powered SQL transpiler for more than 30 SQL dialects,https://polyglot.gh.tobilg.com
 1135139824,R_kgDOQ6jb8A,artifact-keeper/artifact-keeper,Rust,2026-01-15,0,1401,"Open-source universal artifact registry. Drop-in Artifactory/Nexus alternative with 40+ package formats, security scanning, WASM plugins, and edge replication.",https://artifactkeeper.com
 1135148452,R_kgDOQ6j9pA,NVlabs/FastGen,Python,2026-01-15,0,1148,NVIDIA FastGen: Fast Generation from Diffusion Models,https://developer.nvidia.com/blog/accelerating-diffusion-models-with-an-open-plug-and-play-offering/
-1135169266,R_kgDOQ6lO8g,antonbabenko/terraform-skill,,2026-01-15,0,2533,"Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
+1135169266,R_kgDOQ6lO8g,antonbabenko/terraform-skill,,2026-01-15,0,2534,"Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
 1135179558,R_kgDOQ6l3Jg,alvinunreal/oh-my-opencode-slim,TypeScript,2026-01-15,0,10518,"Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks",https://ohmyopencodeslim.com
 1135203978,R_kgDOQ6nWig,duongductrong/Snapzy,Swift,2026-01-15,0,3723,An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.,https://snapzy.app
 1135212071,R_kgDOQ6n2Jw,coreyhaines31/marketingskills,JavaScript,2026-01-15,0,65864,"Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",https://marketing-skills.com
@@ -63547,7 +63547,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1136772909,R_kgDOQ8HHLQ,vanloctech/youwee,TypeScript,2026-01-18,0,1711,"A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summaries and post-processing",
 1136782037,R_kgDOQ8Hq1Q,addyosmani/web-quality-skills,Shell,2026-01-18,0,3235,Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.,
 1136797988,R_kgDOQ8IpJA,bkerler/mtkclient,Python,2026-01-18,0,1705,Mediatek Flash and Repair Utility,
-1136860943,R_kgDOQ8MfDw,comeonzhj/Auto-Redbook-Skills,Python,2026-01-18,0,2524,一个自动撰写小红书笔记，自动生成图片，自动发布的 Skills,
+1136860943,R_kgDOQ8MfDw,comeonzhj/Auto-Redbook-Skills,Python,2026-01-18,0,2527,一个自动撰写小红书笔记，自动生成图片，自动发布的 Skills,
 1136941149,R_kgDOQ8RYXQ,guohuiyuan/go-music-dl,Go,2026-01-18,0,7374,一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443,https://music.zkkp.nyc.mn
 1136974076,R_kgDOQ8TY_A,masterking32/MasterDnsVPN,Go,2026-01-18,0,7375,"Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed.",https://t.me/masterdnsvpn
 1136975697,R_kgDOQ8TfUQ,Nearcyan/vibecraft,TypeScript,2026-01-18,0,1471,It's Vibecraft!,
@@ -63578,7 +63578,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1137846174,R_kgDOQ9Inng,xai-org/x-algorithm,Rust,2026-01-19,0,34751,Algorithm powering the For You feed on X,
 1137850293,R_kgDOQ9I3tQ,nicobailon/pi-mcp-adapter,TypeScript,2026-01-19,0,1676,Token-efficient MCP adapter for Pi coding agent,
 1137865761,R_kgDOQ9J0IQ,skyhook-io/radar,Go,2026-01-20,0,4420,"The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and clu…",https://radarhq.io
-1137883254,R_kgDOQ9K4dg,andyrewlee/awesome-agent-orchestrators,,2026-01-20,0,2575,List of agent orchestrators,https://agent-orchestrators.com
+1137883254,R_kgDOQ9K4dg,andyrewlee/awesome-agent-orchestrators,,2026-01-20,0,2576,List of agent orchestrators,https://agent-orchestrators.com
 1137891086,R_kgDOQ9LXDg,WordPress/agent-skills,JavaScript,2026-01-20,0,2447,"Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices",
 1138010384,R_kgDOQ9SpEA,Tencent/hpc-ops,C++,2026-01-20,0,1204,High Performance LLM Inference Operator Library,
 1138087766,R_kgDOQ9XXVg,jerry-ai-dev/MODULAR-RAG-MCP-SERVER,Python,2026-01-20,0,1221,A modular RAG (Retrieval-Augmented Generation) system with MCP Server architecture. Using Skill to make AI follow each step of the spec and complete the code 100% by AI.,
@@ -64018,7 +64018,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1155807855,R_kgDOROQ6bw,PHPantom-dev/phpantom_lsp,Rust,2026-02-11,0,1377,"Fast PHP language server with deep type intelligence. Generics, frameworks, PHPStan annotations. Ready in an instant.",https://phpantom-dev.github.io/phpantom_lsp/
 1155816493,R_kgDORORcLQ,spacedriveapp/spacebot,Rust,2026-02-11,0,2447,"An AI agent for teams, communities, and multi-user environments.",https://spacebot.sh
 1155965274,R_kgDOROahWg,Donchitos/Claude-Code-Game-Studios,Shell,2026-02-12,0,42974,"Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-1156013210,R_kgDOROdcmg,bohyy/academic-ai-prompt,,2026-02-12,0,2519,一套为研究生和学术研究者设计的完整AI Prompt库 📖 包含内容： ✨ 40+ 精心设计的AI Prompt ✨ 论文选题系统方法（生成、评估、论证） ✨ 论文查找快速方案（8个不同方案） ✨ 文献综述框架和工具 ✨ Excel自动评估表格 ✨ 3个完整的论证模板 🚀 核心优势： ⚡ 节省时间 50-70%（选题3-5天而不是2-3周） 🎯 科学方法（基于系统的5维度评估体系） 💡 即插即用…,
+1156013210,R_kgDOROdcmg,bohyy/academic-ai-prompt,,2026-02-12,0,2521,一套为研究生和学术研究者设计的完整AI Prompt库 📖 包含内容： ✨ 40+ 精心设计的AI Prompt ✨ 论文选题系统方法（生成、评估、论证） ✨ 论文查找快速方案（8个不同方案） ✨ 文献综述框架和工具 ✨ Excel自动评估表格 ✨ 3个完整的论证模板 🚀 核心优势： ⚡ 节省时间 50-70%（选题3-5天而不是2-3周） 🎯 科学方法（基于系统的5维度评估体系） 💡 即插即用…,
 1156078552,R_kgDOROhb2A,kort0881/telegram-proxy-collector,Python,2026-02-12,0,1178,"🛡️ Автоматический сборщик MTProto‑прокси с уникальной фильтрацией «Умный комбайн» для автоматического сбора, анализа и фильтрации MTProto‑прокси. Отделяет **""золотые"" прокси**, маскирующиеся под Yand…",https://kort0881.github.io/internet-access-site/
 1156137396,R_kgDOROlBtA,netease-youdao/LobsterAI,TypeScript,2026-02-12,0,6594,"Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCo…",https://lobsterai.youdao.com
 1156162551,R_kgDOROmj9w,freestylefly/openclaw-wechat,TypeScript,2026-02-12,0,1676,让 OpenClaw稳定的连上你的个人微信,
@@ -64311,7 +64311,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1170279318,R_kgDORcELlg,gooseworks-ai/goose-skills,JavaScript,2026-03-02,0,1395,"Library of Growth & GTM skills + data APIs for Claude Code, Codex, Cursor to run ads, social, content, lead gen, seo and data scraping",https://gooseworks.ai/cli
 1170291083,R_kgDORcE5iw,xingkongliang/skills-manager,Rust,2026-03-02,0,8076,"A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",https://skillsmanager.dev
 1170303612,R_kgDORcFqfA,zubair-trabzada/ai-marketing-claude,Python,2026-03-02,0,3019,"AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and cli…",https://www.skool.com/aiworkshop
-1170311800,R_kgDORcGKeA,FatihMakes/Mark-LVIII,Python,2026-03-02,0,2589,"Newest, latest and most advanced model that is able to control computers and even more. We're improving that model day by day, so follow up to know and see new models.",
+1170311800,R_kgDORcGKeA,FatihMakes/Mark-LVIII,Python,2026-03-02,0,2590,"Newest, latest and most advanced model that is able to control computers and even more. We're improving that model day by day, so follow up to know and see new models.",
 1170324144,R_kgDORcG6sA,vercel-labs/openreview,TypeScript,2026-03-02,0,1724,"An open-source, self-hosted AI code review bot powered by Vercel.",https://openreview.labs.vercel.dev
 1170326509,R_kgDORcHD7Q,LeoYeAI/agent-master-skills,Python,2026-03-02,0,2255,"🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent…",https://myclaw.ai
 1170403082,R_kgDORcLvCg,0xsline/short-drama,,2026-03-02,0,1744,"专业的短剧剧本创作skill,从选题立项到分集撰写、质量自检、合规审核、海外出海，覆盖短剧剧本生产全流程。",
@@ -64580,7 +64580,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1182246745,R_kgDORnenWQ,nikhilvishwakarma00/Velune,Kotlin,2026-03-15,0,1444,A premium ad-free YouTube Music client for Android. Built with Kotlin & Jetpack Compose.,
 1182286422,R_kgDORnhCVg,ModalityDance/PalmClaw,Kotlin,2026-03-15,0,1189,"[EMNLP 2026 Demo] ""PalmClaw: A Native On-Device Agent Framework for Mobile Phones""",https://modalitydance.github.io/PalmClaw/
 1182299648,R_kgDORnh2AA,CSJianYang/Industrial-Coder,Python,2026-03-15,0,1096,,
-1182353280,R_kgDORnlHgA,deusyu/translate-book,Python,2026-03-15,0,2570,"An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",https://translate.dyu.sh/en/
+1182353280,R_kgDORnlHgA,deusyu/translate-book,Python,2026-03-15,0,2572,"An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",https://translate.dyu.sh/en/
 1182385218,R_kgDORnnEQg,cnlimiter/codex-manager,Python,2026-03-15,0,1979,,
 1182403562,R_kgDORnoL6g,MoonshotAI/Attention-Residuals,,2026-03-15,0,3591,,
 1182454913,R_kgDORnrUgQ,rzru/nightingale,TypeScript,2026-03-15,0,1587,Machine learning powered Karaoke app (with scores!),https://nightingale.cafe
@@ -64657,7 +64657,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1185122623,R_kgDORqOJPw,rullerzhou-afk/clawd-on-desk,JavaScript,2026-03-18,0,6909,"A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents — so you don't have to.",https://clawdondesk.com/
 1185162422,R_kgDORqQktg,win4r/ClawTeam-OpenClaw,Python,2026-03-18,0,1487,ClawTeam fork fully adapted for OpenClaw — multi-agent swarm coordination with OpenClaw as the default agent,https://www.bilibili.com/video/BV1FVApz9EQj/
 1185223752,R_kgDORqUUSA,leepokai/Codync,Rust,2026-03-18,0,2687,"Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Wind…",https://www.codync.dev
-1185239846,R_kgDORqVTJg,zhaoyang97/Paper-Notes,Python,2026-03-18,0,2524,📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。,https://papernotes.org
+1185239846,R_kgDORqVTJg,zhaoyang97/Paper-Notes,Python,2026-03-18,0,2525,📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。,https://papernotes.org
 1185310891,R_kgDORqZoqw,Shpigford/clearly,Swift,2026-03-18,0,1223,"Markdown editor for Mac, iOS and iPadOS",https://clearly.md
 1185330299,R_kgDORqa0ew,lxf746/any-auto-register,Python,2026-03-18,0,3480,"Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based · One-click Mac/Windows desktop app",https://github.com/lxf746/any2api
 1185337989,R_kgDORqbShQ,GVCLab/CutClaw,Python,2026-03-18,0,1029,Agentic Hours-Long Video Editing via Music Synchronization,
@@ -64726,7 +64726,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1188133194,R_kgDORtF5Sg,Prismer-AI/PrismerCloud,TypeScript,2026-03-21,0,1363,Prismer Cloud,https://prismer.cloud
 1188180267,R_kgDORtIxKw,mnfst/awesome-free-llm-apis,JavaScript,2026-03-21,0,15119,List of Permanent Free LLM API (API Keys),
 1188182394,R_kgDORtI5eg,Davidona/StreamVault-IPTV,Kotlin,2026-03-21,0,1162,"StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.",
-1188191061,R_kgDORtJbVQ,jnMetaCode/agency-orchestrator,TypeScript,2026-03-21,0,2550,🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id/ar) · zero-code YAML · auto-verified acceptance · Web Stud…,https://ao.aiolaola.com
+1188191061,R_kgDORtJbVQ,jnMetaCode/agency-orchestrator,TypeScript,2026-03-21,0,2551,🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id/ar) · zero-code YAML · auto-verified acceptance · Web Stud…,https://ao.aiolaola.com
 1188206037,R_kgDORtKV1Q,htimesnine/DarkSword-RCE,JavaScript,2026-03-21,0,1073,DarkSword webkit exploit captured ITW,
 1188221632,R_kgDORtLSwA,kunchenguid/axi,TypeScript,2026-03-21,0,2354,Design principles for agent ergonomics. Higher accuracy with lower token cost than both MCP and regular CLI.,https://axi.md/
 1188322477,R_kgDORtRcrQ,samber/cc-skills-golang,Go,2026-03-21,0,4129,🧑‍🎨 A collection of Golang agentic skills that works,https://skills.sh/samber/cc-skills-golang
@@ -64769,7 +64769,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1189918673,R_kgDORuy30Q,yvgude/lean-ctx,Rust,2026-03-23,0,3985,"LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and s…",https://leanctx.com
 1190010281,R_kgDORu4dqQ,walter-grace/mac-code,Python,2026-03-23,0,1031,"mac code — Claude Code, but it runs on your Mac for free. 35B AI agent at 30 tok/s via Apple Silicon flash-paging. $0/month.",
 1190023919,R_kgDORu5S7w,rooootdev/lara,Swift,2026-03-23,0,1684,"iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
-1190042495,R_kgDORu6bfw,moorcheh-ai/memanto,Python,2026-03-23,0,2527,Memory that AI Agents Love!,https://memanto.ai
+1190042495,R_kgDORu6bfw,moorcheh-ai/memanto,Python,2026-03-23,0,2528,Memory that AI Agents Love!,https://memanto.ai
 1190072018,R_kgDORu8O0g,james-6-23/codex2api,Go,2026-03-24,0,2425,Codex2API 是一个基于 Go + Gin + React/Vite 的 Codex 反向代理与管理后台项目,https://codex2api.site
 1190151937,R_kgDORvBHAQ,Python-roborock/local_roborock_server,Python,2026-03-24,0,1547,Local HTTPS and MQTT cloud emulator for Roborock vacuums without rooting or hardware modifications,https://python-roborock.github.io/local_roborock_server/
 1190171426,R_kgDORvCTIg,nashsu/AutoCLI,Rust,2026-03-24,0,3042,"AutoCLI is a Blazing fast, memory-safe command-line tool — Fetch information from any website with a single command. Covers Twitter/X, Reddit, YouTube, HackerNews, Bilibili, Zhihu, Xiaohongshu, and 5…",
@@ -65078,7 +65078,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1202407194,R_kgDOR6tHGg,tmstack/awesome-persona-skills,,2026-04-06,0,4793,同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill……,https://openskills.cc
 1202410617,R_kgDOR6tUeQ,FailproofAI/failproofai,TypeScript,2026-04-06,0,10554,Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.,https://befailproof.ai
 1202420883,R_kgDOR6t8kw,yaojingang/yao-open-skills,HTML,2026-04-06,0,1333,"OpenYao public skills collection: reusable AI assets for decision-making, business analysis, tutorials, research evidence gathering, and document generation.",
-1202456595,R_kgDOR6wIEw,RivoLink/leaf,Rust,2026-04-06,0,2561,Terminal Markdown previewer — GUI-like experience.,https://leaf.rivolink.mg
+1202456595,R_kgDOR6wIEw,RivoLink/leaf,Rust,2026-04-06,0,2562,Terminal Markdown previewer — GUI-like experience.,https://leaf.rivolink.mg
 1202492868,R_kgDOR6yVxA,irinabuht12-oss/google-ads-meta-ads-mcp,,2026-04-06,0,9040,"Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-ga…",https://www.get-ryze.ai/
 1202549948,R_kgDOR610vA,Ar9av/obsidian-wiki,Python,2026-04-06,0,3949,Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents,https://obsidian-wiki.prismor.dev
 1202555904,R_kgDOR62MAA,wxtsky/CodeIsland,Swift,2026-04-06,0,2627,"Real-time AI coding agent status panel in your MacBook notch — live status, approvals & replies for 30+ AI coding tools, with iPhone & Apple Watch companions",
@@ -65231,7 +65231,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1210000653,R_kgDOSB8lDQ,DrJonaC/Pensieve,TypeScript,2026-04-14,0,1318,"Observe how memory shapes an answer. Pensieve is an interactive system for visualizing, interpreting, and managing how Large Language Models (LLMs) “remember” a user. It bridges the gap between model…",
 1210155353,R_kgDOSCGBWQ,OpenSenseNova/SenseNova-Skills,JavaScript,2026-04-14,0,6154,Modular SenseNova skills for building AI-powered office assistants and productivity workflows,
 1210157044,R_kgDOSCGH9A,caomaolufei/AIInfraGuide,Astro,2026-04-14,0,3593,AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/,
-1210177075,R_kgDOSCHWMw,amaancoderx/npxskillui,TypeScript,2026-04-14,0,2550,,https://skillui.vercel.app/
+1210177075,R_kgDOSCHWMw,amaancoderx/npxskillui,TypeScript,2026-04-14,0,2551,,https://skillui.vercel.app/
 1210218287,R_kgDOSCJ3Lw,techjarves/USB-Uncensored-LLM,HTML,2026-04-14,1,2151,"The ultimate zero-install, portable local AI environment. Run high-quality, uncensored LLMs (Gemma, Qwen, NemoMix) directly from any USB drive or SSD. Fully air-gapped, cross-platform (Win/Mac/Linux)…",
 1210223495,R_kgDOSCKLhw,jangviktor-web/nihaixia,Python,2026-04-14,0,4513,倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公式+快速诊断流程图+脉舌速查+七步走思维模式，蒸馏129条伤寒论 · 23篇金匮 · 72篇黄帝内经 · 神农本草经374种本草（上137/中110/下127…,https://jangviktor-web.github.io/nihaixia/
 1210260086,R_kgDOSCMadg,cshuangyy/videdown,TypeScript,2026-04-14,0,2431,Videdown 是一款现代化的开源视频下载工具，让你可以从抖音 小红书 B站 YT Instagram等网站下载无水印高清视频,
