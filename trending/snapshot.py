@@ -7,23 +7,31 @@ repositories the first run did not reach.
 from . import store
 from .github import RateLimited
 
-BATCH = 100
-QUERY = """
-query($ids: [ID!]!) {
-  nodes(ids: $ids) {
-    ... on Repository {
+BATCH = 100  # GitHub's limit on one nodes() lookup
+# One request may carry several lookups and still costs a single point of the
+# hourly GraphQL quota, so the snapshot reads this many repositories at a time.
+SNAPSHOT_BATCH = 300
+FIELDS = """... on Repository {
       id databaseId nameWithOwner stargazerCount forkCount isArchived isPrivate
       createdAt description homepageUrl primaryLanguage { name }
-    }
-  }
-}
-"""
+    }"""
+QUERY = "query($ids: [ID!]!) { nodes(ids: $ids) { %s } }" % FIELDS
 
 
 def fetch(client, node_ids):
-    """Return the Repository nodes for a batch of node ids (None for ones that are gone)."""
-    body = client.graphql(QUERY, {"ids": node_ids})
-    return (body.get("data") or {}).get("nodes") or [None] * len(node_ids)
+    """Return the Repository nodes for the given node ids, in order (None for ones that are gone)."""
+    if len(node_ids) <= BATCH:
+        body = client.graphql(QUERY, {"ids": node_ids})
+        return (body.get("data") or {}).get("nodes") or [None] * len(node_ids)
+    chunks = [node_ids[i:i + BATCH] for i in range(0, len(node_ids), BATCH)]
+    params = ", ".join(f"$i{n}: [ID!]!" for n in range(len(chunks)))
+    lookups = " ".join(f"a{n}: nodes(ids: $i{n}) {{ {FIELDS} }}" for n in range(len(chunks)))
+    body = client.graphql(f"query({params}) {{ {lookups} }}", {f"i{n}": chunk for n, chunk in enumerate(chunks)})
+    data = body.get("data") or {}
+    nodes = []
+    for n, chunk in enumerate(chunks):
+        nodes += data.get(f"a{n}") or [None] * len(chunk)
+    return nodes
 
 
 def apply(repo, node):
@@ -47,8 +55,8 @@ def snapshot(client, data, day=None, log=print):
     gone = 0
     complete = True
     try:
-        for start in range(0, len(todo), BATCH):
-            batch = todo[start:start + BATCH]
+        for start in range(0, len(todo), SNAPSHOT_BATCH):
+            batch = todo[start:start + SNAPSHOT_BATCH]
             nodes = fetch(client, [r.node_id for r in batch])
             for repo, node in zip(batch, nodes):
                 if not node or node.get("isPrivate") or "stargazerCount" not in node:
@@ -56,7 +64,7 @@ def snapshot(client, data, day=None, log=print):
                     continue
                 apply(repo, node)
                 snap[repo.id] = (node["stargazerCount"], node["forkCount"])
-            if start % (BATCH * 50) == 0:
+            if start % (SNAPSHOT_BATCH * 20) == 0:
                 log(f"snapshot {day}: {len(snap)}/{len(repos)}")
     except RateLimited:
         complete = False

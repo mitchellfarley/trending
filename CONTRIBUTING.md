@@ -5,7 +5,7 @@ editor without installing anything.
 
 ## Track a repository
 
-Repositories with 1,000+ stars, or 100+ stars and under 90 days old, are found automatically. For anything else:
+Repositories with 500+ stars, 100+ stars and under a year old, or 50+ stars and under 90 days old, are found automatically. For anything else:
 
 1. Open [`tracked.txt`](tracked.txt) and add a line with `owner/name`, keeping the list sorted.
 2. Open a pull request.

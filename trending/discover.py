@@ -9,9 +9,9 @@ import time
 from . import store
 
 # Published tracking rule (see docs/data.md). Change it there too.
-ESTABLISHED_MIN_STARS = 1000
-NEW_MIN_STARS = 100
-NEW_MAX_AGE_DAYS = 90
+ESTABLISHED_MIN_STARS = 500
+# Younger repositories are tracked from fewer stars: (most days old, fewest stars).
+NEW_RULES = ((90, 50), (365, 100))
 SEARCH_PAUSE = 2.1  # search allows 30 requests a minute
 MAX_STARS = 2_000_000
 
@@ -55,8 +55,9 @@ def discover(client, tiers=("established", "new"), today=None, log=print):
     today = today or datetime.datetime.now(datetime.timezone.utc).date()
     found = {}
     if "new" in tiers:
-        since = today - datetime.timedelta(days=NEW_MAX_AGE_DAYS)
-        _slice(client, f"created:>={since.isoformat()}", NEW_MIN_STARS, ESTABLISHED_MIN_STARS - 1, found, log)
+        for max_age, min_stars in NEW_RULES:
+            since = today - datetime.timedelta(days=max_age)
+            _slice(client, f"created:>={since.isoformat()}", min_stars, ESTABLISHED_MIN_STARS - 1, found, log)
     if "established" in tiers:
         _slice(client, "", ESTABLISHED_MIN_STARS, MAX_STARS, found, log)
     return found

@@ -128,6 +128,43 @@ class LatestDayTest(unittest.TestCase):
             self.assertEqual(series[1].gained(1), 10)
 
 
+class SnapshotFetchTest(unittest.TestCase):
+    def test_large_batches_use_one_request_and_keep_order(self):
+        from trending import snapshot
+        calls = []
+
+        class Client:
+            def graphql(self, query, variables):
+                calls.append(variables)
+                # The second lookup comes back empty, as it does when GitHub drops part of a reply.
+                return {"data": {name.replace("i", "a"): [{"databaseId": nid} for nid in ids]
+                                 for name, ids in variables.items() if name != "i1"}}
+
+        ids = list(range(250))
+        nodes = snapshot.fetch(Client(), ids)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual([len(v) for v in calls[0].values()], [100, 100, 50])
+        self.assertEqual([n["databaseId"] for n in nodes[:100]], ids[:100])
+        self.assertEqual(nodes[100:200], [None] * 100)
+        self.assertEqual([n["databaseId"] for n in nodes[200:]], ids[200:])
+
+
+class DiscoverRulesTest(unittest.TestCase):
+    def test_new_tier_searches_each_age_rule_below_the_established_floor(self):
+        import datetime
+        from trending import discover
+        queries = []
+
+        class Client:
+            def get(self, path, **params):
+                queries.append(params["q"])
+                return 200, {"total_count": 0, "items": []}, {}
+
+        with mock.patch.object(discover.time, "sleep"):
+            discover.discover(Client(), ["new"], today=datetime.date(2026, 12, 12), log=lambda _: None)
+        self.assertEqual(queries, ["created:>=2026-09-13 stars:50..499", "created:>=2025-12-12 stars:100..499"])
+
+
 class HistoryTest(unittest.TestCase):
     def test_parse_history(self):
         # Weeks start on Sunday. 2026-12-06 is a Sunday (1796515200).

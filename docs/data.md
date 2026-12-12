@@ -16,18 +16,19 @@ Repositories are keyed by GitHub's numeric id, so renames and transfers do not b
 
 ## Which repositories are tracked
 
-1. Every public repository with **1,000 or more stars**.
-2. Every public repository **under 90 days old with 100 or more stars**, so new projects are caught while
+1. Every public repository with **500 or more stars**.
+2. Every public repository **under a year old with 100 or more stars**.
+3. Every public repository **under 90 days old with 50 or more stars**, so new projects are caught while
    they are taking off.
-3. Every repository named in [`collections/`](../collections) or [`tracked.txt`](../tracked.txt).
+4. Every repository named in [`collections/`](../collections) or [`tracked.txt`](../tracked.txt).
 
 A repository that drops below a threshold stays tracked. A repository that is deleted or made private keeps its
 history but stops updating.
 
 ## How it is collected
 
-- **Snapshot (daily, just after 08:00 UTC).** One GraphQL request reads the star and fork totals of 100
-  repositories, so the whole set costs under a thousand requests. The snapshot is labelled with the day that
+- **Snapshot (daily, just after 08:00 UTC).** One GraphQL request reads the star and fork totals of 300
+  repositories, so the whole set costs a few hundred requests. The snapshot is labelled with the day that
   just ended. GitHub Actions can start late, and a large set can take a second run to finish, so a total may be
   read up to about two hours after that.
 - **What a day is.** A day here ends at 08:00 UTC, not at midnight. That is when GitHub's own star history

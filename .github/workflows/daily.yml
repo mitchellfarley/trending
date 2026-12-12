@@ -8,6 +8,11 @@ on:
     - cron: "10 8 * * *"
     - cron: "40 9 * * *"
   workflow_dispatch:
+    inputs:
+      sweep:
+        description: "Also run the weekly sweep for established repositories"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,7 +26,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -49,15 +54,15 @@ jobs:
         with:
           python-version: "3.12"
       - name: Find repositories to track
+        id: find
         run: |
+          echo "started=$(date -u +%u%H)" >> "$GITHUB_OUTPUT"
           # A fork that only wants its own list sets the repository variable TRENDING_TIERS to "named".
           chosen="${{ vars.TRENDING_TIERS }}"
           if [ -n "$chosen" ]; then
             tiers=""; for t in $chosen; do tiers="$tiers --tier $t"; done
           else
             tiers="--tier new --tier named"
-            # The full sweep of established repositories is slow, so do it weekly.
-            if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "08" ]; then tiers="$tiers --tier established"; fi
           fi
           python -m trending discover $tiers
       - name: Take the snapshot
@@ -90,3 +95,16 @@ jobs:
       - name: Deploy again
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      - name: Weekly sweep for established repositories
+        # Slow (about an hour of searching), so it runs on Mondays and after the
+        # snapshot is published. What it finds joins the next day's snapshot.
+        if: ${{ !vars.TRENDING_TIERS }}
+        run: |
+          # Mondays, on the run that started in the 08:00 UTC hour, or when asked for by hand.
+          if [ "${{ inputs.sweep }}" != "true" ] && [ "${{ steps.find.outputs.started }}" != "108" ]; then exit 0; fi
+          python -m trending discover --tier established
+          cd data
+          git add -A
+          git diff --cached --quiet || git commit -q -m "data: weekly sweep $(date -u +%F)"
+          git pull -q --rebase
+          git push
