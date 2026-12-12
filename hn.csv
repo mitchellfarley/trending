@@ -321,19 +321,19 @@ item,repo_id,created,points,comments,title
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,396,104,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,397,104,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,169,100,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,179,106,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,1,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,73,24,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
-50866006,1425445320,2026-12-12,71,21,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50865651,1473242803,2026-12-12,75,25,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50866006,1425445320,2026-12-12,75,22,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
 50867299,1491103699,2026-12-12,11,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,318,298,The abc conjecture [pdf]
-50867997,1407950271,2026-12-12,2,0,OpenAI Math: Transcendence
+50867875,1407950271,2026-12-12,350,344,The abc conjecture [pdf]
+50867997,1407950271,2026-12-12,3,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,3,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
 50868755,1489585340,2026-12-12,1,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
