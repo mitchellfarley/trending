@@ -267,7 +267,7 @@ item,repo_id,created,points,comments,title
 50833056,234664795,2026-12-10,4,0,Show HN: Programmable Tooltip for Mac – Select text on any app and take action
 50833569,1489890511,2026-12-10,526,189,Run iOS 27 as an App on Android
 50833708,1490164006,2026-12-10,1,0,Use-After-Rebirth
-50834275,1062261519,2026-12-10,74,5,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+50834275,1062261519,2026-12-10,75,5,Simplefold2: Efficient Biomolecular Co-Folding with Transformers
 50835017,1426287665,2026-12-10,3,0,Blaze: Incremental rust builds up to 92x faster than cargo/rustc
 50835029,1112533539,2026-12-10,1,0,Help to get Mistral Vibe Desktop open sourced
 50835208,1402635154,2026-12-10,1,1,"The agentic native operating system, veda can now run with local LLMs"
@@ -280,7 +280,7 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
-50837516,1488556006,2026-12-10,754,108,Qwen-SVG
+50837516,1488556006,2026-12-10,755,108,Qwen-SVG
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
@@ -318,7 +318,7 @@ item,repo_id,created,points,comments,title
 50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
 50855375,1474266506,2026-12-11,6,0,An open source alternative to Vibe from Uber
 50856026,1484161144,2026-12-11,25,6,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,260,161,Crush v1.0
+50856699,987670088,2026-12-11,261,162,Crush v1.0
 50856996,1485609056,2026-12-11,1,1,Show HN: Palm WebOS ported to iPod Nano 7G
 50857375,1491626650,2026-12-11,2,0,Tear
 50857813,1252136178,2026-12-11,1,1,NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
@@ -328,24 +328,24 @@ item,repo_id,created,points,comments,title
 50860580,272457606,2026-12-11,403,108,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,211,121,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,217,122,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,1,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,82,27,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
-50866006,1425445320,2026-12-12,96,29,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50865651,1473242803,2026-12-12,84,33,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50866006,1425445320,2026-12-12,101,32,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
-50867196,1191871839,2026-12-12,264,57,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,277,58,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,471,458,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,488,472,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,4,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
 50868755,1489585340,2026-12-12,4,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
-50869920,1407950271,2026-12-12,106,60,OpenAI claims a proof of Schanuel's conjecture [pdf]
+50869920,1407950271,2026-12-12,110,68,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
-50870327,1442447669,2026-12-12,29,8,BMDS – Bare Metal Do Stuff
-50870425,1407950271,2026-12-12,26,7,Algebraic Independence of Odd Zeta Values [pdf]
+50870327,1442447669,2026-12-12,41,10,BMDS – Bare Metal Do Stuff
+50870425,1407950271,2026-12-12,37,10,Algebraic Independence of Odd Zeta Values [pdf]
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
-50871770,1398086162,2026-12-13,1,0,Replacement for Adobe Acrobat Pro
+50871770,1398086162,2026-12-13,7,2,Replacement for Adobe Acrobat Pro
