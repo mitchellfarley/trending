@@ -280,7 +280,7 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
-50837516,1488556006,2026-12-10,757,108,Qwen-SVG
+50837516,1488556006,2026-12-10,758,108,Qwen-SVG
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
@@ -325,34 +325,35 @@ item,repo_id,created,points,comments,title
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,406,120,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,406,121,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,229,139,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,229,140,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,2,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,94,36,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
-50866006,1425445320,2026-12-12,115,36,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50865651,1473242803,2026-12-12,95,36,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50866006,1425445320,2026-12-12,116,36,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
-50867196,1191871839,2026-12-12,364,75,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,370,77,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,586,545,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,590,554,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,4,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
 50868755,1489585340,2026-12-12,5,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
-50869920,1407950271,2026-12-12,120,82,OpenAI claims a proof of Schanuel's conjecture [pdf]
+50869920,1407950271,2026-12-12,120,83,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
-50870327,1442447669,2026-12-12,111,25,BMDS – Bare Metal Do Stuff
+50870327,1442447669,2026-12-12,112,25,BMDS – Bare Metal Do Stuff
 50870425,1407950271,2026-12-12,66,23,Algebraic Independence of Odd Zeta Values [pdf]
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
 50871770,1398086162,2026-12-13,10,2,Replacement for Adobe Acrobat Pro
-50872936,1471593203,2026-12-13,130,106,RScode: A VSCode Clone in Rust
+50872936,1471593203,2026-12-13,137,114,RScode: A VSCode Clone in Rust
 50873193,1130564872,2026-12-13,3,0,Koala73/worldmonitor: Open-source real-time global intelligence dashboard
 50873460,10879376,2026-12-13,5,0,GZDoom Repo Archived
-50874344,1492178819,2026-12-13,36,55,Ace Music V1 Flash: Local open weight text to song
+50874344,1492178819,2026-12-13,36,56,Ace Music V1 Flash: Local open weight text to song
 50874601,46130068,2026-12-13,3,0,Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch
 50874605,1402635154,2026-12-13,1,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,4,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
+50877580,1161958643,2026-12-13,1,0,Agent-desktop: Computer use for AI agents
