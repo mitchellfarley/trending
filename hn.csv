@@ -280,7 +280,7 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
-50837516,1488556006,2026-12-10,760,109,Qwen-SVG
+50837516,1488556006,2026-12-10,761,109,Qwen-SVG
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
@@ -328,16 +328,16 @@ item,repo_id,created,points,comments,title
 50860580,272457606,2026-12-11,407,122,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,229,146,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,229,147,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,2,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
 50865651,1473242803,2026-12-12,97,36,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
 50866006,1425445320,2026-12-12,118,36,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
-50867196,1191871839,2026-12-12,401,84,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,402,84,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,609,571,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,612,572,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,4,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
@@ -349,10 +349,10 @@ item,repo_id,created,points,comments,title
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
 50871770,1398086162,2026-12-13,10,2,Replacement for Adobe Acrobat Pro
-50872936,1471593203,2026-12-13,163,134,RScode: A VSCode Clone in Rust
+50872936,1471593203,2026-12-13,164,136,RScode: A VSCode Clone in Rust
 50873193,1130564872,2026-12-13,3,0,Koala73/worldmonitor: Open-source real-time global intelligence dashboard
 50873460,10879376,2026-12-13,5,0,GZDoom Repo Archived
-50874344,1492178819,2026-12-13,39,62,Ace Music V1 Flash: Local open weight text to song
+50874344,1492178819,2026-12-13,39,64,Ace Music V1 Flash: Local open weight text to song
 50874601,46130068,2026-12-13,4,0,Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch
 50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,5,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
@@ -360,3 +360,5 @@ item,repo_id,created,points,comments,title
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
+50881180,1476781165,2026-12-13,33,4,Native macOS on OnePlus Pad 2 Pro
+50881261,1157171418,2026-12-13,1,0,"OMLX, Apple-optimized LLM inference"
