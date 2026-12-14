@@ -354,7 +354,7 @@ item,repo_id,created,points,comments,title
 50869295,1494240047,2026-12-12,153,45,Debian Linux on 2020 iPad Pro with A12Z SoC
 50869920,1407950271,2026-12-12,122,87,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
-50870327,1442447669,2026-12-12,121,27,BMDS – Bare Metal Do Stuff
+50870327,1442447669,2026-12-12,121,31,BMDS – Bare Metal Do Stuff
 50870425,1407950271,2026-12-12,67,23,Algebraic Independence of Odd Zeta Values [pdf]
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
@@ -368,15 +368,16 @@ item,repo_id,created,points,comments,title
 50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,5,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
 50876654,1448948156,2026-12-13,4,3,"Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace"
-50876782,1414466549,2026-12-13,258,40,Deterministic BitTorrent Infohashes for Open-Weight Models
+50876782,1414466549,2026-12-13,259,41,Deterministic BitTorrent Infohashes for Open-Weight Models
 50877560,1490094159,2026-12-13,2,0,Show HN: Sproutd – run Workers apps on your own server compiled to native code
 50877580,1161958643,2026-12-13,1,0,Agent-desktop: Computer use for AI agents
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
-50881180,1476781165,2026-12-13,117,47,Native macOS on OnePlus Pad 2 Pro
+50881180,1476781165,2026-12-13,118,47,Native macOS on OnePlus Pad 2 Pro
 50881261,1157171418,2026-12-13,2,0,"OMLX, Apple-optimized LLM inference"
 50883014,1435996540,2026-12-13,2,0,A Rex-Native Neovim front end built in Zig
 50883030,1494260362,2026-12-13,2,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
-50884028,1182162835,2026-12-14,2,0,Show HN: A robot that physically operate an iPhone
+50884028,1182162835,2026-12-14,3,0,Show HN: A robot that physically operate an iPhone
 50884177,1471422729,2026-12-14,1,0,Bare-metal LLM inference at 105 tok/s from UEFI on RTX 3090 without OS or CUDA
+50884232,1471422729,2026-12-14,2,0,AI OS running Qwen4-35B-A3B on a bootable flash disk
