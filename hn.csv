@@ -285,7 +285,7 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
-50837516,1488556006,2026-12-10,765,109,Qwen-SVG
+50837516,1488556006,2026-12-10,766,109,Qwen-SVG
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
@@ -318,75 +318,86 @@ item,repo_id,created,points,comments,title
 50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
 50852309,1491360770,2026-12-11,2,0,GitHub – Openface-AI/Openface
 50852352,1490819124,2026-12-11,2,1,Burn Holograms on a Disc
-50853168,1339229451,2026-12-11,1,2,"Show HN: Synkopa – OSS FL-style DAW with recording, comping, and VST3"
+50853168,1339229451,2026-12-11,1,3,"Show HN: Synkopa – OSS FL-style DAW with recording, comping, and VST3"
 50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
 50853756,1488556006,2026-12-11,2,0,Qwen - SVG
-50854905,1490586774,2026-12-11,10,1,"An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks"
+50854905,1490586774,2026-12-11,10,2,"An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks"
 50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
 50855375,1474266506,2026-12-11,6,0,An open source alternative to Vibe from Uber
-50856026,1484161144,2026-12-11,26,6,"US federal and state law, in Lean 4"
-50856699,987670088,2026-12-11,264,163,Crush v1.0
+50856026,1484161144,2026-12-11,27,6,"US federal and state law, in Lean 4"
+50856699,987670088,2026-12-11,264,164,Crush v1.0
 50856996,1485609056,2026-12-11,1,1,Show HN: Palm WebOS ported to iPod Nano 7G
 50857375,1491626650,2026-12-11,2,0,Tear
 50857813,1252136178,2026-12-11,1,1,NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,409,130,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,410,132,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
 50864434,1422773789,2026-12-12,234,144,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,2,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
-50865101,1196212477,2026-12-12,204,135,Show HN: No Slop UI
+50865101,1196212477,2026-12-12,207,135,Show HN: No Slop UI
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,99,39,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50865651,1473242803,2026-12-12,100,41,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
 50865776,1493585701,2026-12-12,30,9,Show HN: Offidia – Offline Notion alternative in a single HTML file
-50866006,1425445320,2026-12-12,119,38,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50866006,1425445320,2026-12-12,119,39,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
-50867196,1191871839,2026-12-12,409,86,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,413,86,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,626,587,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,631,594,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
-50868134,1493840950,2026-12-12,130,48,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
+50868134,1493840950,2026-12-12,132,50,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
 50868292,20140796,2026-12-12,4,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
 50868755,1489585340,2026-12-12,5,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
-50869295,1494240047,2026-12-12,155,57,Debian Linux on 2020 iPad Pro with A12Z SoC
+50869295,1494240047,2026-12-12,156,58,Debian Linux on 2020 iPad Pro with A12Z SoC
+50869744,265508166,2026-12-12,4,1,"Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles"
 50869920,1407950271,2026-12-12,124,89,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
 50870327,1442447669,2026-12-12,123,31,BMDS – Bare Metal Do Stuff
-50870425,1407950271,2026-12-12,68,23,Algebraic Independence of Odd Zeta Values [pdf]
+50870425,1407950271,2026-12-12,69,23,Algebraic Independence of Odd Zeta Values [pdf]
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
 50871770,1398086162,2026-12-13,11,2,Replacement for Adobe Acrobat Pro
 50872790,1169269856,2026-12-13,8,0,HimitsuShell: Compile bash scripts to self contained obfuscated executables
-50872936,1471593203,2026-12-13,181,151,RScode: A VSCode Clone in Rust
+50872936,1471593203,2026-12-13,182,152,RScode: A VSCode Clone in Rust
 50873193,1130564872,2026-12-13,3,0,Koala73/worldmonitor: Open-source real-time global intelligence dashboard
 50873460,10879376,2026-12-13,5,0,GZDoom Repo Archived
-50874344,1492178819,2026-12-13,43,67,Ace Music V1 Flash: Local open weight text to song
+50874344,1492178819,2026-12-13,43,68,Ace Music V1 Flash: Local open weight text to song
 50874601,46130068,2026-12-13,4,0,Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch
 50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,5,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
 50875525,1494403092,2026-12-13,2,0,"Show HN: Cybercenter, a sci-fi terminal dashboard with live data"
 50876654,1448948156,2026-12-13,4,3,"Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace"
-50876782,1414466549,2026-12-13,315,43,Deterministic BitTorrent Infohashes for Open-Weight Models
+50876782,1414466549,2026-12-13,319,45,Deterministic BitTorrent Infohashes for Open-Weight Models
 50877560,1490094159,2026-12-13,2,0,Show HN: Sproutd – run Workers apps on your own server compiled to native code
 50877580,1161958643,2026-12-13,1,0,Agent-desktop: Computer use for AI agents
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
-50881180,1476781165,2026-12-13,204,92,Native macOS on OnePlus Pad 2 Pro
+50881180,1476781165,2026-12-13,217,97,Native macOS on OnePlus Pad 2 Pro
 50881261,1157171418,2026-12-13,3,0,"OMLX, Apple-optimized LLM inference"
-50882952,1461802383,2026-12-13,6,0,Show HN: An etcd-compatible server in Rust backed by SlateDB
+50882952,1461802383,2026-12-13,7,0,Show HN: An etcd-compatible server in Rust backed by SlateDB
 50883014,1435996540,2026-12-13,2,0,A Rex-Native Neovim front end built in Zig
 50883030,1494260362,2026-12-13,2,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
-50884028,1182162835,2026-12-14,18,10,Show HN: A robot that physically operate an iPhone
+50884028,1182162835,2026-12-14,19,10,Show HN: A robot that physically operate an iPhone
 50884177,1471422729,2026-12-14,1,0,Bare-metal LLM inference at 105 tok/s from UEFI on RTX 3090 without OS or CUDA
 50884232,1471422729,2026-12-14,3,0,AI OS running Qwen4-35B-A3B on a bootable flash disk
 50884637,1481116531,2026-12-14,1,0,Pure-Rust 3D modeling engine for AI agents
 50884888,36648301,2026-12-14,2,0,"OpenShot 4.3 brings full Vulkan GPU pipeline, up to 71x faster effects"
 50885385,1492304675,2026-12-14,1,0,30 days FDE Roadmap: System design
 50885504,1452175380,2026-12-14,2,0,Linger – Local-first personal agent running Qwen4-35B-A3B on 8GB VRAM
-50888073,1237979735,2026-12-14,120,59,Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
+50888073,1237979735,2026-12-14,407,175,Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
 50888667,1405676217,2026-12-14,3,0,Show HN: An inference control plane for Kubernetes
+50889543,1493178280,2026-12-14,4,1,Hotd0g – 0-Day iOS 15.0-27.3(RC) Sandbox Escape
+50889664,1491936758,2026-12-14,9,2,Show HN: ttsort – fastest constant-time SIMD sort
+50890071,1487530894,2026-12-14,44,18,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
+50890089,1471579079,2026-12-14,4,1,"Cross-platform, cross-device vram sharing for LLMs"
+50890140,814684486,2026-12-14,122,31,GPUI Kit 1.0
+50890206,1445351907,2026-12-14,33,1,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg
+50890583,1478622616,2026-12-14,1,0,Show HN: Towards agent-everywhere era with agent capsule
+50890594,1495173843,2026-12-14,2,0,Direct Screen Sharing over Thunderbolt
+50891636,53809090,2026-12-14,1,0,Anime.js v5
+50891927,1444835814,2026-12-14,30,1,"What I found inside Vectorworks, Archicad and AutoCAD files"
