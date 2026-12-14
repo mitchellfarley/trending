@@ -150517,7 +150517,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1368475153,R_kgDOUZFGEQ,Ikaleio/dubias,TypeScript,2026-09-13,0,4014,Model fingerprint detection with a shared Web and Bun CLI reference bank,https://lm.ikale.io
 1368478474,R_kgDOUZFTCg,kkakkkka/awesome-code-as-x,,2026-09-13,0,147,"A Curated List of Coding-agent that treat a program as the executable intermediate representation for Policy, World, Editor and beyond",
 1368481604,R_kgDOUZFfRA,pearjelly/deep-blend,JavaScript,2026-09-13,0,105,"Create and refine Blender product scenes in DSH: editable recipes, model imports, real previews, saved revisions and PNG/MP4 delivery.",https://github.com/pearjelly/deep-blend#quick-start
-1368495882,R_kgDOUZGXCg,eclipsebladestudioficial/PSBridge,C,2026-09-13,0,52,a compatibility and recompilation project that aims to bring PSP software to the PlayStation 2 by translating Allegrex code to the R5900 architecture and providing the runtime support needed for psp…,
+1368495882,R_kgDOUZGXCg,eclipsebladestudioficial/PSBridge,C,2026-09-13,0,53,a compatibility and recompilation project that aims to bring PSP software to the PlayStation 2 by translating Allegrex code to the R5900 architecture and providing the runtime support needed for psp…,
 1368498665,R_kgDOUZGh6Q,ArisGuimera/Curso-SDD-Mobile,Kotlin,2026-09-13,0,97,"SDD enfocado en Mobile -> ""SDMD -> Spec Driven Mobile Development""",
 1368503591,R_kgDOUZG1Jw,Tilkmilk/vibe-mote,Python,2026-09-13,0,61,把 Google TV / Chromecast 蓝牙遥控器变成 Windows 的「按住说话 + 快捷键面板」：遥控器麦克风 → 虚拟声卡 → 输入法出字，14 个按键任意映射。纯用户态，不装驱动、不需管理员、不弹黑框；另附自带 Python 的离线包，解压双击即用。,
 1368510202,R_kgDOUZHO-g,itzluthfi/petani-proxy,Python,2026-09-13,0,123,,
@@ -151705,7 +151705,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1377694077,R_kgDOUh3xfQ,mizorewww/laya-coreml,Python,2026-09-19,0,1658,"Local Laya typed decisions on Apple Core ML and Neural Engine. Validated ports, ~5 ms short decisions on M3 Max, reproducible speed and energy benchmarks.",https://github.com/mizorewww/laya-coreml#readme
 1377697899,R_kgDOUh4Aaw,andyrewlee/awesome-system-one,,2026-09-19,0,87,"A list of System One models (also called decision models): Jev, the first, plus open and hosted alternatives, agents, tools, SDKs and benchmarks.",https://system-one-models.com
 1377701354,R_kgDOUh4N6g,jkrup/jeveryword,JavaScript,2026-09-19,0,51,"Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.",https://jeveryword.vercel.app
-1377704284,R_kgDOUh4ZXA,MSNightmare/BigDiskBuster,C++,2026-09-19,0,52,Windows Defender Update Denial of Service Vulnerability,
+1377704284,R_kgDOUh4ZXA,MSNightmare/BigDiskBuster,C++,2026-09-19,0,53,Windows Defender Update Denial of Service Vulnerability,
 1377705098,R_kgDOUh4cig,binbinsh/ical-bridge,TypeScript,2026-09-19,0,271,Self-hosted two-way Notion and CalDAV sync on Cloudflare Workers + D1 or Node.js + PostgreSQL,
 1377705301,R_kgDOUh4dVQ,geastack/compiler,TypeScript,2026-09-19,0,63,geatsc: compiles TypeScript to C++ for GeaStack targets.,https://geastack.com
 1377707120,R_kgDOUh4kcA,feimacode/open-design-agent-kit,HTML,2026-09-19,0,1260,"Make posters, social posts, slides and landing pages in the coding agent or chat you already use (Copilot, Claude, Codex, Cursor), with 198 design systems, checks and PDF/PNG/PowerPoint export.",https://marketplace.visualstudio.com/items?itemName=feima.open-design-agent-kit
@@ -153741,7 +153741,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1387401553,R_kgDOUrIRUQ,tsukina123/kitsune-releases,,2026-09-25,0,63,,
 1387409924,R_kgDOUrIyBA,angelolibero/surface-field,TypeScript,2026-09-25,0,52,"Themeable React field of dots and lines that makes room around surfaces, with light that follows the pointer",https://angelolibero.github.io/surface-field/
 1387418261,R_kgDOUrJSlQ,Barty-Bart/motion-graphics,HTML,2026-09-25,0,1813,Motion-graphics skills for Claude Code and Codex.,
-1387430754,R_kgDOUrKDYg,Sujalgayakwad/Wi-Fi-Security-Analyser,Python,2026-09-25,0,53,,
+1387430754,R_kgDOUrKDYg,Sujalgayakwad/Wi-Fi-Security-Analyser,Python,2026-09-25,0,54,,
 1387452360,R_kgDOUrLXyA,AnaaySampat/jarvis,TypeScript,2026-09-25,0,78,"Voice assistant that operates any Android app for you. Say ""Hey Jarvis"" and it drives your phone, PC and TV. No server, runs on free API tiers.",https://anaaysampat.github.io/jarvis/
 1387461658,R_kgDOUrL8Gg,avinash201199/System-Design-KIT,,2026-09-25,0,218,"A curated collection of resources, case studies, tools, and roadmaps to help you go from system design beginner to confidently architecting large-scale distributed systems.",https://www.lets-code.co.in/interview/system-design-interview-questions/
 1387462962,R_kgDOUrMBMg,ANDRETRIPOL/OpenGhost,JavaScript,2026-09-25,0,482,"Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.",https://andretripol.github.io/OpenGhost/
@@ -155646,7 +155646,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1399399762,R_kgDOU2klUg,aph199686/zhangyi-studio,JavaScript,2026-10-01,0,118,「张翼 · 游戏设计陪练 skill 与本地工作台」,
 1399404725,R_kgDOU2k4tQ,Acadbek/lumabar,,2026-10-01,0,151,"lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including AI usage limits, screen time, music and system stats.",https://lumabar.xyz
 1399413068,R_kgDOU2lZTA,VoltAgent/official-mcp-servers,,2026-10-01,0,444,"A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
-1399413296,R_kgDOU2laMA,Sonder9999/better-petit-planet,C#,2026-10-01,0,52,BetterPP 更好的星布谷地 — 《星布谷地》(Petit Planet) 免费开源桌面工具箱：自动拾取、好星友市集、Gameta百科图鉴、MIDI自动演奏与悬浮谱面、YOLO11自动钓鱼/砍树/采花、地图扫描,
+1399413296,R_kgDOU2laMA,Sonder9999/better-petit-planet,C#,2026-10-01,0,54,BetterPP 更好的星布谷地 — 《星布谷地》(Petit Planet) 免费开源桌面工具箱：自动拾取、好星友市集、Gameta百科图鉴、MIDI自动演奏与悬浮谱面、YOLO11自动钓鱼/砍树/采花、地图扫描,
 1399416843,R_kgDOU2loCw,Rockylix/Sparse-WAM,Python,2026-10-01,0,56,"Sparse-WAM, a training-free framework for action-guided sparse imagination that selectively processes future-frame tokens to accelerate WAM inference.",https://rockylix.github.io/Sparse-WAM.github.io/
 1399421737,R_kgDOU2l7KQ,MakkaPakka518/Rex-Widgets-Hub,JavaScript,2026-10-01,0,87,这是一个依靠Cloudflare workers和KV空间部署的在线的Rex专用模块/模块合集存放、订阅工具,
 1399431992,R_kgDOU2mjOA,shuaizenge/ai-girls,Python,2026-10-01,0,216,ai娘素材仓库,
@@ -156738,7 +156738,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1403232333,R_kgDOU6OgTQ,moistman42069/HaloCE-DecompRemix-VR-PC-Android,C,2026-10-03,0,78,Unofficial OpenCE-based Halo CE port for standalone Meta Quest VR/Steam Frame/Pico Headsets alongside PCVR/Flat PC and Android,https://www.paypal.me/moistman69
 1403233451,R_kgDOU6Okqw,samedTevin/ifx,Kotlin,2026-10-03,0,54,"AI-powered Android automation app that turns natural language prompts into visual, testable workflows.",
 1403239466,R_kgDOU6O8Kg,mouxib/Deepseek-jailbreak-2026-,,2026-10-03,0,58,🔓 DeepSeek Jailbreak Prompt — single-prompt bypass,https://chat.deepseek.com/
-1403252462,R_kgDOU6Pu7g,MegaNexusMediaPlayer/MegaNexus,C++,2026-10-03,0,52,"MegaNexus for Kodi — a streaming app on Kodi's player: Stremio & Nuvio add-ons, debrid, AI subtitles, Watch Party, live TV. Set up from your phone.",https://meganexusmediaplayer.github.io/MegaNexus/
+1403252462,R_kgDOU6Pu7g,MegaNexusMediaPlayer/MegaNexus,C++,2026-10-03,0,51,"MegaNexus for Kodi — a streaming app on Kodi's player: Stremio & Nuvio add-ons, debrid, AI subtitles, Watch Party, live TV. Set up from your phone.",https://meganexusmediaplayer.github.io/MegaNexus/
 1403262018,R_kgDOU6QUQg,yyyllllming/prism-bridge,Python,2026-10-03,0,92,prism方案解决chatgpt降智,
 1403274803,R_kgDOU6RGMw,laurinml/Immich-Insights,TypeScript,2026-10-03,0,115,Immich Insights is a self-hostable docker container that displays statistics for assets of an account of Immich using the Immich API.,
 1403286557,R_kgDOU6R0HQ,00why00/S2RL,Python,2026-10-03,0,52,[NeurIPS 2026] S²-RL: Sample-Set Dual Reinforcement Learning for Generative Semantic Segmentation Dataset Distillation,https://00why00.github.io/S2RL/
@@ -157502,7 +157502,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1408287516,R_kgDOU_DDHA,chhongzh/lilt,Go,2026-10-07,0,138,An osu!lazer like ui framework for tinygo.,https://chhongzh.github.io/lilt/
 1408289866,R_kgDOU_DMSg,storytold/cadcraft,Rust,2026-10-07,0,9009,"CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
 1408294296,R_kgDOU_DdmA,storytold/deckcraft,Rust,2026-10-07,0,5176,"DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps.",https://getartcraft.com/apps/slidecraft
-1408298020,R_kgDOU_DsJA,ymybxx/tulpa,Python,2026-10-07,0,52,"住在桌面上的 AI 伙伴：会看、会听、会记、会想、会动手。长期记忆 LongMemEval 94% · 任意 Live2D 实时表情 · 一句话 AI 换装 · 主动陪伴。An AI desktop companion that sees, hears, remembers, thinks and acts.",https://github.com/ymybxx/tulpa/releases/latest
+1408298020,R_kgDOU_DsJA,ymybxx/tulpa,Python,2026-10-07,0,55,"住在桌面上的 AI 伙伴：会看、会听、会记、会想、会动手。长期记忆 LongMemEval 94% · 任意 Live2D 实时表情 · 一句话 AI 换装 · 主动陪伴。An AI desktop companion that sees, hears, remembers, thinks and acts.",https://github.com/ymybxx/tulpa/releases/latest
 1408298538,R_kgDOU_DuKg,adept-thu/ActWorld-JEPA,Python,2026-10-07,0,122,Action-conditioned JEPA world models and latent planning. Main deployments for NAVSIM v1/v2 and nuScenes.,https://adept-thu.github.io/ActWorld-JEPA/
 1408300186,R_kgDOU_D0mg,agentthink/visionflow-studio,C#,2026-10-07,0,120,visionflow-studio：面向工业检测的机器视觉低代码平台。110+ 视觉算子拖拽搭流程，AI 助手辅助调参，支持 PLC 与 Modbus 通讯，一键导出 HDevelop 和 C# 源码。,
 1408319007,R_kgDOU_E-Hw,wangyingjie-wyj/hanshuang-pojia-release,,2026-10-07,0,202,寒霜破甲工具 · Windows x64 便携版完整包 (Git LFS),
@@ -158564,7 +158564,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1414394343,R_kgDOVE3x5w,ln-dev7/landing-pages,TypeScript,2026-10-11,0,365,Open-source landing pages with a personality of their own.,https://lp.lndev.me
 1414395169,R_kgDOVE31IQ,TheForgotten69/RimStack,Rust,2026-10-11,0,147,A fast Rimworld Mod Manager written in Rust,https://theforgotten69.github.io/RimStack/
 1414396361,R_kgDOVE35yQ,TemplarServant/BelthasarProject,C,2026-10-11,0,74,"Chrono Trigger (SNES) reimplemented as a native PC game in C, with optional widescreen and 60+ fps. Requires your own copy of the original ROM; no game data is included. Not affiliated with Square En…",
-1414397536,R_kgDOVE3-YA,betterblueblue/blue-editor,TypeScript,2026-10-11,0,53,"不到 3MB 极轻、完全免费开源的本地所见即所得 Markdown 阅读与写作台 (Tauri 2 + Rust + ProseMirror, Win & macOS) / <3MB lightweight local-first WYSIWYG Markdown editor",https://github.com/betterblueblue/blue-editor/releases
+1414397536,R_kgDOVE3-YA,betterblueblue/blue-editor,TypeScript,2026-10-11,0,54,"不到 3MB 极轻、完全免费开源的本地所见即所得 Markdown 阅读与写作台 (Tauri 2 + Rust + ProseMirror, Win & macOS) / <3MB lightweight local-first WYSIWYG Markdown editor",https://github.com/betterblueblue/blue-editor/releases
 1414400848,R_kgDOVE4LUA,1molchuan/CFluxDo,Dart,2026-10-11,0,267,一个 Linux.do 第三方客户端,https://1molchuan.github.io/CFluxDo/
 1414409803,R_kgDOVE4uSw,dinggefei/fridge-eink-display,Python,2026-10-11,0,53,冰箱水墨屏：基于 ESP32-S3、四色水墨屏、微信小程序和 FastAPI 的低功耗开源信息屏,
 1414411327,R_kgDOVE40Pw,eternityspring/ai-explorations,HTML,2026-10-11,0,52,AI 探索笔记：AI 模型实测和可交互 demo · Hands-on tests and interactive demos of AI models,https://eternityspring.github.io/ai-explorations/
@@ -159066,7 +159066,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1415986043,R_kgDOVGY7ew,Zlion-Y/zte-e2631-openwrt,JavaScript,2026-10-12,0,102,"OpenWrt port for the ZTE ZXHN E2631 (Sanechips ZX279128S): overlay, board and host tooling, packaging into the vendor upgrade format, A/B slot rollback, and the working documents. Flashable through t…",
 1415986256,R_kgDOVGY8UA,Clifford-Swartz/peripheral-pretender,Python,2026-10-12,0,57,"Renode digital twin of Microchip dev boards and MikroE Click boards, checked against silicon: live board view, logic-analyzer timeline, fault injection, exact replay, VS Code extension, MCP (personal…",
 1415988763,R_kgDOVGZGGw,ISEKAI-MomoiCore/HDS-Interlude,TypeScript,2026-10-12,0,106,"A time-aware, persistent narrative chat framework for Koishi.",
-1415989803,R_kgDOVGZKKw,Second-Boot/Open-Unleashed,Rust,2026-10-12,0,53,"An open-source reimplementation of the Need for Speed: Porsche Unleashed (2000) game engine in Rust, built for native cross-platform play.",https://boosty.to/fussraider?postsTagsIds=26019529
+1415989803,R_kgDOVGZKKw,Second-Boot/Open-Unleashed,Rust,2026-10-12,0,54,"An open-source reimplementation of the Need for Speed: Porsche Unleashed (2000) game engine in Rust, built for native cross-platform play.",https://boosty.to/fussraider?postsTagsIds=26019529
 1415992886,R_kgDOVGZWNg,tangency-labs/solidcore,Rust,2026-10-12,0,583,"A Rust port of NVIDIA's SMLib B-rep kernel (CAD subset): safe, deterministic, wasm-compatible",https://tangency-labs.github.io/solidcore/
 1415993731,R_kgDOVGZZgw,fluffleswaffles/rapuyama-linux,C,2026-10-12,0,92,A Linux bring-up for the RapuYama hardware platform replacing Symbian at runtime.,https://fluffleswaffles.github.io/rapuyama-linux/
 1416003920,R_kgDOVGaBUA,dguillot-gh/phantom-tracks,C++,2026-10-12,0,168,Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.,
@@ -163158,7 +163158,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1433995891,R_kgDOVXkKcw,snicolast/LostWorldNative,C++,2026-10-26,0,119,"An unofficial, fan-made recompilation of the 1997 arcade game The Lost World.",
 1433998273,R_kgDOVXkTwQ,arterialist/kube32,C++,2026-10-26,0,60,"Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers",
 1433998303,R_kgDOVXkT3w,HuggingMath/TheoremOS,Lean,2026-10-26,0,51,"An AI collaborative Lean 4 theorem-proving workbench from WestlakeNLP (Westlake University) — handling retrieval, lemma decomposition, and independent Lean verification.",https://theoremos.huggingmath.com/
-1434014469,R_kgDOVXlTBQ,JonnyDing/supermimic_AMP,Python,2026-10-26,0,53,,
+1434014469,R_kgDOVXlTBQ,JonnyDing/supermimic_AMP,Python,2026-10-26,0,54,,
 1434017230,R_kgDOVXldzg,Motionsites-AI/claude-skill,Python,2026-10-26,0,3180,"Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites.",https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder
 1434021990,R_kgDOVXlwZg,YuhuaJiang2002/HarnessMM,Python,2026-10-26,0,324,HarnessMM: recursive self-improvement for harness token efficiency,
 1434024108,R_kgDOVXl4rA,margbug01/OpenBar,Go,2026-10-26,0,194,"OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 la…",https://margbug01.github.io/OpenBar/
@@ -164379,7 +164379,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1440638135,R_kgDOVd5ktw,youdidking/NightLine,HTML,2026-10-31,0,108,,
 1440639890,R_kgDOVd5rkg,kvaps/ProsperoWeb,C++,2026-10-31,0,58,"ProsperoWeb: homebrew web browser for PlayStation 5, upstream WebKit (PlayStation port) built with the open ps5-payload-sdk",
 1440640525,R_kgDOVd5uDQ,raylee-ai/lancer,TypeScript,2026-10-31,0,413,Lancer Harness — a local runtime for business agents. Follow tasks in GitTree and review their deliverables in Files.,
-1440644349,R_kgDOVd58_Q,miqdadbadjuber/style-ui,HTML,2026-10-31,0,53,"A curated directory of UI component libraries, design.md generators, and background generators.",https://style.ai.id
+1440644349,R_kgDOVd58_Q,miqdadbadjuber/style-ui,HTML,2026-10-31,0,54,"A curated directory of UI component libraries, design.md generators, and background generators.",https://style.ai.id
 1440648047,R_kgDOVd6Lbw,ifrc-zju/offchain-storage-audit,Python,2026-10-31,0,200,面向分布式加密存储的数据持有与完整性验证，结合认证加密、纠删编码和聚合证明，支持损坏检测与文件恢复。,
 1440649148,R_kgDOVd6PvA,ifrc-zju/state-bound-identity,Python,2026-10-31,0,178,结合链上身份与凭据状态的数字身份验证，实现签名核验、主体绑定、接收方检查和一次性挑战防重放。,
 1440649757,R_kgDOVd6SHQ,ifrc-zju/blockchain-federated-prototypes,Python,2026-10-31,0,127,区块链协作的联邦原型学习，结合语义加权对比学习与原型收缩，通过智能合约校验训练轮次、客户端提交和聚合状态。,
@@ -164537,7 +164537,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1441371680,R_kgDOVemWIA,CubeLink-oss/voltdir,Rust,2026-11-01,0,103,"Read-only Windows disk analysis for AI agents: one call, stable JSON, low memory.",
 1441399251,R_kgDOVeoB0w,TawhidI-602/The-House-of-the-Dead-ReWrithe,C++,2026-11-01,0,190,The House of the Dead: ReWrithe - a rewrite of the arcade game and its 1998 PC port combined,
 1441403534,R_kgDOVeoSjg,DeepExperience/Harness-S,Python,2026-11-01,0,78,,
-1441407410,R_kgDOVeohsg,NamelsMissing/mgu-apps,JavaScript,2026-11-01,0,53,BMW MGU ID7 Apps,
+1441407410,R_kgDOVeohsg,NamelsMissing/mgu-apps,JavaScript,2026-11-01,0,54,BMW MGU ID7 Apps,
 1441423805,R_kgDOVephvQ,cavaleiro-ai/android-optimizer,Python,2026-11-01,0,67,"Claude Code skill that optimizes Android phones over ADB and Fastboot. It asks how far to go first, from reversible tweaks to custom ROMs, root and overclocking. It can also scan and improve the came…",
 1441434221,R_kgDOVeqKbQ,artemnovitckii/claude-animation-skills,HTML,2026-11-01,0,2687,"Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",https://novitckii.com/resources/animation-skills/
 1441441085,R_kgDOVeqlPQ,RustableApp/Rustable,Rust,2026-11-01,0,63,,https://rustable.app
@@ -166936,7 +166936,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1453185861,R_kgDOVp3bRQ,KytheApps/KProxy,,2026-11-10,0,97,"KProxy. Universal tool to work with HTTP, HTTPS & SOCKS5 proxy servers on your Android device.",https://kythee.com/kproxy
 1453189612,R_kgDOVp3p7A,NightFrost42/dsh-compaction-weave,JavaScript,2026-11-10,0,137,"Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continuity, history retrieval, and retries.",https://www.npmjs.com/package/dsh-compaction-weave
 1453192224,R_kgDOVp30IA,lythka/hao,C,2026-11-10,0,371,"Builds macOS 27 (Golden Gate) for Intel Macs. First target: MacBook Pro 13-inch, Mid 2012 (HD 4000). Developer preview.",
-1453214822,R_kgDOVp5MZg,openensemble/onn-4k-pro-2026-unlock-root,Python,2026-11-10,0,53,Guided unlock and root for the 2026 onn 4K Pro (jarvis2). Permanent Magisk 30.7 root verified on Android 14 build 15640252.,https://openensemble.github.io/onn-4k-pro-2026-unlock-root/
+1453214822,R_kgDOVp5MZg,openensemble/onn-4k-pro-2026-unlock-root,Python,2026-11-10,0,54,Guided unlock and root for the 2026 onn 4K Pro (jarvis2). Permanent Magisk 30.7 root verified on Android 14 build 15640252.,https://openensemble.github.io/onn-4k-pro-2026-unlock-root/
 1453218298,R_kgDOVp5Z-g,mtov/AgileSpec,,2026-11-10,0,51,An Agile Workflow for AI-Assisted Software Delivery,
 1453221780,R_kgDOVp5nlA,waifwu/TsukiREbuild,JavaScript,2026-11-10,0,120,"Tsukihime remake decompiled and rebuilt for web, windows and android",https://arcueid.date/
 1453232675,R_kgDOVp6SIw,sokrypton/colabfold-cuda,Cuda,2026-11-10,0,158,"LocalFold's native CUDA ports (AF2, the AF3 lineage, ESMFold2, BioEmu2, RFD4-Proteina) and their training, standalone",
@@ -168538,10 +168538,10 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1463576505,R_kgDOVzxnuQ,skilltoAI/skillto-ai-studio,Python,2026-11-19,0,155,Skillto.ai|个人工作台,
 1463614815,R_kgDOVzz9Xw,chauduyphanvu/obsidian-gizmo,TypeScript,2026-11-19,0,67,Obsidian plugin: a note becomes an app from its hand-typed frontmatter,
 1463617542,R_kgDOVz0IBg,TensorLean/TensorLean,Lean,2026-11-19,0,314,Formal verification framework for GPU kernels at the PTX level.,https://tensorlean.ai
-1463623675,R_kgDOVz0f-w,NurMohammadDuari/ricksclips-animation-skill,JavaScript,2026-11-19,0,53,RicksClips V1.1 — animated true-story Shorts pipeline (three.js + 42 measured gates) with the Bangla Law 11 episode. CC BY 4.0.,https://www.youtube.com/@NurMohammadDuari
+1463623675,R_kgDOVz0f-w,NurMohammadDuari/ricksclips-animation-skill,JavaScript,2026-11-19,0,54,RicksClips V1.1 — animated true-story Shorts pipeline (three.js + 42 measured gates) with the Bangla Law 11 episode. CC BY 4.0.,https://www.youtube.com/@NurMohammadDuari
 1463627913,R_kgDOVz0wiQ,OpenSAE/EverResearch,Python,2026-11-19,0,288,"Give your AI agent the tools to organize, check, and reproduce research projects. Works with Claude Code, Codex, Cursor, Gemini CLI and more.",
 1463628571,R_kgDOVz0zGw,spacestate1/albw-native,C,2026-11-19,0,350,Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included),
-1463632783,R_kgDOVz1Djw,happpsee/frameout-studio,TypeScript,2026-11-19,0,54,"帧外 FRAMEOUT — open-source, local-first AI video canvas. Generate shots with your own API keys, arrange them on an infinite canvas, export MP4. React + Express + Electron.",
+1463632783,R_kgDOVz1Djw,happpsee/frameout-studio,TypeScript,2026-11-19,0,55,"帧外 FRAMEOUT — open-source, local-first AI video canvas. Generate shots with your own API keys, arrange them on an infinite canvas, export MP4. React + Express + Electron.",
 1463638331,R_kgDOVz1ZOw,poisonhs/HGhub-Plugin,JavaScript,2026-11-19,0,648,HGhub 的插件集,
 1463638891,R_kgDOVz1baw,lazyalex616/m01-b01-inner,,2026-11-19,0,131,"【高危】电信光猫预装插件 m01-b01-inner：家庭终端数据实名上报，服务器指令直接执行。上海、浙江两地原件与完整源码。 [HIGH RISK] China Telecom ONT plugin: identity-linked data reporting, server commands executed directly. Originals and full source.",
 1463641719,R_kgDOVz1mdw,BI1BIF/IC-705-Firmware,Python,2026-11-19,0,127,"IC-705 firmware and browser converter | J140 / E140 v1.9.5 | FT8/FT4, APRS maps & APRS-IS (experimental), SSTV, CW, ACARS, DMR/YSF/P25",https://bi1bif.github.io/IC-705-Firmware/
@@ -168653,7 +168653,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1464516709,R_kgDOV0rAZQ,stephancill/ios-keyboard-dictation,Swift,2026-11-19,0,140,iOS custom keyboard that dictates without switching to its app: mic capture via a hidden WKWebView,
 1464520984,R_kgDOV0rRGA,kn0sti/agora-mesh,Rust,2026-11-19,0,52,"Connect coding agents across your machines so they plan together, split the work, and push to separate git branches. Independent community project.",
 1464558618,R_kgDOV0tkGg,alison-xx/octop-bot,Python,2026-11-19,0,340,基于 Octop 的独立 Electron 桌面客户端，支持 Bot 团队协作、灵策云端定时任务和跨设备续聊。,
-1464598310,R_kgDOV0v_Jg,ametrien/Paint-Tool-SAI-pen-pressure-Android,Java,2026-11-19,0,53,"Run PaintTool SAI Ver.2 on Samsung Android tablets with real S Pen pressure, gestures and timelapse. Free and open source.",https://ametrien.github.io/Paint-Tool-SAI-pen-pressure-Android/
+1464598310,R_kgDOV0v_Jg,ametrien/Paint-Tool-SAI-pen-pressure-Android,Java,2026-11-19,0,55,"Run PaintTool SAI Ver.2 on Samsung Android tablets with real S Pen pressure, gestures and timelapse. Free and open source.",https://ametrien.github.io/Paint-Tool-SAI-pen-pressure-Android/
 1464598949,R_kgDOV0wBpQ,jespino/gopgext,Go,2026-11-19,0,92,Build PostgreSQL extensions from Go code with TinyGo,https://jespino.github.io/gopgext
 1464605341,R_kgDOV0wanQ,portingpete/Saros-Recomp,Python,2026-11-19,0,97,Saros running on Windows with AnyPS5. Prologue gameplay and native 1440p movement benchmarks.,https://portingpete.github.io/Saros-Recomp/
 1464625623,R_kgDOV0xp1w,7788dev/PandaTv,TypeScript,2026-11-19,0,1132,【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线,
@@ -168897,7 +168897,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1466307805,R_kgDOV2YU3Q,libracoder/kiri-forge,Rust,2026-11-21,0,83,"The modern image builder for containers. Builds your Dockerfiles up to 30× faster than BuildKit, as one binary with no daemon.",https://runkiri.com/forge
 1466323036,R_kgDOV2ZQXA,Hashem-Al-Ghaili/music-maker,HTML,2026-11-21,0,118,"Stretch strings in the air, give each one an instrument and play them with your fingers, live in the browser through your webcam.",https://hashem-al-ghaili.github.io/music-maker/
 1466325515,R_kgDOV2ZaCw,omonkeyz/xbox-emulator,Rust,2026-11-21,0,1817,Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9),
-1466347077,R_kgDOV2auRQ,LehengTHU/humanize-ml-paper,TeX,2026-11-21,0,54,"Agent skill for writing ML conference papers (ICLR, NeurIPS, ICML) in the style of human-written papers that follow academic conventions.",https://lehengthu.github.io/blog/2026/paper-skill-ai-detection/
+1466347077,R_kgDOV2auRQ,LehengTHU/humanize-ml-paper,TeX,2026-11-21,0,57,"Agent skill for writing ML conference papers (ICLR, NeurIPS, ICML) in the style of human-written papers that follow academic conventions.",https://lehengthu.github.io/blog/2026/paper-skill-ai-detection/
 1466347120,R_kgDOV2aucA,frost-1256/sweet-ime,Rust,2026-11-21,0,130,高速軽量で高精度な日本語IME,
 1466352447,R_kgDOV2bDPw,ReTracedGames/OcarinaVR,C++,2026-11-21,0,69,First-person VR mode for the PC recompilation of the Ocarina of Time remake: your hands are Link's hands (OpenXR). No game files included.,
 1466357776,R_kgDOV2bYEA,Mr-IT1118/CoreBase,C++,2026-11-21,0,142,,
@@ -169747,7 +169747,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1472269397,R_kgDOV8EMVQ,Robert-azevedo-44/wezterm,Rust,2026-11-25,0,330,"Wezterm: GPU-accelerated terminal emulator for Windows 10/11, with split panes, tabbed workspaces, ligature font support and Lua scripting for developers and system administrators.",
 1472281501,R_kgDOV8E7nQ,queryeast42/dynalist,Rust,2026-11-25,0,330,"Dynalist: cross-platform outliner and note-taking workspace for Windows 10/11, with nested bullet lists, item zooming, document bookmarks and keyboard-driven navigation for research writing and proje…",
 1472281503,R_kgDOV8E7nw,silviaford/mindnode-desktop,Rust,2026-11-25,0,324,"Mindnode Desktop: mind mapping and outlining application for Windows 10/11, with visual node canvas, document outline view, focus mode, and iCloud sync for personal brainstorming and project planning.",
-1472281719,R_kgDOV8E8dw,Sensrey/Sensreys-windows-computer-use-pro,Python,2026-11-25,0,53,"High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UIA, Win11 word-level zh-Hans OCR, 0%-occ…",
+1472281719,R_kgDOV8E8dw,Sensrey/Sensreys-windows-computer-use-pro,Python,2026-11-25,0,54,"High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UIA, Win11 word-level zh-Hans OCR, 0%-occ…",
 1472281863,R_kgDOV8E9Bw,saadstepanov/baby-audio-smooth-operator,Rust,2026-11-25,0,325,"Baby Audio Smooth Operator: spectral dynamic processor plugin for Windows 10/11, with spectral ducking, resonance suppression, sidechain filtering and attack and release shaping for studio mixing and…",
 1472281880,R_kgDOV8E9GA,ravimonteiro/unity-hub-6,Rust,2026-11-25,0,329,"Unity Hub 6: Unity project and editor management tool for Windows 10/11, with editor version installs, project templates, license activation and multi-install version switching for indie game develop…",
 1472281921,R_kgDOV8E9QQ,oldclistar94/dassault-abaqus,Rust,2026-11-25,0,329,"Dassault Abaqus: finite element analysis suite for Windows 10/11, with nonlinear structural simulation, explicit dynamics, contact modeling and composite material tools for mechanical and aerospace e…",
@@ -171017,7 +171017,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1476416314,R_kgDOWABTOg,alagappan567/restaurant-premium,,2026-11-29,0,63,"The Wok restaurant & cocktail bar website: screenshots, section prompts, how it was made and pseudocode (no source code)",
 1476444113,R_kgDOWAC_0Q,ragjarik/envy-ast,C++,2026-11-29,0,50,"A professional static analyser for MISRA C:2025 and MISRA C++:2023, with CI-ready reports, a native viewer, and audit-ready compliance evidence.",
 1476462664,R_kgDOWAEISA,oodzchen/rime-desktop,Rust,2026-11-29,0,174,裘钟 — 跨平台图形化管理 Rime 输入法配置,
-1476468715,R_kgDOWAEf6w,neverclover/volta-forever-win,Rust,2026-11-29,0,54,Native Windows x86_64 port of nbald/volta-forever (CUDA 13 compatibility layer for NVIDIA Tesla V100 / sm_70 on Windows),
+1476468715,R_kgDOWAEf6w,neverclover/volta-forever-win,Rust,2026-11-29,0,55,Native Windows x86_64 port of nbald/volta-forever (CUDA 13 compatibility layer for NVIDIA Tesla V100 / sm_70 on Windows),
 1476471296,R_kgDOWAEqAA,aL1-robot/terrain3d_scatter,C++,2026-11-29,0,132,Short Demo,https://www.youtube.com/watch?v=2tz4V3_g2u4
 1476475089,R_kgDOWAE40Q,xy-tuoren/agy-family,JavaScript,2026-11-29,0,100,Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不传隐私，支持 Cloudflare 免费部署与 Docker | Fair-use board and quota guard,
 1476475265,R_kgDOWAE5gQ,LumiMod/Luminol,C,2026-11-29,0,322,Modular firmware & plugin suite for unlocking and enhancing the LUMIX DC-S5(D).,
@@ -171145,7 +171145,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1477575842,R_kgDOWBIEog,towardsyoung/LiveStudio-Live,JavaScript,2026-11-30,0,116,一套下载启动就能开播的本地直播互动工作台，采用切片式视频调度直播方案，支持抖音互动调试、素材插播与 9:16 竖屏输出。,
 1477576413,R_kgDOWBIG3Q,AllWorldIT/omp-pilot,TypeScript,2026-11-30,0,241,"OMP Pilot brings your Oh-My-Pi sessions into VS Code, using the models and tools you’ve configured in OMP. Send it a failing test’s output from the terminal, leave it working on your SSH host, and re…",
 1477576675,R_kgDOWBIH4w,dqev/rustorizer,Rust,2026-11-30,0,475,Rust based PNG to SVG Vectorizer,https://rustorizer.devc.in/
-1477578875,R_kgDOWBIQew,Allen-Lofy/GeoSketch,Swift,2026-11-30,0,53,,
+1477578875,R_kgDOWBIQew,Allen-Lofy/GeoSketch,Swift,2026-11-30,0,54,,
 1477584906,R_kgDOWBIoCg,jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide,,2026-11-30,0,87,"Microsoft Security recently detailed how threat actors are abusing the ARTEX agentic AI pentesting framework—reminding security engineers and builders running red-team tools, browser agents, and thir…",https://app.coregold.io/signup?invite_code=ADvlj9b
 1477587485,R_kgDOWBIyHQ,SHAILAB-IPEC/EZCAM,,2026-11-30,0,142,"EZCAM: Data, Benchmark, and Policy for Embodied Photography",
 1477593627,R_kgDOWBJKGw,op7418/guizang-audio-drama-skill,HTML,2026-11-30,0,73,歸藏 Audio Drama Skill：把 AI 生成的多人广播剧（如 SeedAudio）配成带插画、完整字幕和提示词展示的视频。只用即梦图像模型出静态图，运动和特效由 HyperFrames 代码驱动，5 分钟约 324 积分，是视频模型的几十分之一。Agent skill for Claude Code / Codex / Devin that turns an AI audio dra…,
@@ -172093,7 +172093,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1484210442,R_kgDOWHdBCg,ttom795/Fallout_Android,C,2026-12-05,0,124,A static recompilation of Fallout 3 (2008) and Fallout: New Vegas (2010) for Android devices.,
 1484215189,R_kgDOWHdTlQ,s045pd/fov-maker,JavaScript,2026-12-05,0,59,,
 1484249279,R_kgDOWHfYvw,yanstd888/9routerx-vscode,TypeScript,2026-12-05,0,65,"9RouterX VS Code extension - model picker, status bar, dashboard link",https://github.com/yanstd888/9routerx
-1484250052,R_kgDOWHfbxA,729-chazi/web-ai-local-mcp,Python,2026-12-05,0,54,"Zero-domain Streamable HTTP MCP bridge for Web AI (Gemini / ChatGPT / etc.) -> local Mac development, Antigravity skills, async commands, and multi-session live diff monitor",
+1484250052,R_kgDOWHfbxA,729-chazi/web-ai-local-mcp,Python,2026-12-05,0,57,"Zero-domain Streamable HTTP MCP bridge for Web AI (Gemini / ChatGPT / etc.) -> local Mac development, Antigravity skills, async commands, and multi-session live diff monitor",
 1484281567,R_kgDOWHhW3w,MiaM1ku/uu-enhance-android,Java,2026-12-05,0,275,UU远程（com.netease.uuremote）会员能力解锁 · LSPosed 模块 + LSPatch 独立运行版（libxposed API 102）,
 1484305484,R_kgDOWHi0TA,DrCintas/quantum-safe,Python,2026-12-05,0,324,"Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
 1484319091,R_kgDOWHjpcw,MaxInGaussian/all-in-1-swarm,JavaScript,2026-12-05,0,111,"Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter…",
@@ -172111,7 +172111,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1484365786,R_kgDOWHmf2g,MiniMax-AI/MFlashKV,C++,2026-12-05,0,3176,,
 1484381309,R_kgDOWHncfQ,MieMieeeee/ComfyUI-Mie-Tela,Python,2026-12-05,0,127,"Generate MiniMax H3 images and video with audio in ComfyUI via Tela. Supports FL2VA, Ref2VA, acceleration LoRAs, and two-stage AV Latent upscaling.",
 1484383874,R_kgDOWHnmgg,emo-xiaoyu/Phasor,TypeScript,2026-12-05,0,146,,
-1484393048,R_kgDOWHoKWA,AlphaNoxLuna/herdr-deck,JavaScript,2026-12-05,0,53,,
+1484393048,R_kgDOWHoKWA,AlphaNoxLuna/herdr-deck,JavaScript,2026-12-05,0,54,,
 1484407330,R_kgDOWHpCIg,ibi6/macdesk,Rust,2026-12-05,0,84,"Lightweight liquid-glass desktop shell & productivity suite for Windows 10/11 (Dock, Dynamic Island, Menu Bar, Launchpad & Desktop Widgets)",
 1484412735,R_kgDOWHpXPw,hooosberg/SOP.md,Python,2026-12-05,0,88,A plain-text workflow contract and bounded time-decaying routing specification for multi-step AI agent operations.,https://hooosberg.com/sop/
 1484441091,R_kgDOWHrGAw,wannexus/uu-enhance-mac,Python,2026-12-05,0,53,网易 UU远程 macOS 客户端本地增强：dylib 注入、离线 Mach-O 补丁、会员权益行为研究（本地 MITM）,
@@ -172151,7 +172151,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1484713433,R_kgDOWH7t2Q,vfjoo888/SuperTreasure,C++,2026-12-05,0,79,A static recompilation of Toad Treasure Tracker for the original Nintendo Switch,
 1484715737,R_kgDOWH722Q,FershAni/ByeByeDPI-Plus,C,2026-12-05,0,113,"Local rootless DPI bypass for Android (ByeDPIAndroid fork) with built-in Telegram WS proxy, resilient DoH, and Material 3 customization",https://t.me/byebyedpi_plus_news
 1484721651,R_kgDOWH8N8w,liangdabiao/glm-image-skills,Python,2026-12-05,0,245,深度复刻图片风格：给 GLM 等视觉大模型的两个看图 Skill：照片视觉身份证（一张图 → 16:9 可视化分析板）+ 图片风格蒸馏（参考图 → 可复用的中文提示词清单板 + 风格档案）。模型看图，脚本画板。,https://agents.liangdabiao.com/
-1484727166,R_kgDOWH8jfg,joeseesun/qiaomu-3d,Python,2026-12-05,0,53,用内置的 Forma 引擎（纯 Rust 无头 3D 建模，原生 + WASM，已打包，无需安装 Blender）把一句话描述变成水密 3D 模型：参数化建模、自动水密校验、4 视图 PNG 渲染、导出 GLB/STL/3MF/STEP/OBJ/SVG 图纸，并一键生成可拖动旋转的 3D 网页。 触发：用户说 做个 3D 模型、建模、生成 3D、3D 打印零件、画个齿轮/外壳/支架/螺栓/杯子/…,
+1484727166,R_kgDOWH8jfg,joeseesun/qiaomu-3d,Python,2026-12-05,0,54,用内置的 Forma 引擎（纯 Rust 无头 3D 建模，原生 + WASM，已打包，无需安装 Blender）把一句话描述变成水密 3D 模型：参数化建模、自动水密校验、4 视图 PNG 渲染、导出 GLB/STL/3MF/STEP/OBJ/SVG 图纸，并一键生成可拖动旋转的 3D 网页。 触发：用户说 做个 3D 模型、建模、生成 3D、3D 打印零件、画个齿轮/外壳/支架/螺栓/杯子/…,
 1484743156,R_kgDOWH9h9A,Covex-Code/covex-neuron,Python,2026-12-05,0,3471,"Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
 1484749900,R_kgDOWH98TA,AndrewQng/DynamicRust,Rust,2026-12-05,0,140,"100% Pure Native Rust Liquid Glass Dynamic Island for Windows, macOS & Linux — Live Synced Lyrics, 0% Idle CPU, 240Hz–360Hz+",
 1484750421,R_kgDOWH9-VQ,dreadcraftteam/left4dead2_src,C++,2026-12-05,0,83,Leaked source code of L4D engine branch,
@@ -172346,7 +172346,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1486394616,R_kgDOWJiU-A,atoonk/teraplane,Go,2026-12-07,0,115,"A programmable data plane, written in Go",https://teraplane.mintlify.site
 1486402642,R_kgDOWJi0Ug,Paragon-Tweaks/moonlight-obs,C++,2026-12-07,0,88,"Native low-latency Moonlight / Sunshine source plugin for OBS Studio (~3 ms LAN delay, no capture card), by Paragon Tweaks",https://paragontweaks.net
 1486410064,R_kgDOWJjRUA,PHUMWIWAT/3d-inflate,Python,2026-12-07,0,77,"AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle ef…",
-1486418086,R_kgDOWJjwpg,Enntity/sparklive,Python,2026-12-07,0,53,SparkLive — Open-source real-time voice & video avatar stack powered by Glitter on NVIDIA DGX Spark (GB10),
+1486418086,R_kgDOWJjwpg,Enntity/sparklive,Python,2026-12-07,0,54,SparkLive — Open-source real-time voice & video avatar stack powered by Glitter on NVIDIA DGX Spark (GB10),
 1486428561,R_kgDOWJkZkQ,Justin-sky/experience-engine-skill,PowerShell,2026-12-07,0,219,"The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
 1486442771,R_kgDOWJlREw,PelagionRobotics/pelagion-quantum-handshake,Python,2026-12-07,0,49,"Verify your migration to hybrid post-quantum TLS (X25519MLKEM768): scan source, test your own client in pytest, probe endpoints, detect NGINX drift and count hybrid vs classical traffic.",https://pelagionrobotics.github.io/pelagion-quantum-handshake/
 1486443103,R_kgDOWJlSXw,rkttu/humanizer-ko,,2026-12-07,0,62,Humanizer 한국어판 · 한국어 문장을 자연스럽게 다듬는 에이전트 스킬,
@@ -172457,7 +172457,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1486969799,R_kgDOWKFbxw,AbjurerGlide/canva-AI-2026-for-windows,Python,2026-12-07,0,156,How to get canva 2026,
 1486971681,R_kgDOWKFjIQ,righrasliastif1987/quadsmith,,2026-12-07,0,696,"<p align=""center""<img src=""docs/banner.png"" alt=""Quadsmith banner"" width=""100%""</p",
 1486992090,R_kgDOWKGy2g,whalegirl12/whale_girl,JavaScript,2026-12-07,0,58,鲸鲸 Whale Girl Windows 桌面端,
-1486993586,R_kgDOWKG4sg,DocWorkBox/vibe-coding-wand,TypeScript,2026-12-07,0,53,"Turn a Sogou Teemo Dictionary Pen S10 (TR205 / RK3326) into an Antigravity Vibe Coding Wand + 120fps optical pen mouse + Pet HUD (Windows & macOS, with guided setup Skill)",
+1486993586,R_kgDOWKG4sg,DocWorkBox/vibe-coding-wand,TypeScript,2026-12-07,0,56,"Turn a Sogou Teemo Dictionary Pen S10 (TR205 / RK3326) into an Antigravity Vibe Coding Wand + 120fps optical pen mouse + Pet HUD (Windows & macOS, with guided setup Skill)",
 1486994364,R_kgDOWKG7vA,juzinailao/XMGO,Dart,2026-12-07,0,272,XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书,
 1486998043,R_kgDOWKHKGw,wrong-nebula/tinyNeDO,JavaScript,2026-12-07,0,403,"60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",https://wrong-nebula.github.io/tinyNeDO/
 1486999040,R_kgDOWKHOAA,11wonder/poe2-foundry,Python,2026-12-07,0,127,P2F (PoE2 Foundry) — Local-first Domain Agent Harness & Offline Atlas for Path of Exile 2,
@@ -172627,7 +172627,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1487946340,R_kgDOWLBCZA,sandbox-technologies/radius,TypeScript,2026-12-08,0,65,The super-app for work.,https://radius.computer
 1487978985,R_kgDOWLDB6Q,Modmee/modmee-character-editor,C++,2026-12-08,0,97,"In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
 1487980371,R_kgDOWLDHUw,uamphome/ikea_kallsup_voice_assistant,C++,2026-12-08,0,93,Turn the Ikea Kallsup into a voice assistant for Home Assistant with ESPHome,
-1487990326,R_kgDOWLDuNg,jiaguoliang2022/guoapp,Dart,2026-12-08,0,53,Flutter 多端影视客户端（个人构建，去私有模块依赖）,
+1487990326,R_kgDOWLDuNg,jiaguoliang2022/guoapp,Dart,2026-12-08,0,54,Flutter 多端影视客户端（个人构建，去私有模块依赖）,
 1488006110,R_kgDOWLEr3g,MassLab-SII/WorldAAKit,Python,2026-12-08,0,222,"WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",https://worldaa.sii.sh.cn/
 1488019518,R_kgDOWLFgPg,skalolfira1981/unfoldry-uv,,2026-12-08,0,124,"UV toolkit for Blender: smart seams, one-click UV unwrap, checker maps, texel density and UV island packing in one sidebar tab for clean, game-ready UV layouts.",
 1488021844,R_kgDOWLFpVA,jcpsimmons/refusal-dimmer,Python,2026-12-08,0,55,Switch off refusals in Gemma 4 12B at runtime with one 15 KB vector and a forward hook. Zero weights changed.,
@@ -172648,7 +172648,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1488096929,R_kgDOWLKOoQ,richardsondx/lean-canadian-law,Lean,2026-12-08,0,278,"Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
 1488118673,R_kgDOWLLjkQ,awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide,,2026-12-08,0,76,据路透社报道，英伟达、微软与 OpenAI 联合组建跨平台 AI 智能体数据互通联盟，Notion 率先加入——深度拆解在多平台智能体跨软件自动调用、同步上下文时，开发者与团队怎么用 CoreGold 虚拟卡 做好多账号分卡隔离与支出封顶。,https://app.coregold.io/signup?invite_code=ADvlj9b
 1488119324,R_kgDOWLLmHA,alexguale0508/LARP-SpotifyRadio,C++,2026-12-08,0,53,"An immersive in-game radio mod featuring Spotify, YouTube Music, local music, real-time native metadata, spatial audio, headphones and portable radios. Supports ViceHook and VISE.",
-1488120071,R_kgDOWLLpBw,Amamiya23/Lilt,Go,2026-12-08,0,54,基于 MyGo 的 QQ音乐,
+1488120071,R_kgDOWLLpBw,Amamiya23/Lilt,Go,2026-12-08,0,57,基于 MyGo 的 QQ音乐,
 1488124732,R_kgDOWLL7PA,ciotamarno1971/sinewly-rig,,2026-12-08,0,111,"Auto-rig add-on for Blender: one-click humanoid and quadruped rigs, bone placement guides, automatic weight painting, IK/FK switching, control shapes and game-ready rig export.",
 1488124739,R_kgDOWLL7Qw,ciotamarno1971/plinthwise-print,,2026-12-08,0,110,"Plinthwise print: a 3D printing add-on for Blender. Check manifold, overhangs and wall thickness, auto orient, add tree supports, hollow with drain holes, export 3MF/STL.",
 1488125351,R_kgDOWLL9pw,ciotamarno1971/kelvara-light,,2026-12-08,0,104,"Lighting studio add-on for Blender: manage every light from one list, set color by Kelvin temperature, apply studio and daylight presets, switch HDRI and sky, mix light groups and place highlights wi…",
@@ -172731,7 +172731,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1488556554,R_kgDOWLmSCg,ThinkOffApp/tensorfold-iphone,Swift,2026-12-08,0,396,TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.,
 1488596393,R_kgDOWLotqQ,Kuberwastaken/leanvidhan,Lean,2026-12-08,0,235,The Indian Constitution Lean Formalisation Project,https://leanvidhan.kuber.studio/
 1488610675,R_kgDOWLplcw,anomalyco/baku,Rust,2026-12-08,0,523,"Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-1488634389,R_kgDOWLrCFQ,NaiDao233/Flow-PCManager-1.1,PowerShell,2026-12-08,0,54,流光 · FLOW 1.1 — 面向非官方 Windows 设备的华为电脑管家兼容性研究与体验增强开源底座,
+1488634389,R_kgDOWLrCFQ,NaiDao233/Flow-PCManager-1.1,PowerShell,2026-12-08,0,57,流光 · FLOW 1.1 — 面向非官方 Windows 设备的华为电脑管家兼容性研究与体验增强开源底座,
 1488655978,R_kgDOWLsWag,Savagepakind/tcs-nqt-coding-practice-platform,Go,2026-12-08,0,83,"TCS NQT Coding Practice Platform is an interactive interview preparation portal featuring algorithmic challenges, mock tests, and automated code evaluation for technical hiring exams. Students and jo…",
 1488728964,R_kgDOWLwzhA,AFangTeam/TriBody-Agents,Python,2026-12-08,0,236,Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。,
 1488772328,R_kgDOWLzc6A,AgentExams/OlympicBench,TypeScript,2026-12-08,0,74,"OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",https://olympicbench.com
@@ -172776,7 +172776,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1488865186,R_kgDOWL5Hog,BorderClimberCrane/pubg-stutter-fix,CSS,2026-12-08,0,86,"PUBG Stutter Fix is an offline Windows tool for PUBG Stutter: shader cache cleanup, config optimizer, frametime logger, saved locally on your PC.",https://borderclimbercrane.github.io/pubg-stutter-fix/
 1488865349,R_kgDOWL5IRQ,shapeassociatewatch/dota-2-replay-analyzer,CSS,2026-12-08,0,86,"DOTA 2 Replay Analyzer is an offline Windows tool for DOTA 2 Replay Analyzer: local .dem parsing, item timings, death map, saved locally on your PC.",https://shapeassociatewatch.github.io/dota-2-replay-analyzer/
 1488880553,R_kgDOWL6DqQ,Armyvyapassage/tarkov-spt-manager-2,CSS,2026-12-08,0,86,"Tarkov Spt Manager is an offline Windows tool for Tarkov Spt: Saved profiles, Quick restore, Comparison view, saved locally on your PC.",https://armyvyapassage.github.io/tarkov-spt-manager-2/
-1488890487,R_kgDOWL6qdw,ChalynAI/test1.0,,2026-12-08,0,54,,
+1488890487,R_kgDOWL6qdw,ChalynAI/test1.0,,2026-12-08,0,55,,
 1488892326,R_kgDOWL6xpg,EndOceanShield/rainbow-six-siege-callout-2,CSS,2026-12-08,0,86,"Rainbow Six Siege Callout is an offline Windows tool for Rainbow Six Siege Callout: map flashcards, exam mode, progress, saved locally on your PC.",https://endoceanshield.github.io/rainbow-six-siege-callout-2/
 1488898366,R_kgDOWL7JPg,TunaZpxv/GlepPaper,,2026-12-08,0,60,Power-aware wallpaper for macOS — switches your wallpaper the instant your power state changes,
 1488905686,R_kgDOWL7l1g,Supermedo/gowc-pc,C++,2026-12-08,0,211,"Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",https://www.supermedo.com/
@@ -172785,7 +172785,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1488912107,R_kgDOWL7-6w,kunaiss/GTA-6-Custom-Radio-Station,C++,2026-12-08,0,65,"Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
 1488914445,R_kgDOWL8IDQ,coalwalkercutters/wallpaper-engine-playlist-manager,CSS,2026-12-08,0,86,"Wallpaper Engine Playlist Manager is an offline Windows tool for Wallpaper Engine Playlist: playlists, tags, import and export, saved locally on your PC.",https://coalwalkercutters.github.io/wallpaper-engine-playlist-manager/
 1488916420,R_kgDOWL8PxA,heuv-technologies/graviola-skills,,2026-12-08,0,112,"Official Graviola workflows for fundraising, go-to-market, and hiring",https://graviola.dev/
-1488917374,R_kgDOWL8Tfg,drakebrodsky/cinder,JavaScript,2026-12-08,0,54,"Self-hosted glassmorphic web browser in React and Framer Motion featuring customizable themes, session restore, and Epoxy/Libcurl routing over Wisp.",
+1488917374,R_kgDOWL8Tfg,drakebrodsky/cinder,JavaScript,2026-12-08,0,55,"Self-hosted glassmorphic web browser in React and Framer Motion featuring customizable themes, session restore, and Epoxy/Libcurl routing over Wisp.",
 1488920164,R_kgDOWL8eZA,HornParakeet/dead-by-daylight-perk-planner,CSS,2026-12-08,0,86,"Dead By Daylight Perk Planner is an offline Windows tool for Dead By Daylight Perk: perk selection, teachable checks, presets, saved locally on your PC.",https://hornparakeet.github.io/dead-by-daylight-perk-planner/
 1488922722,R_kgDOWL8oYg,Rectanglevanmanor84/dead-by-daylight-build-tracker,CSS,2026-12-08,0,86,"Dead By Daylight Build Tracker is an offline Windows tool for Dead By Daylight Build: loadout log, match results, killer stats, saved locally on your PC.",https://rectanglevanmanor84.github.io/dead-by-daylight-build-tracker/
 1488923865,R_kgDOWL8s2Q,FragmentStoryDivider/rainbow-six-siege-sensitivity-converter,CSS,2026-12-08,0,86,"Rainbow Six Siege Sensitivity Converter is an offline Windows tool for Rainbow Six Siege Sensitivity Converter: cross-game conversion, DPI and FOV",https://fragmentstorydivider.github.io/rainbow-six-siege-sensitivity-converter/
@@ -172939,7 +172939,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1489865387,R_kgDOWM2Kqw,marselnenaj/tachyon,Rust,2026-12-09,0,383,"A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
 1489873245,R_kgDOWM2pXQ,web-casa/updatetls,HTML,2026-12-09,0,51,"Free, open-source Post-Quantum TLS observatory & static Go 1.27 offline Linux audit probe (ML-KEM, SSH KEXINIT, PostgreSQL TLS, CycloneDX 1.6 CBOM)",https://updatetls.com/
 1489877704,R_kgDOWM26yA,entitydeputygateway/motionsource-android-controller,Rust,2026-12-09,0,62,MotionSource Android Controller is a network telemetry utility that streams real-time accelerometer and gyroscope sensor data from Android smartphones to PC emulators over Wi-Fi. Gamers use this tool…,
-1489886170,R_kgDOWM3b2g,pierridotite/web-agent-testers,TypeScript,2026-12-09,0,54,"AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+1489886170,R_kgDOWM3b2g,pierridotite/web-agent-testers,TypeScript,2026-12-09,0,57,"AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
 1489890511,R_kgDOWM3szw,tiann/iDroid,C++,2026-12-09,0,12222,Open an app. You're in iOS.,https://idroid.run/
 1489912742,R_kgDOWM5Dpg,rhythmbutlersnap/dank-memer-auto-farm,Go,2026-12-09,0,50,"Dank Memer Auto Farm is an automation utility designed to execute repetitive currency-grinding commands, respond to mini-games, and manage inventory items for the Dank Memer Discord bot. Players and…",
 1489916287,R_kgDOWM5Rfw,Manevoappraise/TanStack-AI-SDK,,2026-12-09,0,116,"TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
@@ -173263,7 +173263,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1490996190,R_kgDOWN7L3g,mmm289/GPS-trajectory-studio,Python,2026-12-10,0,70,Windows ↔ Android 双端 GPS 轨迹注入工具：PC 端绘制与回放轨迹，经 ADB 实时注入 Android 定位系统，免 root，支持 GPX 导入与多设备并行注入。,https://mmm289.github.io/GPS-trajectory-studio/
 1491020673,R_kgDOWN8rgQ,hg552/magpie-armor,JavaScript,2026-12-10,0,64,"Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",https://www.npmjs.com/package/@maimaimai/opencode-armor-auth
 1491026340,R_kgDOWN9BpA,redai-studio/RedRSI-Serve,Python,2026-12-10,0,70,"A Trustworthy, Hot-Swappable, and Self-Evolving Multi-Agent RSI System for Production LLM Inference Serving",
-1491027792,R_kgDOWN9HUA,10291124jcjc-dotcom/flow-live-wallpaper-skill,Python,2026-12-10,0,53,"Antigravity Skill: Automate 1080p/4K silent seamless live wallpapers with Google Flow, 12 paired image + locked-camera micro-motion templates, and FFmpeg looping",
+1491027792,R_kgDOWN9HUA,10291124jcjc-dotcom/flow-live-wallpaper-skill,Python,2026-12-10,0,52,"Antigravity Skill: Automate 1080p/4K silent seamless live wallpapers with Google Flow, 12 paired image + locked-camera micro-motion templates, and FFmpeg looping",
 1491044201,R_kgDOWN-HaQ,TuDouPn/LiquidGlass-Vue,TypeScript,2026-12-10,0,75,"Open-source Liquid Glass components for Vue 3 with real-time WebGL2 refraction, chromatic dispersion, and spring-driven interactions.",https://www.shenduzhiyou.com/
 1491065997,R_kgDOWN_cjQ,seek0999v2/Polaris,JavaScript,2026-12-10,0,682,"Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",https://seek0999v2.github.io/Polaris/
 1491069068,R_kgDOWN_ojA,LuciusChen/hopiris,Swift,2026-12-10,0,81,"A native macOS menu bar companion for sing-box. Inspect connections and Tailscale paths, switch outbounds, and monitor traffic.",
@@ -173358,7 +173358,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1492103577,R_kgDOWO-xmQ,Nbill27/Stikman-3D,Python,2026-12-11,0,89,stick-figure story Shorts kit v3 (Blender EEVEE),
 1492144575,R_kgDOWPBRvw,l2922622120-sys/urban-female-character-card-agent,,2026-12-11,0,54,都市半写实3D漫剧女性角色卡 · Agent通用提示词 v2.0,
 1492178819,R_kgDOWPDXgw,ACE-Music/ACE-Music-V1-Flash,Python,2026-12-11,0,2191,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",https://acemusic.ai
-1492181881,R_kgDOWPDjeQ,BacklaneSP/Backlane,C++,2026-12-11,0,53,SilverPalace plugin framework. 白银之城插件框架,
+1492181881,R_kgDOWPDjeQ,BacklaneSP/Backlane,C++,2026-12-11,0,57,SilverPalace plugin framework. 白银之城插件框架,
 1492197523,R_kgDOWPEgkw,letaidowaht/threads-themes,JavaScript,2026-12-11,0,191,For work.,
 1492222512,R_kgDOWPGCMA,dr34mhacks/NemesIIS-CVE-2026-142748-POC,Python,2026-12-11,0,68,"Working CVE-2026-142748 exploit - Pre-auth RCE in IIS/ASP.NET. WAF bypass, batch scanning, interactive shell. Drops you straight into IIS AppPool.",
 1492224522,R_kgDOWPGKCg,Intelfy-Co/virality-skills,Python,2026-12-11,0,314,"Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
@@ -173498,7 +173498,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1494446257,R_kgDOWRNwsQ,wisp17-afk/magpie-window-upscaler,HLSL,2026-12-12,0,66,"Free Windows 10/11 window upscaler with FSR, Anime4K, HLSL shaders and real-time screen scaling.",
 1494451080,R_kgDOWRODiA,tilt74/windows-timer-resolution,C++,2026-12-12,0,52,Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision in C++.,
 1494451797,R_kgDOWROGVQ,veda72/rawaccel-windows,C#,2026-12-12,0,61,"Windows kernel-mode mouse acceleration driver with customizable curves, sensitivity controls, and real-time input graphs.",
-1494452899,R_kgDOWROKow,Loop16-art/specialk-windows-game-mod-framework,C++,2026-12-12,0,54,"Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
+1494452899,R_kgDOWROKow,Loop16-art/specialk-windows-game-mod-framework,C++,2026-12-12,0,65,"Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
 1494454281,R_kgDOWROQCQ,teakcode5699/reshade-post-processing,C++,2026-12-12,0,75,"Windows post-processing injector for games and video software with custom shaders, graphics APIs and add-on support.",
 1494455372,R_kgDOWROUTA,flux1811/universal-x86-tuning-utility,HLSL,2026-12-12,0,68,"Open-source Windows CPU and GPU tuning utility for AMD Ryzen, Intel processors, undervolting and power management.",
 1494457208,R_kgDOWRObeA,Vigil090/obs-studio,C,2026-12-12,0,59,"Free open-source Windows software for live streaming, screen capture, video recording and real-time video mixing.",
