@@ -285,7 +285,7 @@ item,repo_id,created,points,comments,title
 50836197,438384984,2026-12-10,1,0,"Smaller, agent-first Hono v5.0.0"
 50836516,1488329923,2026-12-10,1,0,Awesome-Claude-trading: Curated list of Claude trading resources
 50836975,809475352,2026-12-10,1,0,macOS Inside a Docker Container
-50837516,1488556006,2026-12-10,762,109,Qwen-SVG
+50837516,1488556006,2026-12-10,763,109,Qwen-SVG
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
@@ -332,7 +332,7 @@ item,repo_id,created,points,comments,title
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,408,126,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,408,127,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
 50864434,1422773789,2026-12-12,231,148,"Show HN: Building a peer to peer ""internet"""
@@ -360,7 +360,7 @@ item,repo_id,created,points,comments,title
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
 50871770,1398086162,2026-12-13,11,2,Replacement for Adobe Acrobat Pro
 50872790,1169269856,2026-12-13,8,0,HimitsuShell: Compile bash scripts to self contained obfuscated executables
-50872936,1471593203,2026-12-13,175,144,RScode: A VSCode Clone in Rust
+50872936,1471593203,2026-12-13,175,145,RScode: A VSCode Clone in Rust
 50873193,1130564872,2026-12-13,3,0,Koala73/worldmonitor: Open-source real-time global intelligence dashboard
 50873460,10879376,2026-12-13,5,0,GZDoom Repo Archived
 50874344,1492178819,2026-12-13,41,65,Ace Music V1 Flash: Local open weight text to song
@@ -368,17 +368,18 @@ item,repo_id,created,points,comments,title
 50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,5,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
 50876654,1448948156,2026-12-13,4,3,"Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace"
-50876782,1414466549,2026-12-13,269,41,Deterministic BitTorrent Infohashes for Open-Weight Models
+50876782,1414466549,2026-12-13,273,41,Deterministic BitTorrent Infohashes for Open-Weight Models
 50877560,1490094159,2026-12-13,2,0,Show HN: Sproutd – run Workers apps on your own server compiled to native code
 50877580,1161958643,2026-12-13,1,0,Agent-desktop: Computer use for AI agents
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
-50881180,1476781165,2026-12-13,134,50,Native macOS on OnePlus Pad 2 Pro
-50881261,1157171418,2026-12-13,2,0,"OMLX, Apple-optimized LLM inference"
+50881180,1476781165,2026-12-13,150,55,Native macOS on OnePlus Pad 2 Pro
+50881261,1157171418,2026-12-13,3,0,"OMLX, Apple-optimized LLM inference"
 50883014,1435996540,2026-12-13,2,0,A Rex-Native Neovim front end built in Zig
 50883030,1494260362,2026-12-13,2,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
-50884028,1182162835,2026-12-14,8,3,Show HN: A robot that physically operate an iPhone
+50884028,1182162835,2026-12-14,14,8,Show HN: A robot that physically operate an iPhone
 50884177,1471422729,2026-12-14,1,0,Bare-metal LLM inference at 105 tok/s from UEFI on RTX 3090 without OS or CUDA
 50884232,1471422729,2026-12-14,3,0,AI OS running Qwen4-35B-A3B on a bootable flash disk
 50884637,1481116531,2026-12-14,1,0,Pure-Rust 3D modeling engine for AI agents
+50884888,36648301,2026-12-14,2,0,"OpenShot 4.3 brings full Vulkan GPU pipeline, up to 71x faster effects"
