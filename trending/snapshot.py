@@ -4,6 +4,8 @@ A snapshot is labelled with the day that has just ended. Days end at 08:00 UTC
 (store.DAY_ENDS_UTC_HOUR), so the job should run shortly after that. It is resumable: a second run only fetches the
 repositories the first run did not reach.
 """
+from concurrent.futures import ThreadPoolExecutor
+
 from . import store
 from .github import RateLimited
 
@@ -11,6 +13,9 @@ BATCH = 100  # GitHub's limit on one nodes() lookup
 # One request may carry several lookups and still costs a single point of the
 # hourly GraphQL quota, so the snapshot reads this many repositories at a time.
 SNAPSHOT_BATCH = 300
+# Requests in flight at once. Reading everything quickly keeps every total close
+# to the end of the day; four at a time stays well inside GitHub's limits.
+WORKERS = 4
 FIELDS = """... on Repository {
       id databaseId nameWithOwner stargazerCount forkCount isArchived isPrivate
       createdAt description homepageUrl primaryLanguage { name }
@@ -54,20 +59,32 @@ def snapshot(client, data, day=None, log=print):
     todo = [r for r in repos.values() if r.id not in snap]
     gone = 0
     complete = True
-    try:
-        for start in range(0, len(todo), SNAPSHOT_BATCH):
-            batch = todo[start:start + SNAPSHOT_BATCH]
-            nodes = fetch(client, [r.node_id for r in batch])
+    batches = [todo[start:start + SNAPSHOT_BATCH] for start in range(0, len(todo), SNAPSHOT_BATCH)]
+    stop = False
+
+    def read(batch):
+        if stop:
+            return None
+        try:
+            return fetch(client, [r.node_id for r in batch])
+        except RateLimited:
+            return None
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for count, (batch, nodes) in enumerate(zip(batches, pool.map(read, batches))):
+            if nodes is None:
+                stop = True  # the batches still queued return at once
+                complete = False
+                continue
             for repo, node in zip(batch, nodes):
                 if not node or node.get("isPrivate") or "stargazerCount" not in node:
                     gone += 1  # deleted or made private: keep its history, stop updating
                     continue
                 apply(repo, node)
                 snap[repo.id] = (node["stargazerCount"], node["forkCount"])
-            if start % (SNAPSHOT_BATCH * 20) == 0:
+            if count % 20 == 0:
                 log(f"snapshot {day}: {len(snap)}/{len(repos)}")
-    except RateLimited:
-        complete = False
+    if not complete:
         log("rate limit reached; the next run will finish this snapshot")
     store.save_snapshot(data, day, snap)
     store.save_repos(data, repos)

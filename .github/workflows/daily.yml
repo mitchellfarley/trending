@@ -8,11 +8,6 @@ on:
     - cron: "10 8 * * *"
     - cron: "40 9 * * *"
   workflow_dispatch:
-    inputs:
-      sweep:
-        description: "Also run the weekly sweep for established repositories"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -26,7 +21,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 170
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -35,6 +30,7 @@ jobs:
       TRENDING_SITE_URL: ${{ vars.TRENDING_SITE_URL }}
       TRENDING_REPO_URL: ${{ vars.TRENDING_REPO_URL }}
       TRENDING_LIVE_COUNTS: "1"
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
       - name: Create the data branch on first run
@@ -53,19 +49,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Find repositories to track
-        id: find
+      - name: Find repositories on the first run
+        # With nothing tracked yet there is nothing to snapshot, so look first.
+        id: first
         run: |
-          echo "started=$(date -u +%u%H)" >> "$GITHUB_OUTPUT"
-          # A fork that only wants its own list sets the repository variable TRENDING_TIERS to "named".
-          chosen="${{ vars.TRENDING_TIERS }}"
-          if [ -n "$chosen" ]; then
-            tiers=""; for t in $chosen; do tiers="$tiers --tier $t"; done
-          else
-            tiers="--tier new --tier named"
+          if [ ! -f data/repos.csv ]; then
+            echo "first=true" >> "$GITHUB_OUTPUT"
+            # A fork that only wants its own list sets the repository variable TRENDING_TIERS to "named".
+            chosen="${{ vars.TRENDING_TIERS }}"
+            if [ -n "$chosen" ]; then
+              tiers=""; for t in $chosen; do tiers="$tiers --tier $t"; done
+            else
+              tiers="--tier new --tier named"
+            fi
+            python -m trending discover $tiers
           fi
-          python -m trending discover $tiers
       - name: Take the snapshot
+        # First, so that totals are read as close to the end of the day as possible.
         run: python -m trending snapshot
       - name: Record Hacker News stories
         # Context only. A failure here must not stop the snapshot.
@@ -95,16 +95,21 @@ jobs:
       - name: Deploy again
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
-      - name: Weekly sweep for established repositories
-        # Slow (about an hour of searching), so it runs on Mondays and after the
-        # snapshot is published. What it finds joins the next day's snapshot.
-        if: ${{ !vars.TRENDING_TIERS }}
+      - name: Find new repositories
+        # After the snapshot is published, because searching takes most of an hour.
+        # The second snapshot call only reads the repositories just found.
+        if: steps.first.outputs.first != 'true'
         run: |
-          # Mondays, on the run that started in the 08:00 UTC hour, or when asked for by hand.
-          if [ "${{ inputs.sweep }}" != "true" ] && [ "${{ steps.find.outputs.started }}" != "108" ]; then exit 0; fi
-          python -m trending discover --tier established
+          # A fork that only wants its own list sets the repository variable TRENDING_TIERS to "named".
+          chosen="${{ vars.TRENDING_TIERS }}"
+          if [ -n "$chosen" ]; then
+            tiers=""; for t in $chosen; do tiers="$tiers --tier $t"; done
+          else
+            tiers="--tier new --tier named"
+          fi
+          python -m trending discover $tiers
+          python -m trending snapshot
           cd data
           git add -A
-          git diff --cached --quiet || git commit -q -m "data: weekly sweep $(date -u +%F)"
-          git pull -q --rebase
+          git diff --cached --quiet || git commit -q -m "data: new repositories $(date -u +%F)"
           git push

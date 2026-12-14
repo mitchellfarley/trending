@@ -34,7 +34,9 @@ history but stops updating.
 - **What a day is.** A day here ends at 08:00 UTC, not at midnight. That is when GitHub's own star history
   closes a day (midnight Pacific standard time, measured in December 2026), and following it keeps snapshots
   and backfilled history on the same clock. The hour is `DAY_ENDS_UTC_HOUR` in `trending/store.py`.
-- **Discovery (daily and weekly).** GitHub search finds repositories that newly meet the rules.
+- **Discovery (daily and weekly).** GitHub search finds repositories that newly meet the rules. The daily search
+  for young repositories runs after the snapshot is published, so it never delays it; the weekly search for
+  established ones takes about two hours and has its own job ("Weekly sweep").
 - **Backfill (hourly until done).** `GET /repos/{owner}/{repo}/stargazers/history` returns daily star counts.
   One request covers about 30 weeks for one repository, so new repositories get roughly seven months of history
   when they are first tracked.
