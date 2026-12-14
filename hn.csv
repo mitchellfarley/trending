@@ -374,7 +374,7 @@ item,repo_id,created,points,comments,title
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
-50881180,1476781165,2026-12-13,118,47,Native macOS on OnePlus Pad 2 Pro
+50881180,1476781165,2026-12-13,119,47,Native macOS on OnePlus Pad 2 Pro
 50881261,1157171418,2026-12-13,2,0,"OMLX, Apple-optimized LLM inference"
 50883014,1435996540,2026-12-13,2,0,A Rex-Native Neovim front end built in Zig
 50883030,1494260362,2026-12-13,2,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
