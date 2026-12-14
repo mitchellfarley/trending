@@ -188,7 +188,8 @@ item,repo_id,created,points,comments,title
 50801974,1481474922,2026-12-07,2,0,The Official Unofficial Nvidia Windows Driver
 50802305,1350830809,2026-12-07,2,2,"MobaRust: A free, open-source MobaXterm alternative built with Rust"
 50803106,1481035846,2026-12-08,3,0,An MLIR-based lifter and deobfuscator for obfuscated code
-50803342,14712750,2026-12-08,82,22,"Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows"
+50803317,1169269856,2026-12-08,1,0,HimitsuShell: Shell Scripts and Interpreter in One Binary
+50803342,14712750,2026-12-08,83,22,"Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows"
 50803533,1345395383,2026-12-08,2,0,Show HN: Self-Hosted Claude Artifacts Alternative
 50803649,1478622616,2026-12-08,1,0,"Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
 50803835,16408992,2026-12-08,5,0,Neovim v0.12.7 Released
@@ -200,6 +201,7 @@ item,repo_id,created,points,comments,title
 50804993,61151418,2026-12-08,1,0,Bundle Nix derivation to one executable
 50806253,1098139076,2026-12-08,2,0,Show HN: Dockerlings v1.0 – TUI / web / agents
 50806348,1487502407,2026-12-08,2,0,Usaid Files: Structured Data
+50806376,1476825662,2026-12-08,3,2,"Show HN: Hyperbox, ultra-fast email and calendar client for the modern human"
 50806482,587772905,2026-12-08,2,1,Go bindings to SQLite using wasm2go
 50807496,1487029964,2026-12-08,2,0,Vidu S3 – Open-weights real-time talking avatars and live video editing
 50807502,1483299756,2026-12-08,58,36,Show HN: Minimail – A Gmail client for multiple accounts and AI agents
@@ -214,7 +216,9 @@ item,repo_id,created,points,comments,title
 50809077,995289258,2026-12-08,1,0,Show HN: Dompdf.js – 10k-page vector PDFs from DOM in the browser (Rust/WASM)
 50809336,1480450111,2026-12-08,4,0,Xcode Running on Windows
 50809395,110724756,2026-12-08,1,0,Why am I unable to connect to a (Google Colab) runtime?
+50809441,1169269856,2026-12-08,3,0,"Show HN: HimitsuShell – Shell script to obfuscated binary, embedded interpreter"
 50809770,1370863691,2026-12-08,1,0,Just Another Humanizer Skill
+50809790,1480877350,2026-12-08,2,0,"Show HN: Rave – Gmail stops fetching your other accounts, so I self-hosted it"
 50810048,1483717271,2026-12-08,4,3,Show HN: Nanolize – Simplify any repo into a smaller one using coding agents
 50810216,1368979857,2026-12-08,1,1,Show HN: Pinrail – an opinionated desktop app for coding agents
 50810313,1408243400,2026-12-08,5,1,ZRuby: A Ruby implementation written in Zig
@@ -231,6 +235,7 @@ item,repo_id,created,points,comments,title
 50815441,1485339881,2026-12-08,2,0,Mini-Frontier-Lab
 50815802,1457238537,2026-12-08,5,2,Projections: Review code changes without reviewing code (GitHub)
 50816365,436658287,2026-12-08,2,0,Surrealdb 4.0.2
+50816552,1169269856,2026-12-09,3,3,Show HN: HimitsuShell – Shell Script to Obfuscated Binary
 50817350,1155025406,2026-12-09,2,0,Mesh-LLM – Decentralized LLM inference across heterogeneous devices
 50818064,1470611610,2026-12-09,774,221,Anneal – Formal verification for Rust programs in Lean 4
 50818915,1185590488,2026-12-09,1,0,AI Engineering Learning Resources
@@ -284,7 +289,9 @@ item,repo_id,created,points,comments,title
 50837532,1488556006,2026-12-10,4,0,Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation [pdf]
 50838686,1164599765,2026-12-10,3,0,"Show HN: Homebutler – My homelab agent can read without asking, but not change"
 50839155,330857922,2026-12-10,1,1,Show HN: Haven: Self-host a private blog and feed-reader instead of Facebook
+50839317,1169269856,2026-12-10,1,0,Show HN: HimitsuShell – Embedded Shell Interpreter for Script Protection
 50840058,1165518995,2026-12-10,1,0,Show HN: EasyShell – One AI chat for all your Linux servers
+50840383,1471579079,2026-12-10,2,1,I Shared VRAM Between AMD and Nvidia GPUs
 50840701,1491420712,2026-12-10,1,0,Show HN: Dotdot – Talk to your OpenAI dot through an old $4 Echo Dot
 50840818,1425258204,2026-12-10,1,0,Show HN: Limbowatch – security advisories your scanner can't see yet
 50841389,1416442720,2026-12-10,1,0,TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents
@@ -302,7 +309,7 @@ item,repo_id,created,points,comments,title
 50847581,1452175064,2026-12-11,2,0,"Show HN: Dpad, a TUI for managing containers on Docker and Podman"
 50847985,1490586774,2026-12-11,1,0,Safe inference server that running inside the GPU
 50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
-50848651,1492066555,2026-12-11,101,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+50848651,1492066555,2026-12-11,107,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
 50849359,1486824926,2026-12-11,4,0,Show HN: Mirabase – Dropbox for Agents is now open source
 50849374,1489850156,2026-12-11,1,0,"Show HN: Zero-SDK WebGL2 Live2D Studio – 47-layer rig, ARKit 52, MCP driver"
 50849504,1488390077,2026-12-11,5,0,Run Apple's ecosystem at near-native speed on Linux
@@ -325,40 +332,49 @@ item,repo_id,created,points,comments,title
 50857997,605995490,2026-12-11,2,0,Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative
 50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
 50859596,1488390077,2026-12-11,1,0,All-in-one Linux orchestrator and performance layer for Apple's ecosystem
-50860580,272457606,2026-12-11,407,122,Cosmopolitan v5.0
+50860580,272457606,2026-12-11,408,125,Cosmopolitan v5.0
 50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
 50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
-50864434,1422773789,2026-12-12,230,147,"Show HN: Building a peer to peer ""internet"""
+50864434,1422773789,2026-12-12,231,147,"Show HN: Building a peer to peer ""internet"""
 50864445,1493178280,2026-12-12,2,0,Hotd0g: Sandbox escape for iOS 15.0 to 27.3 (RC)
 50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
+50865101,1196212477,2026-12-12,198,133,Show HN: No Slop UI
 50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
-50865651,1473242803,2026-12-12,97,36,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
-50866006,1425445320,2026-12-12,118,36,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50865651,1473242803,2026-12-12,97,37,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50865776,1493585701,2026-12-12,29,8,Show HN: Offidia – Offline Notion alternative in a single HTML file
+50866006,1425445320,2026-12-12,119,36,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
 50866100,212613049,2026-12-12,1,0,GitHub CLI working on improved concurrent multi-account support
-50867196,1191871839,2026-12-12,403,84,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,405,84,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
-50867875,1407950271,2026-12-12,613,573,The abc conjecture [pdf]
+50867875,1407950271,2026-12-12,618,577,The abc conjecture [pdf]
 50867997,1407950271,2026-12-12,4,0,OpenAI Math: Transcendence
 50868292,20140796,2026-12-12,4,0,"Show HN: Supacsv, the fastest CSV parser for JavaScript/Python"
 50868506,139205847,2026-12-12,3,0,NASA JPL Open Source Rover
 50868755,1489585340,2026-12-12,5,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
-50869920,1407950271,2026-12-12,121,87,OpenAI claims a proof of Schanuel's conjecture [pdf]
+50869295,1494240047,2026-12-12,153,45,Debian Linux on 2020 iPad Pro with A12Z SoC
+50869920,1407950271,2026-12-12,122,87,OpenAI claims a proof of Schanuel's conjecture [pdf]
 50870032,1407950271,2026-12-12,2,0,Subset Sum in Time O(2^0.49n) [pdf]
-50870327,1442447669,2026-12-12,117,26,BMDS – Bare Metal Do Stuff
+50870327,1442447669,2026-12-12,120,27,BMDS – Bare Metal Do Stuff
 50870425,1407950271,2026-12-12,67,23,Algebraic Independence of Odd Zeta Values [pdf]
 50870611,260496705,2026-12-12,3,1,.NET Runtime – NativeAOT-LLVM
 50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
 50871770,1398086162,2026-12-13,11,2,Replacement for Adobe Acrobat Pro
-50872936,1471593203,2026-12-13,168,138,RScode: A VSCode Clone in Rust
+50872790,1169269856,2026-12-13,8,0,HimitsuShell: Compile bash scripts to self contained obfuscated executables
+50872936,1471593203,2026-12-13,173,143,RScode: A VSCode Clone in Rust
 50873193,1130564872,2026-12-13,3,0,Koala73/worldmonitor: Open-source real-time global intelligence dashboard
 50873460,10879376,2026-12-13,5,0,GZDoom Repo Archived
-50874344,1492178819,2026-12-13,39,65,Ace Music V1 Flash: Local open weight text to song
+50874344,1492178819,2026-12-13,41,65,Ace Music V1 Flash: Local open weight text to song
 50874601,46130068,2026-12-13,4,0,Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch
 50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
 50874821,1491559010,2026-12-13,5,5,All-uncensored-AI: Your own uncensored AI on your computer or phone. One
+50876654,1448948156,2026-12-13,4,3,"Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace"
+50876782,1414466549,2026-12-13,251,40,Deterministic BitTorrent Infohashes for Open-Weight Models
+50877560,1490094159,2026-12-13,2,0,Show HN: Sproutd – run Workers apps on your own server compiled to native code
 50877580,1161958643,2026-12-13,1,0,Agent-desktop: Computer use for AI agents
 50878747,52379184,2026-12-13,2,0,Checked C: type-safety and bounds checking
 50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
 50879359,57912964,2026-12-13,1,1,Kubernetes could throw containers away from its core
-50881180,1476781165,2026-12-13,56,22,Native macOS on OnePlus Pad 2 Pro
+50881180,1476781165,2026-12-13,99,41,Native macOS on OnePlus Pad 2 Pro
 50881261,1157171418,2026-12-13,2,0,"OMLX, Apple-optimized LLM inference"
+50883014,1435996540,2026-12-13,1,0,A Rex-Native Neovim front end built in Zig
+50883030,1494260362,2026-12-13,2,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
