@@ -1,16 +1,9 @@
 name: Daily snapshot
 
-# The snapshot belongs just after 08:00 UTC, when GitHub closes a day of star
-# history. GitHub has been starting this repository's scheduled runs 15 to 17
-# hours late, so the schedule is set that much early: 15:40 UTC is meant to
-# land near 08:10 UTC the next day. If the delay goes away, runs land at 15:40,
-# which is still closer to the mark than before. A snapshot is always labelled
-# from the time it really runs. The second run finishes anything the first
-# could not reach before the hourly API quota ran out.
+# Reads every tracked repository's star and fork totals. It belongs just after
+# 08:00 UTC, when GitHub closes a day of star history. Started by the Clock
+# workflow; a snapshot is always labelled from the time it really runs.
 on:
-  schedule:
-    - cron: "40 15 * * *"
-    - cron: "10 17 * * *"
   workflow_dispatch:
 
 permissions:

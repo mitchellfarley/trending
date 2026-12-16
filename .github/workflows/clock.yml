@@ -1,0 +1,77 @@
+name: Clock
+
+# Starts the other jobs when they are due: the daily snapshot just after
+# 08:00 UTC, the history backfill about once an hour, the weekly sweep on
+# Mondays. Nothing else in this repository runs on a schedule.
+#
+# GitHub starts scheduled runs late, sometimes by most of a day, and a late
+# snapshot reads the wrong totals. A repository that needs the snapshot on time
+# sets the repository variable TRENDING_CLOCK to "chain": each run then waits
+# for the next job that is due and starts the next run itself, so only the
+# first run depends on GitHub's schedule. Without the variable, this workflow
+# simply does its work whenever GitHub's schedule starts it.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      chain:
+        description: "Set by a chained run when it starts the next one"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      MODE: ${{ vars.TRENDING_CLOCK }}
+      TIERS: ${{ vars.TRENDING_TIERS }}
+      CHAINED: ${{ inputs.chain }}
+    steps:
+      - name: Start what is due, then wait for the next turn
+        run: |
+          # One chain at a time: a run that the chain did not start steps aside
+          # when a chain is already alive.
+          if [ "$MODE" = "chain" ] && [ "$CHAINED" != "true" ]; then
+            others=$(gh run list --workflow clock.yml --json databaseId,status \
+              --jq "[.[] | select(.status != \"completed\" and .databaseId != $GITHUB_RUN_ID)] | length")
+            if [ "$others" -gt 0 ]; then echo "a chain is already running"; exit 0; fi
+          fi
+
+          # The snapshot is due when the day that just ended (days end at 08:00 UTC) has no file yet.
+          day=$(date -u -d '-32 hours' +%F)
+          if gh api "repos/$GH_REPO/contents/snapshots/${day%%-*}?ref=data" --jq '.[].name' 2>/dev/null | grep -qx "$day.csv"; then
+            echo "snapshot for $day is in place"
+          else
+            echo "starting the snapshot for $day"
+            gh workflow run daily.yml
+          fi
+
+          # The weekly sweep, in a 66 minute window on Mondays from 12:00 UTC.
+          minute=$((10#$(date -u +%H) * 60 + 10#$(date -u +%M)))
+          if [ -z "$TIERS" ] && [ "$(date -u +%u)" = "1" ] && [ "$minute" -ge 720 ] && [ "$minute" -lt 786 ]; then
+            echo "starting the weekly sweep"
+            gh workflow run sweep.yml
+          fi
+
+          gh workflow run backfill.yml
+
+          if [ "$MODE" != "chain" ]; then exit 0; fi
+
+          # Wait 66 minutes (the hourly API quota has reset by then), or less
+          # if 08:10 UTC comes first, so the snapshot starts on time.
+          now=$(date -u +%s)
+          wait=3960
+          snap=$(date -u -d 'today 08:10' +%s)
+          if [ "$snap" -le "$now" ]; then snap=$(date -u -d 'tomorrow 08:10' +%s); fi
+          if [ $((snap - now)) -lt "$wait" ]; then wait=$((snap - now)); fi
+          echo "next run in $((wait / 60)) minutes"
+          sleep "$wait"
+          gh workflow run clock.yml -f chain=true

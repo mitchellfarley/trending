@@ -2,9 +2,8 @@ name: Backfill history
 
 # Fetches earlier star history for repositories that do not have it yet, a few
 # hundred an hour, then rebuilds the site. Does nothing once the queue is empty.
+# Started by the Clock workflow.
 on:
-  schedule:
-    - cron: "25 0-6,11-23 * * *"
   workflow_dispatch:
     inputs:
       budget:
