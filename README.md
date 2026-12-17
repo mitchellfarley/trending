@@ -89,7 +89,7 @@ Is your repository not tracked? Add one line to [`tracked.txt`](tracked.txt).
 
 ## Use the API
 
-Static JSON from a CDN, open to any origin, no key.
+Static JSON from a CDN, open to any origin, no key. Subscribe to the [daily Atom feed](https://trending.co/feed.xml) in your feed reader.
 
 ```sh
 curl https://trending.co/api/v1/trending/weekly.json

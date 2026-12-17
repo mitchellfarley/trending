@@ -1,12 +1,14 @@
 """Build the static API and the website into one output directory."""
 import datetime
 import html
+from heapq import nlargest
 import json
 import os
 import re
 import shutil
 import urllib.request
 from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 
 from . import collections, hn, rank, store
 
@@ -36,6 +38,48 @@ def write_text(out, path, text):
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as fh:
         fh.write(text)
+
+
+def atom_feed(data, repos, generated):
+    """Build one Atom entry per stored snapshot, newest first."""
+    days = store.snapshot_days(data)
+    home_url = f"{SITE_URL}/"
+    feed_url = f"{home_url}feed.xml"
+
+    def day_end(day):
+        return f"{store.day_add(day, 1)}T{store.DAY_ENDS_UTC_HOUR:02d}:00:00Z"
+
+    feed = ET.Element("feed", xmlns="http://www.w3.org/2005/Atom")
+    ET.SubElement(feed, "title").text = "Trending on GitHub"
+    ET.SubElement(feed, "id").text = feed_url
+    ET.SubElement(feed, "updated").text = day_end(days[-1]) if days else generated
+    ET.SubElement(ET.SubElement(feed, "author"), "name").text = "trending.co"
+    ET.SubElement(feed, "link", rel="self", href=feed_url, type="application/atom+xml")
+    ET.SubElement(feed, "link", rel="alternate", href=home_url)
+
+    # Keep only two snapshots in memory. A gap is not a one-day gain.
+    today = store.load_snapshot(data, days[-1]) if days else {}
+    for i in range(len(days) - 1, -1, -1):
+        day = days[i]
+        previous = store.load_snapshot(data, days[i - 1]) if i else {}
+        rows = []
+        if i and days[i - 1] == store.day_add(day, -1):
+            rows = (
+                (stars - previous[rid][0], stars, rid)
+                for rid, (stars, _) in today.items()
+                if rid in previous and rid in repos and not repos[rid].archived and stars > previous[rid][0]
+            )
+        top = nlargest(10, rows)
+        entry = ET.SubElement(feed, "entry")
+        ET.SubElement(entry, "title").text = f"Trending on GitHub: {day}"
+        ET.SubElement(entry, "id").text = f"{feed_url}#{day}"
+        ET.SubElement(entry, "updated").text = day_end(day)
+        ET.SubElement(entry, "content", type="text").text = (
+            "\n".join(f"{n}. {repos[rid].name} (+{gain:,} stars)" for n, (gain, _, rid) in enumerate(top, 1))
+            or "No positive one-day gains from comparable snapshots."
+        )
+        today = previous
+    return ET.tostring(feed, encoding="unicode", xml_declaration=True) + "\n"
 
 
 def project_stats(repos, series):
@@ -167,6 +211,7 @@ def build(data, out, log=print):
         if os.path.exists(src):
             shutil.copy(src, os.path.join(out, extra))
     write_text(out, ".nojekyll", "")
+    write_text(out, "feed.xml", atom_feed(data, repos, generated))
     write_text(out, "index.html", page_home(meta, lists, series, repos, cols, discussed))
     write_text(out, "collections/index.html", page_collections(meta, cols))
     for col in cols:
@@ -230,6 +275,7 @@ def layout(title, description, body, root, meta, path=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE_URL}/{path}">
+<link rel="alternate" type="application/atom+xml" title="Trending on GitHub" href="{esc(SITE_URL)}/feed.xml">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website">
