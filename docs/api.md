@@ -13,9 +13,9 @@ The base address is `https://trending.co`.
 | `/api/v1/collections.json` | All collections |
 | `/api/v1/collections/{slug}.json` | One collection, ranked |
 | `/api/v1/repos/{owner}/{repo}.json` | Daily star totals for one repository (`?days=90`, `?days=all`) |
-| `/api/v1/languages.json` | Languages that have their own lists |
+| `/api/v1/languages.json` | Languages that have their own lists, with `repos` (tracked) and `with_history` (those with more than a week of history, which is what weekly and monthly lists can draw on) |
 | `/api/v1/hn.json` | Tracked repositories with a recent Hacker News story, most points first |
-| `/api/v1/meta.json` | Latest day covered, how many repositories are tracked, and this project's own stars and forks |
+| `/api/v1/meta.json` | Latest day covered, when its snapshot was read (`snapshot_read`, UTC), how many repositories are tracked, and this project's own stars and forks |
 | `/api/v1/series/NNNN.json` | Internal: the per-repository series, in 1,024 shards. Use `/api/v1/repos/` instead. |
 
 Every response carries `day` (the latest day covered; days end at 08:00 UTC, as GitHub's star history does), `generated`, `source` and `license`.
@@ -35,7 +35,7 @@ Ranking entries (`trending`, `breakout`):
 |---|---|
 | `rank`, `repo`, `url`, `description`, `language`, `created` | Identity |
 | `stars` | Star total at the end of `day` |
-| `gained` | Stars gained over the period |
+| `gained` | Stars gained over the period. Collections report `null` when the day the period starts from was never recorded; rankings leave such repositories out |
 | `growth_pct` | `gained` as a percentage of the stars at the start of the period |
 | `forks`, `forks_gained` | Fork total and forks gained over the period; `null` until enough snapshots exist |
 | `hn` | The most-discussed Hacker News story of the last 30 days that links to the repository, or a Show HN post that matches its configured homepage (`id`, `url`, `title`, `points`, `comments`, `date`), or `null` |

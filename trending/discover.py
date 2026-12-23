@@ -71,6 +71,8 @@ def merge(repos, found):
             continue
         if rid not in repos:
             added += 1
+        # Search results carry no homepage; keep the one the snapshot recorded.
+        homepage = repos[rid].homepage if rid in repos else ""
         repos[rid] = store.Repo(
             id=rid,
             node_id=item["node_id"],
@@ -80,5 +82,6 @@ def merge(repos, found):
             archived=bool(item.get("archived")),
             description=store.clean(item.get("description")),
             stars=item.get("stargazers_count", 0),
+            homepage=homepage,
         )
     return added

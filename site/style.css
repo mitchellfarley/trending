@@ -88,3 +88,7 @@ footer { margin: 70px 0 40px; padding-top: 20px; border-top: 1px solid var(--lin
 .count { align-self: center; color: var(--muted); font-size: 14px; text-decoration: none; margin-left: 6px; }
 .count b { color: var(--fg); }
 .count:hover { text-decoration: underline; }
+
+.notice { margin: 14px 0 0; padding: 10px 14px; border: 1px solid var(--line, #d0d7de); border-left: 3px solid #d29922; border-radius: 8px; font-size: 14px; }
+.notice[hidden] { display: none; }
+.count[hidden] { display: none; }
