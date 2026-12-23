@@ -29,10 +29,10 @@ history but stops updating.
 
 ## How it is collected
 
-- **Snapshot (daily, just after 08:00 UTC).** One GraphQL request reads the star and fork totals of 300
-  repositories, so the whole set costs a few hundred requests. The snapshot is labelled with the day that
-  just ended. The Clock workflow starts it (see [hosting.md](hosting.md)); without its `chain` mode GitHub can
-  start it many hours late. The commit time of each snapshot on the data branch shows when it was read.
+- **Snapshot (daily).** One GraphQL request reads the star and fork totals of 300 repositories, so the whole
+  set costs a few hundred requests. The snapshot is labelled with the day that just ended. It is read by the
+  first run of the Collect workflow after 08:00 UTC, which can be hours later; `reads.csv` records when. Because
+  of that, a total is not trusted for daily figures on its own: see Refresh below.
 - **What a day is.** A day here ends at 08:00 UTC, not at midnight. That is when GitHub's own star history
   closes a day (midnight Pacific standard time, measured in December 2026), and following it keeps snapshots
   and backfilled history on the same clock. The hour is `DAY_ENDS_UTC_HOUR` in `trending/store.py`.
