@@ -16,9 +16,15 @@ an API, README charts and public-domain data. No account, no key, no cost.
 
 <a href="https://trending.co"><img src="https://trending.co/card/weekly.svg" alt="Trending this week" width="480"></a>
 
-<sub>Updates are paused since December 16, 2026 while the scheduling is reworked. Data runs through December 14.</sub>
+<sub>This list is frozen: see the note below.</sub>
 
 </div>
+
+> [!NOTE]
+> **This project is archived as of December 23, 2026.** Data collection stopped on December 16; the site, the API
+> and the charts still work but show data through December 14, 2026 and no longer update. The code is MIT and the
+> data is public domain, so anyone is welcome to fork it and carry on: [docs/hosting.md](docs/hosting.md) explains
+> how to run a copy. Thank you to everyone who contributed.
 
 ## Contents
 
