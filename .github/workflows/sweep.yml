@@ -2,8 +2,7 @@ name: Weekly sweep
 
 # Searches GitHub for every established repository that meets the tracking
 # rule. It takes about two hours of searching, so it has a workflow of its own
-# and runs once a week, well after the daily snapshot. Started by the Clock
-# workflow.
+# and runs once a week, well after the daily snapshot. Started by hand.
 on:
   workflow_dispatch:
 
