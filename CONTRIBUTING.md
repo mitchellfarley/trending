@@ -10,7 +10,8 @@ Repositories with 500+ stars, 100+ stars and under a year old, or 50+ stars and 
 1. Open [`tracked.txt`](tracked.txt) and add a line with `owner/name`, keeping the list sorted.
 2. Open a pull request.
 
-The repository gets about seven months of history the next time the backfill runs.
+The repository gets about seven months of history the next time the backfill runs. (Updates are paused since
+December 16, 2026, so this happens when collection resumes.)
 
 ## Fix or extend a collection
 
