@@ -1,0 +1,17 @@
+name: Timer trial (one line)
+
+# Temporary, 48 hours from 2026-12-23. Prints the time and nothing else, to
+# measure how often and how late GitHub starts scheduled runs in this
+# repository. This copy has a single hourly line. Remove after the trial.
+on:
+  schedule:
+    - cron: "7 * * * *"
+
+permissions: {}
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: date -u +"started %F %T UTC"
