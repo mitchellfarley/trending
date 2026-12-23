@@ -4,20 +4,19 @@
 
 **An open daily record of what is rising in open source.**
 
-Star growth for more than 77,000 GitHub repositories, recorded every day and published as free rankings,<br>
+Star growth for more than 175,000 GitHub repositories, recorded every day and published as free rankings,<br>
 an API, README charts and public-domain data. No account, no key, no cost.
 
 [**trending.co**](https://trending.co) · [API](docs/api.md) · [Collections](https://trending.co/collections/) · [Contribute](CONTRIBUTING.md) · [Discussions](../../discussions)
 
 [![Tests](https://github.com/mitchellfarley/trending/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
-[![Daily snapshot](https://github.com/mitchellfarley/trending/actions/workflows/daily.yml/badge.svg)](../../actions/workflows/daily.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC0](https://img.shields.io/badge/data-CC0-blue.svg)](NOTICE)
 [![Pull requests welcome](https://img.shields.io/badge/pull%20requests-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 <a href="https://trending.co"><img src="https://trending.co/card/weekly.svg" alt="Trending this week" width="480"></a>
 
-<sub>This list is live. It is rebuilt from the data every day.</sub>
+<sub>Updates are paused since December 16, 2026 while the scheduling is reworked. Data runs through December 14.</sub>
 
 </div>
 
@@ -37,7 +36,7 @@ an API, README charts and public-domain data. No account, no key, no cost.
 
 | | |
 |---|---|
-| **Trending** | The repositories that gained the most stars today, this week and this month, overall and for more than 25 languages. |
+| **Trending** | The repositories that gained the most stars today, this week and this month, overall and for more than 40 languages. |
 | **Breakout** | The repositories growing fastest relative to their size, so small projects taking off are not buried. |
 | **Collections** | 138 curated lists (vector databases, coding agents, web frameworks and more), each ranked by recent growth. |
 | **Context** | Hacker News discussions shown beside the repositories they link to. Show HN can also match a repository's configured homepage. |
