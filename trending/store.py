@@ -4,6 +4,8 @@ Layout, relative to the data directory:
 
   repos.csv                       one row per tracked repository
   snapshots/YYYY/YYYY-MM-DD.csv   star and fork totals at the end of that day (see DAY_ENDS_UTC_HOUR)
+  reads.csv                       when each snapshot was really read, and whether it is complete
+  skips.csv                       repositories whose star history could not be fetched
   backfill/NN.csv                 daily star gains before tracking began, from
                                   GitHub's star history endpoint
   hn.csv                          Hacker News stories that link to a tracked
@@ -105,7 +107,7 @@ def snapshot_days(data):
     days = []
     root = os.path.join(data, "snapshots")
     for dirpath, _, files in os.walk(root):
-        days += [f[:-4] for f in files if f.endswith(".csv")]
+        days += [f[:-4] for f in files if f.endswith(".csv") and f[:1].isdigit()]
     return sorted(days)
 
 
@@ -136,6 +138,51 @@ def save_backfill(data, backfill, only_ids=None):
             shards.setdefault(shard, []).append([rid, last_day, total, " ".join(map(str, gains))])
     for shard, rows in shards.items():
         _write(os.path.join(data, "backfill", f"{shard:02d}.csv"), ["id", "last_day", "total", "gains"], sorted(rows))
+
+
+def load_skips(data):
+    """{repo_id: (day, reason)} for repositories whose star history could not be fetched."""
+    out = {}
+    path = os.path.join(data, "skips.csv")
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            reader = csv.reader(fh)
+            next(reader, None)
+            for rid, day, reason in reader:
+                out[int(rid)] = (day, reason)
+    return out
+
+
+def save_skips(data, skips):
+    rows = [[rid, day, reason] for rid, (day, reason) in sorted(skips.items())]
+    _write(os.path.join(data, "skips.csv"), ["id", "day", "reason"], rows)
+
+
+def load_reads(data):
+    """{day: (first_read, last_read, complete)}: when each snapshot was really read, in UTC."""
+    out = {}
+    path = os.path.join(data, "reads.csv")
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            reader = csv.reader(fh)
+            next(reader, None)
+            for day, first, last, complete in reader:
+                out[day] = (first, last, complete == "1")
+    return out
+
+
+def note_read(data, day, started, finished, complete):
+    """Record one read of `day`. A later read of the same day widens the window."""
+    reads = load_reads(data)
+    first = reads[day][0] if day in reads else started
+    reads[day] = (first, finished, complete)
+    rows = [[d, a, b, "1" if c else "0"] for d, (a, b, c) in sorted(reads.items())]
+    _write(os.path.join(data, "reads.csv"), ["day", "first_read", "last_read", "complete"], rows)
+
+
+def utc_stamp(now=None):
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return now.strftime("%Y-%m-%dT%H:%MZ")
 
 
 def load_hn(data):

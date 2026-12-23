@@ -16,6 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_URL_OVERRIDE = os.environ.get("TRENDING_SITE_URL")
 SITE_URL = (SITE_URL_OVERRIDE or "https://trending.co").rstrip("/")
 REPO_URL = (os.environ.get("TRENDING_REPO_URL") or "https://github.com/mitchellfarley/trending").rstrip("/")
+BEHIND_AFTER_HOURS = 48  # a day closes, then its snapshot is read and published; later than this is "behind"
+OWN_STARS_SHOWN_FROM = 25  # below this the project's own star count stays off the home page
 LANGUAGE_MIN_REPOS = 150  # languages with fewer tracked repos get no list of their own
 PERIOD_LABEL = {"daily": "Today", "weekly": "This week", "monthly": "This month"}
 PERIOD_WORDS = {"daily": "the last day", "weekly": "the last 7 days", "monthly": "the last 30 days"}
@@ -140,10 +142,15 @@ def build(data, out, log=print):
         if repo.language:
             counts[repo.language] = counts.get(repo.language, 0) + 1
     languages = sorted((l for l, n in counts.items() if n >= LANGUAGE_MIN_REPOS), key=str.lower)
+    with_history = {}  # weekly and monthly lists can only include these
+    for rid, s in series.items():
+        if len(s.totals) > 7 and rid in repos and repos[rid].language:
+            with_history[repos[rid].language] = with_history.get(repos[rid].language, 0) + 1
     lang_index = []
     for language in languages:
         slug = slugify(language)
-        lang_index.append({"language": language, "slug": slug, "repos": counts[language]})
+        lang_index.append({"language": language, "slug": slug, "repos": counts[language],
+                           "with_history": with_history.get(language, 0)})
         for period in rank.PERIODS:
             items = with_hn(rank.trending(repos, series, period, language=language, limit=50))
             write_json(out, f"api/v1/trending/{period}/{slug}.json",
@@ -200,7 +207,8 @@ def build(data, out, log=print):
     for shard in range(store.SERIES_SHARDS):
         write_json(out, f"api/v1/series/{shard:04d}.json", dict(day=latest, repos=shards.get(shard, {})))
 
-    meta = dict(envelope, tracked=len(repos), with_history=sum(1 for s in series.values() if len(s.totals) > 7), collections=len(cols),
+    reads = store.load_reads(data)
+    meta = dict(envelope, snapshot_read=reads[latest][1] if latest in reads else None, tracked=len(repos), with_history=sum(1 for s in series.values() if len(s.totals) > 7), collections=len(cols),
                 languages=len(languages), repo=REPO_URL, project=project_stats(repos, series))
     write_json(out, "api/v1/meta.json", meta)
 
@@ -289,8 +297,9 @@ def layout(title, description, body, root, meta, path=""):
 <div class="wrap">
 <header class="top">
   <a class="brand" href="{root}">trending <span aria-hidden="true">☄️</span></a>
-  <nav><a href="{root}collections/">Collections</a><a href="{REPO_URL}#api">API</a><a href="{REPO_URL}">GitHub</a></nav>
+  <nav><a href="{root}collections/">Collections</a><a href="{REPO_URL}/blob/main/docs/api.md">API</a><a href="{REPO_URL}">GitHub</a></nav>
 </header>
+{behind_notice(meta)}
 {body}
 <footer>
   <p>Open source, built in public. Code is MIT, data is CC0. Not affiliated with GitHub.<br>
@@ -301,6 +310,17 @@ def layout(title, description, body, root, meta, path=""):
 </body>
 </html>
 """
+
+
+def behind_notice(meta):
+    """A notice that shows itself when the newest data is old. The page is static, so the visitor's clock decides."""
+    day = meta.get("day")
+    if not day:
+        return ""
+    closed = f"{store.day_add(day, 1)}T{store.DAY_ENDS_UTC_HOUR:02d}:00:00Z"  # when that day ended
+    return (f'<p class="notice" id="behind" hidden>Updates are behind. The newest data here is from {esc(day)}.</p>'
+            f'<script>if(Date.now()-Date.parse("{closed}")>{BEHIND_AFTER_HOURS}*36e5)'
+            'document.getElementById("behind").hidden=false;</script>')
 
 
 def spark(gains):
@@ -322,7 +342,8 @@ def hn_link(item):
 
 def rows(items, by_name, series, gained_key="gained", limit=10):
     if not items:
-        return '<p class="empty">Not enough history yet. This list fills in as daily snapshots accumulate.</p>'
+        return ('<p class="empty">No figures for this period yet. A gain is only shown when the days at both ends of '
+                'the period were actually recorded, so this list returns as daily snapshots accumulate.</p>')
     out = ['<ol class="list">']
     for i, item in enumerate(items[:limit]):
         repo = by_name.get(item["repo"].lower())
@@ -367,7 +388,9 @@ def page_home(meta, lists, series, repos, cols, discussed=()):
     if meta.get("project"):
         stars, forks = meta["project"]["stars"], meta["project"]["forks"]
         name = "/".join(urlsplit(REPO_URL).path.strip("/").split("/")[:2])
-        counts = (f'<a class="count" href="{REPO_URL}/stargazers"><b id="own-stars">{num(stars)}</b> '
+        # A star count is only worth showing once there is something to show.
+        shy = "" if stars >= OWN_STARS_SHOWN_FROM else " hidden"
+        counts = (f'<a class="count" id="own-stars-link" href="{REPO_URL}/stargazers"{shy}><b id="own-stars">{num(stars)}</b> '
                   f'<span id="own-stars-word">{"star" if stars == 1 else "stars"}</span></a>'
                   f'<a class="count" href="{REPO_URL}/forks"><b id="own-forks">{num(forks)}</b> '
                   f'<span id="own-forks-word">{"fork" if forks == 1 else "forks"}</span></a>')
@@ -378,14 +401,14 @@ def page_home(meta, lists, series, repos, cols, discussed=()):
                        "[['stars',d.stargazers_count,'star'],['forks',d.forks_count,'fork']].forEach(function(x){"
                        "if(typeof x[1]!=='number')return;"
                        "document.getElementById('own-'+x[0]).textContent=x[1].toLocaleString('en-US');"
-                       "document.getElementById('own-'+x[0]+'-word').textContent=x[2]+(x[1]===1?'':'s');});})"
+                       "document.getElementById('own-'+x[0]+'-word').textContent=x[2]+(x[1]===1?'':'s');});"
+                       f"if(d.stargazers_count>={OWN_STARS_SHOWN_FROM})document.getElementById('own-stars-link').hidden=false;}})"
                        ".catch(function(){});</script>")
     # A round figure reads better than an exact count that changes daily; the exact one is in meta.json.
     tracked = (f"more than {num(meta['tracked'] // 1000 * 1000)}" if meta["tracked"] >= 2000
                else num(meta["tracked"]))
     waiting = meta["tracked"] - meta["with_history"]
-    progress = (f" History is loaded for {num(meta['with_history'])} so far; the rest are added a few thousand a day."
-                if waiting > 0 else "")
+    progress = (f" Earlier history is loaded for {num(meta['with_history'])} of them so far." if waiting > 0 else "")
     body = f"""
 <main>
 <h1>What is rising in open source, recorded every day.</h1>
@@ -398,6 +421,7 @@ The rankings, the API, the README charts and the data itself are free and open.<
 </div>
 
 <h2>Trending now</h2>
+<p class="sub">Data through {esc(meta['day'] or 'n/a')}.</p>
 <div class="tabset">
 {radios}
 <div class="tabs" role="group" aria-label="Period">{labels}</div>
@@ -405,6 +429,8 @@ The rankings, the API, the README charts and the data itself are free and open.<
 </div>
 <p class="sub" style="margin-top:14px">The top 100 for each period, and lists by language, are in the
 <a href="api/v1/trending/weekly.json">API</a>.{progress}</p>
+<p class="sub">These lists count every star as GitHub reports it. Stars that look bought are not filtered out yet;
+<a href="{REPO_URL}/issues/1">help design that rule</a>.</p>
 
 {talk}
 
@@ -474,7 +500,12 @@ def page_collection(meta, col):
     for n, item in enumerate(items):
         meta_line = " · ".join(x for x in [item.get("language") or "", f"{num(item['stars'])} stars"] if x)
         g = item["gained"]
-        gain = f'<b>{"+" if g >= 0 else ""}{num(g)}</b><small>{window}</small>' if g is not None else "<small>history pending</small>"
+        if g is None:
+            gain = "<small>history pending</small>"
+        elif g < 0:  # GitHub removes stars from deleted and fake accounts; say so instead of a bare minus
+            gain = f"<b>{num(g)}</b><small>{window}, stars removed</small>"
+        else:
+            gain = f"<b>+{num(g)}</b><small>{window}</small>"
         out.append(f'<li><span class="rank">{n + 1}</span><div><a class="name" href="{esc(item["url"])}">{esc(item["repo"])}</a>'
                    f'<p class="desc">{esc(item["description"])}</p><span class="meta">{esc(meta_line)}{hn_link(item)}</span></div>'
                    f'<span></span><div class="gain">{gain}</div></li>')

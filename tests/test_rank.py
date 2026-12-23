@@ -145,7 +145,7 @@ class SnapshotFetchTest(unittest.TestCase):
         self.assertEqual(len(calls), 1)
         self.assertEqual([len(v) for v in calls[0].values()], [100, 100, 50])
         self.assertEqual([n["databaseId"] for n in nodes[:100]], ids[:100])
-        self.assertEqual(nodes[100:200], [None] * 100)
+        self.assertTrue(all(n is snapshot.FAILED for n in nodes[100:200]))
         self.assertEqual([n["databaseId"] for n in nodes[200:]], ids[200:])
 
 

@@ -15,16 +15,26 @@ BREAKOUT_MIN_BASE = 50
 
 class Series:
     """Star (and optional snapshot fork) totals at the end of each day from `start` to the latest day."""
-    __slots__ = ("start", "totals", "forks")
+    __slots__ = ("start", "totals", "forks", "carried")
 
-    def __init__(self, start, totals, forks=None):
+    def __init__(self, start, totals, forks=None, carried=None):
         self.start = start
         self.totals = totals
         self.forks = forks
+        # Positions in `totals` that were not measured: a day with no snapshot,
+        # filled with the last known total so the series has no holes.
+        self.carried = carried or frozenset()
 
     def gained(self, days):
-        """Stars gained over the last `days` days, or None without enough history."""
+        """Stars gained over the last `days` days, or None without enough history.
+
+        Also None when the day the period starts from was never measured. The
+        total carried across a gap is not that day's total, and using it would
+        report the whole gap as part of the period.
+        """
         if len(self.totals) <= days:
+            return None
+        if len(self.totals) - 1 - days in self.carried:
             return None
         return self.totals[-1] - self.totals[-1 - days]
 
@@ -62,6 +72,7 @@ def build_series(data, log=print):
     series = {}
     for rid in set(backfill) | set(points):
         totals = array("i")
+        carried = set()
         start = None
         last = None
         if rid in backfill:
@@ -88,6 +99,7 @@ def build_series(data, log=print):
                 start = day
             else:
                 gap = (_ord(day) - _ord(last)) - 1
+                carried.update(range(len(totals), len(totals) + gap))
                 totals.extend([totals[-1]] * gap)  # carry the total across missed days
             totals.append(snaps[day])
             last = day
@@ -105,7 +117,7 @@ def build_series(data, log=print):
                     flast = day
                 if flast == latest and len(ft):
                     fork_totals = ft
-            series[rid] = Series(start, totals, fork_totals)
+            series[rid] = Series(start, totals, fork_totals, frozenset(carried))
     log(f"series: {len(series)} repositories reach {latest}")
     return latest, series
 

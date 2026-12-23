@@ -16,7 +16,10 @@ def main(argv=None):
     p = sub.add_parser("snapshot", help="record today's star and fork totals")
     p.add_argument("--day", help="label for the snapshot (default: the day that just ended, at 08:00 UTC)")
     p = sub.add_parser("backfill", help="fetch star history for repositories that have none")
-    p.add_argument("--budget", type=int, default=500, help="most repositories to backfill in this run")
+    p.add_argument("--budget", type=int, default=None,
+                   help="most repositories to fetch in this run (default: as far as the hourly quota goes)")
+    p.add_argument("--refresh", action="store_true",
+                   help="bring existing histories up to yesterday instead of fetching new ones (needs --budget)")
     p.add_argument("--repo", action="append", metavar="OWNER/NAME",
                    help="fetch the complete history of this repository (repeatable)")
     p = sub.add_parser("hn", help="record Hacker News stories that link to tracked repositories")
@@ -61,6 +64,8 @@ def main(argv=None):
         from . import backfill
         if args.repo:
             backfill.backfill_named(client, args.data, args.repo)
+        elif args.refresh:
+            backfill.refresh(client, args.data, args.budget or 500, collections.all_names())
         else:
             backfill.backfill(client, args.data, args.budget, collections.all_names())
     return 0
