@@ -20,6 +20,13 @@ The base address is `https://trending.co`.
 
 Every response carries `day` (the latest day covered; days end at 08:00 UTC, as GitHub's star history does), `generated`, `source` and `license`.
 
+## Atom feed
+
+[/feed.xml](https://trending.co/feed.xml) includes one entry per stored daily
+snapshot, newest first. It lists up to 10 repositories by positive star gains
+between consecutive daily snapshots, excluding currently archived repositories.
+It does not infer gains across missing days or use backfilled history.
+
 ## Fields
 
 Ranking entries (`trending`, `breakout`):
