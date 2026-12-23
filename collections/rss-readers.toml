@@ -1,0 +1,8 @@
+name = "RSS Readers"
+description = "Desktop, terminal, and self-hosted apps for reading RSS and Atom feeds, rather than tools that publish feeds."
+repos = [
+  "FreshRSS/FreshRSS",
+  "miniflux/v2",
+  "newsboat/newsboat",
+  "Ranchero-Software/NetNewsWire",
+]
